@@ -1,0 +1,194 @@
+{
+  "slug": "ibook-skills",
+  "output": "ibook-skills-promo-30s",
+  "book": {
+    "title": "Agent Skills for Intelligent Textbooks",
+    "kicker": "Agent Skills for Intelligent Textbooks",
+    "url": "https://dmccreary.github.io/ibook-skills/",
+    "cover": "ws:ibook-skills/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Kit the Otter",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:ibook-skills/docs/img/mascot/welcome.png",
+      "tip": "ws:ibook-skills/docs/img/mascot/tip.png",
+      "thinking": "ws:ibook-skills/docs/img/mascot/thinking.png",
+      "encouraging": "ws:ibook-skills/docs/img/mascot/encouraging.png",
+      "celebration": "ws:ibook-skills/docs/img/mascot/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#0f766e",
+    "accent2": "#b45309",
+    "word": "#0f766e",
+    "bg1": "#e0f2f1",
+    "bg2": "#f3faf9",
+    "bg3": "#fdf1e3",
+    "glow": "#fff1dd"
+  },
+  "voice": "af_nova",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Kit the Otter! Right tool, right task!"
+    },
+    {
+      "text": "Agent Skills for Intelligent Textbooks shows teachers and authors how AI agents can build a whole textbook.",
+      "gap": 0.25
+    },
+    {
+      "text": "Start from a course description, grow a learning graph, then generate chapters, quizzes and simulations."
+    },
+    {
+      "text": "Eighteen skills, thirty-one chapters, and five hundred seventy concepts."
+    },
+    {
+      "text": "All on a twenty-dollar-a-month plan."
+    },
+    {
+      "text": "Agent Skills for Intelligent Textbooks. Free to read online."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Right tool, <em>right task</em>",
+      "img": "ws:ibook-skills/docs/sims/claude-code-tshirt-design/claude-code-tshirt-design.png",
+      "size": [
+        800,
+        600
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        230
+      ]
+    },
+    {
+      "beat": 1,
+      "kind": "title",
+      "pose": "tip",
+      "head": "AI agents that <em>build textbooks</em>",
+      "big": "A whole textbook, <em>built by agents</em>",
+      "small": "For teachers and textbook authors"
+    },
+    {
+      "beat": 2,
+      "word": "course",
+      "kind": "shot",
+      "head": "One skill <em>per step</em>",
+      "img": "ws:ibook-skills/docs/sims/textbook-generation-pipeline/textbook-generation-pipeline.png",
+      "size": [
+        800,
+        377
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        200
+      ],
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Textbook Generation Pipeline"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "learning",
+      "kind": "shot",
+      "img": "ws:ibook-skills/docs/sims/graph-viewer/graph-viewer.png",
+      "size": [
+        800,
+        600
+      ],
+      "crop": [
+        240,
+        0,
+        560,
+        600
+      ],
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Learning Graph Viewer"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "chapters",
+      "kind": "title",
+      "big": "Chapters, quizzes, <em>simulations</em>",
+      "pills": [
+        {
+          "text": "Chapters",
+          "word": "chapters"
+        },
+        {
+          "text": "Quizzes",
+          "word": "quizzes"
+        },
+        {
+          "text": "MicroSims",
+          "word": "simulations"
+        },
+        "Glossary",
+        "FAQs"
+      ]
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>toolkit</em>",
+      "items": [
+        {
+          "n": 18,
+          "label": "skills",
+          "word": "Eighteen"
+        },
+        {
+          "n": 31,
+          "label": "chapters",
+          "word": "thirty-one"
+        },
+        {
+          "n": 570,
+          "label": "concepts",
+          "word": "five"
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "title",
+      "pose": "thinking",
+      "head": null,
+      "big": "On a <em>$20/month</em> plan",
+      "small": "Token-frugal by design"
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every author</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 77,
+    "bpm": 120,
+    "transpose": -2,
+    "progression": [
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "final_chord": "C"
+  }
+}

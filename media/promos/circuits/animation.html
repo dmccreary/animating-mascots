@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>30-second book promo</title>
+<!-- Every book's animation.html is a copy of media/promos/_shared/animation.html (new-promo.sh
+     copies it). The book's content is in promo.json, compiled into narration.js by prepare.py.
+     To preview in a browser, open this file; add ?format=portrait for the vertical layout. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../_shared/promo.css">
+<script>
+/* One-time layout switch (not an animation timer). The renderer writes data-format on <html>. */
+(function(){var m=location.search.match(/format=(\w+)/);if(m)document.documentElement.setAttribute('data-format',m[1]);})();
+</script>
+<script src="narration.js"></script>
+</head>
+<body>
+<div class="root">
+  <input class="pause-input no-video" type="checkbox" aria-label="Pause the animation"
+         onchange="document.getAnimations().forEach(function(a){this.checked?a.pause():a.play()},this)">
+  <div class="pause-btn no-video" aria-hidden="true">&#10074;&#10074;</div>
+  <div class="stage"></div>
+</div>
+<script src="../_shared/promo.js"></script>
+</body>
+</html>

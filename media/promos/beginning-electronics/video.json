@@ -1,0 +1,163 @@
+{
+  "slug": "beginning-electronics",
+  "title": "Beginning Electronics: 30-second promo, narrated by Volt the Robot",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "beginning-electronics-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 2.8,
+      "scene": "shot",
+      "caption": "Let's light it up!"
+    },
+    {
+      "from": 2.8,
+      "to": 9.6,
+      "scene": "shot",
+      "caption": "No soldering. No coding."
+    },
+    {
+      "from": 9.6,
+      "to": 11.0,
+      "scene": "shot",
+      "caption": "Learn by building"
+    },
+    {
+      "from": 11.0,
+      "to": 13.325,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 13.325,
+      "to": 18.0,
+      "scene": "stats",
+      "caption": "A complete course"
+    },
+    {
+      "from": 18.0,
+      "to": 21.95,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 21.95,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every builder"
+    }
+  ],
+  "music": {
+    "seed": 21,
+    "bpm": 128,
+    "transpose": 0,
+    "progression": [
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "final_chord": "Am",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 9.6
+      },
+      "bass": {
+        "from": 2.8,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 2.8,
+        "soft_gain": 0.06,
+        "full_from": 11.0
+      },
+      "kick": {
+        "from": 9.6,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 11.0,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 3.05
+      },
+      {
+        "type": "click",
+        "t": 9.85
+      },
+      {
+        "type": "click",
+        "t": 11.25
+      },
+      {
+        "type": "scale",
+        "t": 13.67,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 18.25
+      },
+      {
+        "type": "bell",
+        "t": 22.2,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 22.32,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

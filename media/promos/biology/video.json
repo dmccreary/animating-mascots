@@ -1,0 +1,165 @@
+{
+  "slug": "biology",
+  "title": "Biology: 30-second promo, narrated by Gregor the Tree Frog",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "biology-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 2.775,
+      "scene": "shot",
+      "caption": "Let's investigate!"
+    },
+    {
+      "from": 2.775,
+      "to": 8.8,
+      "scene": "title",
+      "caption": "From molecules to ecosystems"
+    },
+    {
+      "from": 8.8,
+      "to": 12.65,
+      "scene": "grid",
+      "caption": "Diagrams you can explore"
+    },
+    {
+      "from": 12.65,
+      "to": 16.65,
+      "scene": "stats",
+      "caption": "A complete course"
+    },
+    {
+      "from": 16.65,
+      "to": 19.575,
+      "scene": "shot",
+      "caption": "What does the evidence say?"
+    },
+    {
+      "from": 19.575,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every investigator"
+    }
+  ],
+  "music": {
+    "seed": 55,
+    "bpm": 112,
+    "transpose": 0,
+    "progression": [
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 8.8
+      },
+      "bass": {
+        "from": 2.775,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 2.775,
+        "soft_gain": 0.06,
+        "full_from": 12.65
+      },
+      "kick": {
+        "from": 8.8,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 12.65,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 3.02
+      },
+      {
+        "type": "click",
+        "t": 9.05
+      },
+      {
+        "type": "click",
+        "t": 9.23
+      },
+      {
+        "type": "click",
+        "t": 9.41
+      },
+      {
+        "type": "click",
+        "t": 9.59
+      },
+      {
+        "type": "scale",
+        "t": 13.0,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 16.9
+      },
+      {
+        "type": "bell",
+        "t": 19.82,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 19.94,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

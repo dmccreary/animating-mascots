@@ -1,0 +1,173 @@
+{
+  "slug": "circuits",
+  "title": "Circuits 1: 30-second promo, narrated by Sparky the Lightbulb",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "circuits-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 6.4,
+      "scene": "shot",
+      "caption": "Analog circuits, alive"
+    },
+    {
+      "from": 6.4,
+      "to": 7.95,
+      "scene": "shot",
+      "caption": "Built around audio"
+    },
+    {
+      "from": 7.95,
+      "to": 8.75,
+      "scene": "shot",
+      "caption": "See the math move"
+    },
+    {
+      "from": 8.75,
+      "to": 10.6,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 10.6,
+      "to": 11.5,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 11.5,
+      "to": 15.6,
+      "scene": "stats",
+      "caption": "A complete course"
+    },
+    {
+      "from": 15.6,
+      "to": 19.35,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 19.35,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every engineer"
+    }
+  ],
+  "music": {
+    "seed": 44,
+    "bpm": 128,
+    "transpose": -3,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 7.95
+      },
+      "bass": {
+        "from": 6.4,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 6.4,
+        "soft_gain": 0.06,
+        "full_from": 8.75
+      },
+      "kick": {
+        "from": 7.95,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 8.75,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 6.65
+      },
+      {
+        "type": "click",
+        "t": 8.2
+      },
+      {
+        "type": "click",
+        "t": 9.0
+      },
+      {
+        "type": "click",
+        "t": 10.85
+      },
+      {
+        "type": "scale",
+        "t": 11.85,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 15.85
+      },
+      {
+        "type": "bell",
+        "t": 19.6,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 19.720000000000002,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

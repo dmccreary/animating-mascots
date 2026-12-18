@@ -1,0 +1,153 @@
+{
+  "slug": "ecology",
+  "title": "Ecology: 30-second promo, narrated by Bailey the Beaver",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "ecology-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 8.95,
+      "scene": "shot",
+      "caption": "Everything's connected"
+    },
+    {
+      "from": 8.95,
+      "to": 10.025,
+      "scene": "shot",
+      "caption": "Hands-on simulations"
+    },
+    {
+      "from": 10.025,
+      "to": 13.9,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 13.9,
+      "to": 19.3,
+      "scene": "stats",
+      "caption": "A complete course"
+    },
+    {
+      "from": 19.3,
+      "to": 23.575,
+      "scene": "shot",
+      "caption": "Think like an ecologist"
+    },
+    {
+      "from": 23.575,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every classroom"
+    }
+  ],
+  "music": {
+    "seed": 11,
+    "bpm": 112,
+    "transpose": 2,
+    "progression": [
+      "C",
+      "Am",
+      "F",
+      "G"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 10.025
+      },
+      "bass": {
+        "from": 8.95,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 8.95,
+        "soft_gain": 0.06,
+        "full_from": 13.9
+      },
+      "kick": {
+        "from": 10.025,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 13.9,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 9.2
+      },
+      {
+        "type": "click",
+        "t": 10.28
+      },
+      {
+        "type": "scale",
+        "t": 14.25,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 19.55
+      },
+      {
+        "type": "bell",
+        "t": 23.82,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 23.94,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

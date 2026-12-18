@@ -1,0 +1,145 @@
+{
+  "slug": "search-microsims",
+  "output": "search-microsims-promo-30s",
+  "book": {
+    "title": "MicroSim Search and Similarity",
+    "kicker": "MicroSim Search · free, in your browser",
+    "url": "https://dmccreary.github.io/search-microsims/",
+    "cover": "ws:search-microsims/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Bounce",
+    "rig": "bounce",
+    "frame": "ws:bounce-avatar/frame.html",
+    "seed": 7
+  },
+  "theme": {
+    "accent": "#117bf2",
+    "accent2": "#e8542d",
+    "word": "#117bf2"
+  },
+  "voice": "am_puck",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Bounce! Looking for the perfect simulation?"
+    },
+    {
+      "text": "MicroSim Search covers over three thousand seven hundred MicroSims from dozens of free textbooks.",
+      "gap": 0.25
+    },
+    {
+      "text": "Filter by subject, grade and Bloom's level, then find similar ones on a map of meaning."
+    },
+    {
+      "text": "It all runs right in your browser, with no server and no sign-up."
+    },
+    {
+      "text": "MicroSim Search. Find one, and reuse it today."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "head": "Find the <em>perfect</em> simulation",
+      "img": "ws:search-microsims/docs/sims/pca-map/pca-map.jpg",
+      "chip": {
+        "tag": "Search",
+        "text": "Similarity map"
+      }
+    },
+    {
+      "beat": 1,
+      "kind": "stats",
+      "head": "<em>3,764</em> MicroSims, one search",
+      "items": [
+        {
+          "n": 3764,
+          "label": "MicroSims",
+          "word": "three"
+        },
+        {
+          "n": 70,
+          "label": "textbooks",
+          "word": "dozens",
+          "plus": true
+        },
+        {
+          "n": 6,
+          "label": "search facets",
+          "word": "textbooks"
+        }
+      ]
+    },
+    {
+      "beat": 2,
+      "kind": "shot",
+      "head": "Filter &middot; Find similar &middot; <em>Reuse</em>",
+      "img": "ws:microsims/media/promo-30s/img/search-filtered.jpg",
+      "fit": "fill",
+      "origin": "30% 20%",
+      "chip": {
+        "tag": "Facets",
+        "text": "Subject, grade, Bloom's level"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "Bloom's",
+      "kind": "shot",
+      "img": "ws:search-microsims/docs/sims/blooms-taxonomy-pyramid/blooms-taxonomy-pyramid.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Bloom's Taxonomy"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "similar",
+      "kind": "shot",
+      "img": "ws:microsims/media/promo-30s/img/search-similar.jpg",
+      "fit": "fill",
+      "origin": "30% 30%",
+      "chip": {
+        "tag": "Search",
+        "text": "Similar MicroSims"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "map",
+      "kind": "shot",
+      "img": "ws:search-microsims/docs/sims/pca-map/pca-map.jpg",
+      "chip": {
+        "tag": "Search",
+        "text": "A map of meaning"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "title",
+      "head": null,
+      "big": "No server. <em>No sign-up.</em>",
+      "small": "Everything runs in your browser"
+    },
+    {
+      "beat": 4,
+      "kind": "cover",
+      "head": "Find one. <em>Reuse it.</em>",
+      "free": "Free to use",
+      "freeWord": "reuse"
+    }
+  ],
+  "music": {
+    "seed": 7,
+    "bpm": 120,
+    "transpose": 2,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "learning-python",
+  "title": "Learning Python: 30-second promo, narrated by Monty the Python",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "learning-python-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 2.75,
+      "scene": "shot",
+      "caption": "Let's code it together!"
+    },
+    {
+      "from": 2.75,
+      "to": 8.55,
+      "scene": "title",
+      "caption": "From blocks to real code"
+    },
+    {
+      "from": 8.55,
+      "to": 9.75,
+      "scene": "shot",
+      "caption": "Learn by playing"
+    },
+    {
+      "from": 9.75,
+      "to": 11.3,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 11.3,
+      "to": 12.7,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 12.7,
+      "to": 17.625,
+      "scene": "stats",
+      "caption": "A complete course"
+    },
+    {
+      "from": 17.625,
+      "to": 21.1,
+      "scene": "shot",
+      "caption": "Ages 10-14"
+    },
+    {
+      "from": 21.1,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every young coder"
+    }
+  ],
+  "music": {
+    "seed": 33,
+    "bpm": 120,
+    "transpose": 5,
+    "progression": [
+      "C",
+      "F",
+      "G",
+      "C"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 8.55
+      },
+      "bass": {
+        "from": 2.75,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 2.75,
+        "soft_gain": 0.06,
+        "full_from": 9.75
+      },
+      "kick": {
+        "from": 8.55,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 9.75,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 3.0
+      },
+      {
+        "type": "click",
+        "t": 8.8
+      },
+      {
+        "type": "click",
+        "t": 10.0
+      },
+      {
+        "type": "click",
+        "t": 11.55
+      },
+      {
+        "type": "scale",
+        "t": 13.049999999999999,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 17.88
+      },
+      {
+        "type": "bell",
+        "t": 21.35,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 21.470000000000002,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

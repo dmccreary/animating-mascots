@@ -1,0 +1,194 @@
+"""prepare.py: turn one book's promo.json into what the renderer needs.
+
+    python prepare.py RECIPE_DIR WORK_DIR [--no-voice]
+
+RECIPE_DIR is media/promos/{book}/. It reads promo.json there and:
+
+1. speaks every line of the script with the mascot's Kokoro voice, through
+   bounce-avatar/tools/make-clip.py (offline, free), and writes WORK_DIR/narration.wav
+   (never in git): the voice track, 30 s long, each line at its second;
+2. writes RECIPE_DIR/narration.js (committed, generated: do not edit): the word and
+   phoneme times (ms from the start of the video) and the resolved scene list, read by
+   animation.html for the mascot, the speech bubble, the captions and the scene changes;
+3. writes RECIPE_DIR/video.json (committed, generated): formats, storyboard and the music
+   block, with sound accents placed on the scene changes that step 2 worked out.
+
+--no-voice skips step 1 and keeps the word times already in narration.js: a quick way to
+re-time the picture or the music after editing only the scenes.
+
+Run it with a Python that has Kokoro (the `tts` conda env); ffmpeg must be on PATH.
+"""
+import json
+import os
+import pathlib
+import re
+import subprocess
+import sys
+
+SHARED = pathlib.Path(__file__).resolve().parent
+WS = SHARED.parents[3]  # ~/Documents/ws: the book repos and bounce-avatar sit here
+BOUNCE = pathlib.Path(os.environ.get("BOUNCE_AVATAR", WS / "bounce-avatar"))
+MAKE_CLIP = BOUNCE / "tools" / "make-clip.py"
+DURATION = 30.0
+LEAD_MS = 250  # a scene appears this long before the word that names it
+
+
+def speak(spec, work):
+    """Speak each beat; return the timeline segments and the beat clips' end times."""
+    segments, inputs, delays = [], [], []
+    beats = spec["beats"]
+    prev_end = 0
+    for i, beat in enumerate(beats):
+        out = work / f"beat{i + 1}"
+        subprocess.run([sys.executable, str(MAKE_CLIP), beat["text"], str(out),
+                        "--voice", spec["voice"], "--speed", str(spec.get("speed", 1.0))],
+                       check=True, stdout=subprocess.DEVNULL)
+        clip = json.loads(out.with_suffix(".json").read_text())
+        # a line starts at its "at" second, or a short gap after the line before it ends
+        if "at" in beat:
+            shift = round(beat["at"] * 1000)
+        else:
+            shift = 400 if i == 0 else prev_end + round(beat.get("gap", spec.get("gap", 0.05)) * 1000)
+        pieces = []
+        for seg in clip["segments"]:
+            pieces += [{"text": w["text"], "startMs": w["startMs"] + shift, "endMs": w["endMs"] + shift,
+                        "phonemes": [{"p": p["p"], "startMs": p["startMs"] + shift,
+                                      "endMs": p["endMs"] + shift} for p in w["phonemes"]]}
+                       for w in seg["pieces"]]
+        segments.append({"text": beat["text"], "beat": i,
+                         "startMs": pieces[0]["startMs"] if pieces else shift,
+                         "endMs": pieces[-1]["endMs"] if pieces else shift + clip["durationMs"],
+                         "pieces": pieces})
+        prev_end = segments[-1]["endMs"]
+        inputs += ["-i", str(out.with_suffix(".mp3"))]
+        delays.append(shift)
+    chains = "".join(f"[{k}:a]aresample=48000,adelay={d}|{d}[a{k}];" for k, d in enumerate(delays))
+    mix = "".join(f"[a{k}]" for k in range(len(delays)))
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", *inputs, "-filter_complex",
+                    f"{chains}{mix}amix=inputs={len(delays)}:normalize=0,apad,atrim=0:{DURATION},"
+                    f"aformat=channel_layouts=stereo[out]",
+                    "-map", "[out]", "-ar", "48000", str(work / "narration.wav")], check=True)
+    return segments
+
+
+def expand(v, recipe):
+    """"ws:repo/docs/x.png" -> a path relative to the recipe, after checking the file exists.
+    The pictures stay in each book's own repo: nothing is copied into this one."""
+    if isinstance(v, dict):
+        return {k: expand(x, recipe) for k, x in v.items()}
+    if isinstance(v, list):
+        return [expand(x, recipe) for x in v]
+    if isinstance(v, str) and v.startswith("ws:"):
+        f = WS / v[3:]
+        if not f.exists():
+            sys.exit(f"missing picture: {f}")
+        return os.path.relpath(f, recipe)
+    return v
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def resolve_scenes(spec, segments):
+    """Give each scene a start and end (ms): its beat's first word, or the named word."""
+    scenes = []
+    for i, sc in enumerate(spec["scenes"]):
+        seg = segments[sc["beat"]]
+        t = seg["startMs"]
+        if sc.get("word"):
+            hits = [w for w in seg["pieces"] if norm(w["text"]) == norm(sc["word"])]
+            if not hits:
+                sys.exit(f"scene {i}: word '{sc['word']}' is not in line {sc['beat'] + 1}: {seg['text']}")
+            t = hits[0]["startMs"]
+        start = 0 if i == 0 else max(0, t - LEAD_MS)
+        scenes.append(dict(sc, startMs=start))
+    for i, sc in enumerate(scenes):
+        sc["endMs"] = scenes[i + 1]["startMs"] if i + 1 < len(scenes) else round(DURATION * 1000)
+        if sc["endMs"] - sc["startMs"] < 900:
+            print(f"WARNING: scene {i} ({sc.get('kind')}) is only {sc['endMs'] - sc['startMs']} ms long")
+    return scenes
+
+
+def music_block(spec, scenes):
+    m = dict(seed=7, bpm=120, transpose=0, progression=["C", "G", "Am", "F"], final_chord="C",
+             final_at=29.0, fade_in=0.8, fade_out=1.0, limiter_drive=1.5, peak=0.74)
+    m.update({k: v for k, v in spec.get("music", {}).items() if k != "accents"})
+    s = [sc["startMs"] / 1000 for sc in scenes]
+    at = lambda k: s[min(k, len(s) - 1)]
+    m["layers"] = {
+        "arp": {"from": 0.0, "gain": 0.09, "gain_full": 0.11, "full_from": at(2)},
+        "bass": {"from": at(1), "gain": 0.24},
+        "hats": {"from": at(1), "soft_gain": 0.06, "full_from": at(3)},
+        "kick": {"from": at(2), "gain": 0.6},
+        "snare": {"from": at(3), "gain": 0.3},
+    }
+    acc = []
+    for sc in scenes[1:]:
+        t = round(sc["startMs"] / 1000 + 0.25, 2)
+        kind = sc.get("kind")
+        if kind == "stats":
+            acc.append({"type": "scale", "t": t + 0.1, "step": 0.075, "preset": "pentatonic12", "dur": 0.14, "gain": 0.13})
+        elif kind == "cover":
+            acc += [{"type": "bell", "t": t, "midi": 79, "dur": 0.25, "gain": 0.16},
+                    {"type": "bell", "t": t + 0.12, "midi": 84, "dur": 0.45, "gain": 0.16}]
+        elif kind == "grid":
+            n = len(sc.get("items", []))
+            acc += [{"type": "click", "t": round(t + 0.18 * k, 2)} for k in range(n)]
+        else:
+            acc.append({"type": "click", "t": t})
+    acc += spec.get("music", {}).get("accents", [])
+    acc.append({"type": "stab", "t": m["final_at"], "notes": [60, 64, 67, 72, 76], "bass": 36})
+    m["accents"] = sorted(acc, key=lambda a: a["t"])
+    return m
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 2:
+        sys.exit(__doc__)
+    recipe, work = (pathlib.Path(a).resolve() for a in args)
+    work.mkdir(parents=True, exist_ok=True)
+    spec = expand(json.loads((recipe / "promo.json").read_text()), recipe)
+
+    if "--no-voice" in sys.argv:
+        old = (recipe / "narration.js").read_text()
+        segments = json.loads(old[old.index("{"):old.rindex("};") + 1])["segments"]
+    else:
+        if not MAKE_CLIP.exists():
+            sys.exit(f"missing {MAKE_CLIP}: check out the bounce-avatar repo beside this one")
+        segments = speak(spec, work)
+
+    for i, seg in enumerate(segments):  # does a line run into the next one?
+        nxt = segments[i + 1]["startMs"] if i + 1 < len(segments) else DURATION * 1000 - 2000
+        flag = "  <-- OVERLAPS the next line" if seg["endMs"] > nxt - 120 else ""
+        print(f"  line {i + 1}: {seg['startMs'] / 1000:5.2f}-{seg['endMs'] / 1000:5.2f} s{flag}")
+
+    scenes = resolve_scenes(spec, segments)
+    page = {k: spec[k] for k in ("book", "mascot", "theme") if k in spec}
+    page["scenes"] = scenes
+    js = "/* generated by _shared/prepare.py from promo.json: do not edit */\n"
+    js += "window.NARRATION = " + json.dumps({"segments": segments}, separators=(",", ":")) + ";\n"
+    js += "window.PROMO = " + json.dumps(page, indent=1, ensure_ascii=False) + ";\n"
+    (recipe / "narration.js").write_text(js)
+
+    video = {
+        "slug": spec["slug"],
+        "title": f"{spec['book']['title']}: 30-second promo, narrated by {spec['mascot']['name']}",
+        "duration": 30, "fps": 30, "animation": "animation.html",
+        "output": {"name": spec["output"]},
+        "formats": {
+            "portrait": {"default": True, "width": 720, "height": 1280, "scale": 1.5, "suffix": ""},
+            "landscape": {"width": 1280, "height": 720, "scale": 1.5, "suffix": "-landscape"},
+        },
+        "storyboard": [{"from": sc["startMs"] / 1000, "to": sc["endMs"] / 1000, "scene": sc.get("kind"),
+                        "caption": re.sub(r"<[^>]+>", "", sc.get("head") or "")} for sc in scenes],
+        "music": music_block(spec, scenes),
+    }
+    (recipe / "video.json").write_text(json.dumps(video, indent=2) + "\n")
+    words = sum(len(s["pieces"]) for s in segments)
+    print(f"prepared: {len(segments)} lines, {words} words, {len(scenes)} scenes -> narration.js, video.json")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,149 @@
+{
+  "slug": "intro-to-physics-course",
+  "output": "intro-to-physics-course-promo-30s",
+  "book": {
+    "title": "Introduction to Physics",
+    "kicker": "Introduction to Physics · a free interactive textbook",
+    "url": "https://dmccreary.github.io/intro-to-physics-course/",
+    "cover": "ws:intro-to-physics-course/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Bounce",
+    "rig": "bounce",
+    "frame": "ws:bounce-avatar/frame.html",
+    "seed": 7
+  },
+  "theme": {
+    "accent": "#1d5fd1",
+    "accent2": "#e8542d",
+    "word": "#1d5fd1",
+    "bg1": "#e3ecff",
+    "bg2": "#f4f7ff",
+    "bg3": "#fff3e6",
+    "glow": "#fff0dd"
+  },
+  "voice": "am_puck",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Bounce! I'm a bouncing ball, so physics is kind of my thing."
+    },
+    {
+      "text": "Introduction to Physics turns a year of high school physics into things you can play with.",
+      "gap": 0.2
+    },
+    {
+      "text": "Make waves interfere, trace electric fields, and watch the Doppler effect squeeze a sound."
+    },
+    {
+      "text": "One hundred four simulations, thirteen chapters, and a hundred fifty FAQ answers."
+    },
+    {
+      "text": "Because in physics, failure is just data."
+    },
+    {
+      "text": "Introduction to Physics. Free online, for grades ten to twelve."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "head": "Physics you can <em>play with</em>",
+      "img": "ws:intro-to-physics-course/docs/sims/solar-system/solar-system.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Solar System"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "waves",
+      "kind": "shot",
+      "head": "See the <em>invisible</em>",
+      "img": "ws:intro-to-physics-course/docs/sims/wave-interference/wave-interference.png",
+      "size": [
+        1200,
+        800
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        520
+      ],
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Two-Source Wave Interference"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "electric",
+      "kind": "shot",
+      "img": "ws:intro-to-physics-course/docs/sims/electric-field-lines/electric-field-lines.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Electric Field Lines"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "Doppler",
+      "kind": "shot",
+      "img": "ws:intro-to-physics-course/docs/sims/doppler-effect/doppler-effect.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Doppler Effect"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "head": "A full-year <em>course</em>",
+      "items": [
+        {
+          "n": 104,
+          "label": "simulations",
+          "word": "One"
+        },
+        {
+          "n": 13,
+          "label": "chapters",
+          "word": "thirteen"
+        },
+        {
+          "n": 150,
+          "label": "FAQ answers",
+          "word": "FAQ",
+          "plus": true
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "title",
+      "head": null,
+      "big": "Failure is just <em>data</em>.",
+      "small": "Grades 10-12 &middot; motion, forces, energy, waves, light and circuits"
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "head": "Free for <em>every classroom</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 5,
+    "bpm": 120,
+    "transpose": 0,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ]
+  }
+}

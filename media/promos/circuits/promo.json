@@ -1,0 +1,167 @@
+{
+  "slug": "circuits",
+  "output": "circuits-promo-30s",
+  "book": {
+    "title": "Circuits 1",
+    "kicker": "Circuits 1 · a free interactive textbook",
+    "url": "https://dmccreary.github.io/circuits/",
+    "cover": "ws:circuits/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Sparky the Lightbulb",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:circuits/docs/img/mascots/welcome.png",
+      "tip": "ws:circuits/docs/img/mascots/tip.png",
+      "thinking": "ws:circuits/docs/img/mascots/thinking.png",
+      "encouraging": "ws:circuits/docs/img/mascots/encouraging.png",
+      "celebration": "ws:circuits/docs/img/mascots/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#c2410c",
+    "accent2": "#0f766e",
+    "word": "#ea580c",
+    "bg1": "#fff1e0",
+    "bg2": "#fffaf3",
+    "bg3": "#eaf6f5",
+    "glow": "#fff6c9"
+  },
+  "voice": "am_liam",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Sparky the Lightbulb!"
+    },
+    {
+      "text": "Circuits One is a college course in analog circuits, with a focus on audio signals.",
+      "gap": 0.25
+    },
+    {
+      "text": "Add phasors, spin Euler's circle, and watch current flow like water."
+    },
+    {
+      "text": "Sixteen chapters, three hundred concepts, and more than eighty simulations."
+    },
+    {
+      "text": "It's built for electrical engineering and computer science majors."
+    },
+    {
+      "text": "Circuits One. Free online, for every engineer."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Analog circuits, <em>alive</em>",
+      "img": "ws:circuits/docs/sims/oscilloscope/oscilloscope.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Oscilloscope Guide"
+      }
+    },
+    {
+      "beat": 1,
+      "word": "audio",
+      "kind": "shot",
+      "pose": "tip",
+      "head": "Built around <em>audio</em>",
+      "img": "ws:circuits/docs/sims/audio-signal-chain/audio-signal-chain.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Audio Signal Chain"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "phasors",
+      "kind": "shot",
+      "head": "See the <em>math move</em>",
+      "img": "ws:circuits/docs/sims/phasor-addition/phasor-addition.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Phasor Addition"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "Euler's",
+      "kind": "shot",
+      "img": "ws:circuits/docs/sims/euler-circle/euler-circle.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Euler's Formula"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "water",
+      "kind": "shot",
+      "img": "ws:circuits/docs/sims/water-flow-analogy/water-flow-analogy.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Water Flow Analogy"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>course</em>",
+      "items": [
+        {
+          "n": 16,
+          "label": "chapters",
+          "word": "Sixteen"
+        },
+        {
+          "n": 300,
+          "label": "concepts",
+          "word": "three"
+        },
+        {
+          "n": 80,
+          "label": "simulations",
+          "word": "eighty",
+          "plus": true
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "title",
+      "pose": "thinking",
+      "head": null,
+      "big": "For <em>EE and CS</em> majors",
+      "small": "A four-credit course with lecture and lab",
+      "pills": [
+        "DC circuits",
+        "Phasors",
+        "Transients",
+        "Filters",
+        "Op-amps"
+      ]
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every engineer</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 44,
+    "bpm": 128,
+    "transpose": -3,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ]
+  }
+}

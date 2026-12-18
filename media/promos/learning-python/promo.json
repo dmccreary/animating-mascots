@@ -1,0 +1,165 @@
+{
+  "slug": "learning-python",
+  "output": "learning-python-promo-30s",
+  "book": {
+    "title": "Learning Python",
+    "kicker": "Learning Python · a free interactive textbook",
+    "url": "https://dmccreary.github.io/learning-python/",
+    "cover": "ws:learning-python/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Monty the Python",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:learning-python/docs/img/mascot/welcome.png",
+      "tip": "ws:learning-python/docs/img/mascot/tip.png",
+      "thinking": "ws:learning-python/docs/img/mascot/thinking.png",
+      "encouraging": "ws:learning-python/docs/img/mascot/encouraging.png",
+      "celebration": "ws:learning-python/docs/img/mascot/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#2f6fb5",
+    "accent2": "#e0a100",
+    "word": "#2f6fb5",
+    "bg1": "#e3eefb",
+    "bg2": "#f4f8fd",
+    "bg3": "#fff7dc",
+    "glow": "#fff3cc"
+  },
+  "voice": "am_fenrir",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Monty! Let's code it together!"
+    },
+    {
+      "text": "Learning Python takes you from coding with blocks to writing real Python, right in your browser.",
+      "gap": 0.25
+    },
+    {
+      "text": "Grow fractal trees, mix colors, and sort animals with Venn diagrams."
+    },
+    {
+      "text": "Thirty-eight chapters, four hundred fifty concepts, and three hundred eighty quiz questions."
+    },
+    {
+      "text": "It's made for coders ages ten to fourteen. You've got this!"
+    },
+    {
+      "text": "Learning Python. Free online, for every young coder."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Let's code it <em>together!</em>",
+      "img": "ws:learning-python/docs/sims/fractal-tree-explorer/fractal-tree-explorer.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Fractal Tree Explorer"
+      }
+    },
+    {
+      "beat": 1,
+      "kind": "title",
+      "pose": "tip",
+      "head": "From blocks <em>to real code</em>",
+      "big": "Real Python, <em>in your browser</em>",
+      "small": "Live coding windows on every page",
+      "pills": [
+        "Turtle graphics",
+        "Matplotlib",
+        "NumPy",
+        "Pillow",
+        "Machine learning"
+      ]
+    },
+    {
+      "beat": 2,
+      "word": "fractal",
+      "kind": "shot",
+      "head": "Learn by <em>playing</em>",
+      "img": "ws:learning-python/docs/sims/fractal-tree-explorer/fractal-tree-explorer.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Recursion: Fractal Trees"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "colors",
+      "kind": "shot",
+      "img": "ws:learning-python/docs/sims/rgb-color-mixer/rgb-color-mixer.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "RGB Color Mixer"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "Venn",
+      "kind": "shot",
+      "img": "ws:learning-python/docs/sims/set-operations-venn/set-operations-venn.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Set Operations"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>course</em>",
+      "items": [
+        {
+          "n": 38,
+          "label": "chapters",
+          "word": "Thirty-eight"
+        },
+        {
+          "n": 450,
+          "label": "concepts",
+          "word": "four"
+        },
+        {
+          "n": 380,
+          "label": "quiz questions",
+          "word": "three"
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "shot",
+      "pose": "thinking",
+      "head": "Ages <em>10-14</em>",
+      "img": "ws:learning-python/docs/sims/unit-circle-radians/unit-circle-radians.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Unit Circle"
+      }
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every young coder</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 33,
+    "bpm": 120,
+    "transpose": 5,
+    "progression": [
+      "C",
+      "F",
+      "G",
+      "C"
+    ]
+  }
+}

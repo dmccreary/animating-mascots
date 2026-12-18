@@ -1,0 +1,142 @@
+{
+  "slug": "ecology",
+  "output": "ecology-promo-30s",
+  "book": {
+    "title": "Ecology",
+    "kicker": "Ecology · a free interactive textbook",
+    "url": "https://dmccreary.github.io/ecology/",
+    "cover": "ws:ecology/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Bailey the Beaver",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:ecology/docs/img/mascot/welcome.png",
+      "tip": "ws:ecology/docs/img/mascot/tip.png",
+      "thinking": "ws:ecology/docs/img/mascot/thinking.png",
+      "encouraging": "ws:ecology/docs/img/mascot/encouraging.png",
+      "celebration": "ws:ecology/docs/img/mascot/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#2e7d32",
+    "accent2": "#d9622b",
+    "word": "#2e7d32",
+    "bg1": "#e4f2e0",
+    "bg2": "#f4faf1",
+    "bg3": "#fff3e2",
+    "glow": "#fff0d9"
+  },
+  "voice": "am_michael",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Bailey the Beaver!"
+    },
+    {
+      "text": "In ecology, everything's connected, and here you can watch it happen.",
+      "gap": 0.25
+    },
+    {
+      "text": "Explore carbon cycles, rain shadows and energy pyramids in eighty-three hands-on simulations."
+    },
+    {
+      "text": "Seventeen chapters, three hundred eighty concepts, and a quiz for every chapter."
+    },
+    {
+      "text": "It's built for high school students who want to think like an ecologist."
+    },
+    {
+      "text": "Ecology. Free to read online, in every classroom."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Everything's <em>connected</em>",
+      "img": "ws:ecology/docs/sims/biogeochemical-cycles/biogeochemical-cycles.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Biogeochemical Cycles"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "rain",
+      "kind": "shot",
+      "pose": "tip",
+      "head": "<em>Hands-on</em> simulations",
+      "img": "ws:ecology/docs/sims/rain-shadow/rain-shadow.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Rain Shadow Effect"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "energy",
+      "kind": "shot",
+      "img": "ws:ecology/docs/sims/energy-pyramid/energy-pyramid.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Energy Pyramid"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>course</em>",
+      "items": [
+        {
+          "n": 17,
+          "label": "chapters",
+          "word": "Seventeen"
+        },
+        {
+          "n": 380,
+          "label": "concepts",
+          "word": "three"
+        },
+        {
+          "n": 170,
+          "label": "quiz questions",
+          "word": "quiz"
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "shot",
+      "pose": "thinking",
+      "head": "Think like an <em>ecologist</em>",
+      "img": "ws:ecology/docs/sims/urban-heat-island/urban-heat-island.png",
+      "chip": {
+        "tag": "Grades 9-12",
+        "text": "Urban Heat Island"
+      }
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every classroom</em>",
+      "pos": "50% 45%",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 11,
+    "bpm": 112,
+    "transpose": 2,
+    "progression": [
+      "C",
+      "Am",
+      "F",
+      "G"
+    ]
+  }
+}

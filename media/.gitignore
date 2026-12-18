@@ -1,0 +1,15 @@
+# Rendered media never goes in this repo. Videos live in ~/Movies/{name}/.
+# Only the recipes (promo.json, animation.html, generated narration.js and
+# video.json, and the shared scripts) are committed, under media/promos/.
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.gif
+frames/

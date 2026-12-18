@@ -1,0 +1,160 @@
+{
+  "slug": "learning-micropython",
+  "output": "learning-micropython-promo-30s",
+  "book": {
+    "title": "Learning MicroPython",
+    "kicker": "Learning MicroPython · a free interactive textbook",
+    "url": "https://dmccreary.github.io/learning-micropython/",
+    "cover": "ws:learning-micropython/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Monty the MicroPython Snake",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:learning-micropython/docs/img/mascot/welcome.png",
+      "tip": "ws:learning-micropython/docs/img/mascot/tip.png",
+      "thinking": "ws:learning-micropython/docs/img/mascot/thinking.png",
+      "encouraging": "ws:learning-micropython/docs/img/mascot/encouraging.png",
+      "celebration": "ws:learning-micropython/docs/img/mascot/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#1f8a5b",
+    "accent2": "#c2185b",
+    "word": "#1f8a5b",
+    "bg1": "#e2f4ec",
+    "bg2": "#f3fbf7",
+    "bg3": "#fdeef4",
+    "glow": "#e9f7ff"
+  },
+  "voice": "am_adam",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Monty! Let's build something amazing!"
+    },
+    {
+      "text": "Learning MicroPython shows you how to program real hardware with a four-dollar Raspberry Pi Pico.",
+      "gap": 0.25
+    },
+    {
+      "text": "Light up rainbow LEDs, read sensors, and build robots that steer around obstacles."
+    },
+    {
+      "text": "Twenty-three chapters, eighteen project kits, and two hundred thirty quiz questions."
+    },
+    {
+      "text": "Bugs are just puzzles waiting to be solved!"
+    },
+    {
+      "text": "Learning MicroPython. Free online, for students ten to eighteen."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Code you can <em>touch</em>",
+      "img": "ws:learning-micropython/docs/img/rainbow-bot-cover.jpg",
+      "fit": "fill",
+      "bg": false
+    },
+    {
+      "beat": 1,
+      "kind": "shot",
+      "pose": "tip",
+      "head": "Real hardware, <em>real Python</em>",
+      "img": "ws:learning-micropython/docs/kits/sht40-temp/sht40-led-hot.jpg",
+      "fit": "fill",
+      "chip": {
+        "tag": "Kit",
+        "text": "Raspberry Pi Pico"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "rainbow",
+      "kind": "shot",
+      "head": "Build it. <em>Code it.</em>",
+      "img": "ws:learning-micropython/docs/kits/rgb-box/rgb-box.jpg",
+      "fit": "fill",
+      "chip": {
+        "tag": "Kit",
+        "text": "RGB Box"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "sensors",
+      "kind": "shot",
+      "img": "ws:learning-micropython/docs/kits/sht40-temp-display/sht40-smartwatch-display.jpg",
+      "fit": "fill",
+      "chip": {
+        "tag": "Kit",
+        "text": "Mood Ring Thermometer"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "robots",
+      "kind": "shot",
+      "img": "ws:learning-micropython/docs/img/maker-pi-rp2040-robot.jpg",
+      "fit": "fill",
+      "chip": {
+        "tag": "Kit",
+        "text": "Maker Pi RP2040 Robot"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>course</em>",
+      "items": [
+        {
+          "n": 23,
+          "label": "chapters",
+          "word": "Twenty-three"
+        },
+        {
+          "n": 18,
+          "label": "project kits",
+          "word": "eighteen"
+        },
+        {
+          "n": 230,
+          "label": "quiz questions",
+          "word": "two"
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "title",
+      "pose": "thinking",
+      "head": null,
+      "big": "Bugs are just <em>puzzles</em>",
+      "small": "Ages 10-18 &middot; no experience needed"
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every maker</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 66,
+    "bpm": 128,
+    "transpose": 2,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ]
+  }
+}

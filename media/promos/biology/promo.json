@@ -1,0 +1,153 @@
+{
+  "slug": "biology",
+  "output": "biology-promo-30s",
+  "book": {
+    "title": "Biology",
+    "kicker": "Biology · a free interactive textbook",
+    "url": "https://dmccreary.github.io/biology/",
+    "cover": "ws:biology/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Gregor the Tree Frog",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:biology/docs/img/mascot/welcome.png",
+      "tip": "ws:biology/docs/img/mascot/tip.png",
+      "thinking": "ws:biology/docs/img/mascot/thinking.png",
+      "encouraging": "ws:biology/docs/img/mascot/encouraging.png",
+      "celebration": "ws:biology/docs/img/mascot/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#2f8f3a",
+    "accent2": "#7b3fbf",
+    "word": "#2f8f3a",
+    "bg1": "#e5f5e2",
+    "bg2": "#f5fbf3",
+    "bg3": "#f1ecfb",
+    "glow": "#eef9d7"
+  },
+  "voice": "am_eric",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Gregor! Let's investigate!"
+    },
+    {
+      "text": "Biology is an interactive course for advanced high school students, from molecules to ecosystems.",
+      "gap": 0.25
+    },
+    {
+      "text": "Explore animal and plant cells, the DNA double helix, and the parts of a neuron."
+    },
+    {
+      "text": "Twenty chapters, three hundred eighty concepts, and two hundred quiz questions."
+    },
+    {
+      "text": "What does the evidence tell us? You're closer than you think!"
+    },
+    {
+      "text": "Biology. Free online, for every investigator."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Let's <em>investigate!</em>",
+      "img": "ws:biology/docs/sims/mitochondria/mitochondria.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Mitochondria"
+      }
+    },
+    {
+      "beat": 1,
+      "kind": "title",
+      "pose": "tip",
+      "head": "From molecules <em>to ecosystems</em>",
+      "big": "Biology, <em>up close</em>",
+      "small": "For advanced high school students, grades 11-12"
+    },
+    {
+      "beat": 2,
+      "word": "animal",
+      "kind": "grid",
+      "head": "Diagrams you can <em>explore</em>",
+      "stagger": 600,
+      "items": [
+        {
+          "img": "ws:biology/docs/sims/animal-cell/animal-cell.png",
+          "label": "Animal cell"
+        },
+        {
+          "img": "ws:biology/docs/sims/plant-cell/plant-cell.png",
+          "label": "Plant cell"
+        },
+        {
+          "img": "ws:biology/docs/sims/dna-double-helix/dna-double-helix.png",
+          "label": "DNA double helix",
+          "pos": "50% 45%"
+        },
+        {
+          "img": "ws:biology/docs/sims/neuron-structure/neuron-structure.png",
+          "label": "Neuron"
+        }
+      ]
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>course</em>",
+      "items": [
+        {
+          "n": 20,
+          "label": "chapters",
+          "word": "Twenty"
+        },
+        {
+          "n": 380,
+          "label": "concepts",
+          "word": "three"
+        },
+        {
+          "n": 200,
+          "label": "quiz questions",
+          "word": "two"
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "shot",
+      "pose": "thinking",
+      "head": "What does the <em>evidence</em> say?",
+      "img": "ws:biology/docs/sims/chloroplast/chloroplast.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Chloroplast"
+      }
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every investigator</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 55,
+    "bpm": 112,
+    "transpose": 0,
+    "progression": [
+      "F",
+      "C",
+      "G",
+      "Am"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+/* Shared look for the 30-second book promos (media/promos/{book}/animation.html).
+   Two layouts on one page, as in the Bounce template (microsims/media/promo-30s):
+     landscape = 1280 x  720 -> 1920 x 1080 (YouTube, LinkedIn)
+     portrait  =  720 x 1280 -> 1080 x 1920 (9:16: YouTube Shorts, TikTok, Reels)
+   The card is drawn at 740 x 510 and scaled by --card-s. Every moving part is a Web Animation
+   on one 30 s loop, built by promo.js, so the renderer can seek any frame exactly.
+   A book's colors come from promo.json "theme" (set on :root by promo.js). */
+:root{
+  --accent:#117bf2; --accent2:#e8542d; --ink:#1f2a44; --bg1:#e3efff; --bg2:#f4f8ff; --bg3:#fff6ea; --glow:#fff3e4;
+  --W:1280px; --H:720px;
+  --cap-l:48px; --cap-t:30px; --cap-w:1184px; --kick-fs:15px; --head-fs:44px; --head-mt:8px;
+  --card-l:500px; --card-t:128px; --card-s:1;
+  /* a drawn (PNG) mascot */
+  --m-l:70px; --m-t:318px; --m-w:340px; --m-h:340px;
+  /* Bounce, in his iframe (2264:1614) */
+  --bn-l:-40px; --bn-t:350px; --bn-w:520px; --bn-h:371px;
+  --bub-l:40px; --bub-t:136px; --bub-w:420px; --bub-fs:26px; --bub-minh:112px;
+  --tail-l:150px; --tail-t:calc(100% - 2px); --tail-rot:0deg;
+  --prog-l:500px; --prog-t:664px; --prog-w:740px;
+}
+:root[data-format=portrait]{
+  --W:720px; --H:1280px;
+  --cap-l:40px; --cap-t:172px; --cap-w:600px; --kick-fs:18px; --head-fs:46px; --head-mt:10px;
+  --card-l:40px; --card-t:332px; --card-s:.811;
+  --m-l:22px; --m-t:768px; --m-w:260px; --m-h:250px;
+  --bn-l:-60px; --bn-t:700px; --bn-w:456px; --bn-h:325px;
+  --bub-l:296px; --bub-t:780px; --bub-w:344px; --bub-fs:28px; --bub-minh:146px;
+  --tail-l:-22px; --tail-t:60px; --tail-rot:90deg;
+  --prog-l:40px; --prog-t:1012px; --prog-w:600px;
+}
+:root[data-rig=bounce]{--bub-t:150px}
+:root[data-rig=bounce][data-format=portrait]{--bub-l:318px; --bub-w:322px; --bub-t:798px}
+
+body{margin:0;background:var(--bg2)}
+.root{position:relative;width:var(--W);height:var(--H);overflow:hidden}
+.stage{position:absolute;inset:0;overflow:hidden;font-family:'Rubik',system-ui,sans-serif;color:var(--ink);
+  background:radial-gradient(900px 700px at 15% 85%,var(--glow) 0%,transparent 60%),linear-gradient(160deg,var(--bg1) 0%,var(--bg2) 55%,var(--bg3) 100%)}
+.pause-input{position:absolute;right:16px;bottom:16px;width:44px;height:44px;margin:0;opacity:0;z-index:30;cursor:pointer}
+.pause-btn{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:1.5px solid #9fb4d4;background:#fff;display:flex;align-items:center;justify-content:center;z-index:29}
+.pause-input:focus-visible ~ .pause-btn{outline:2px solid var(--accent);outline-offset:3px}
+
+.cover{position:absolute;inset:0;background:var(--bg2);z-index:20;pointer-events:none}
+
+/* captions: a kicker (the book) and a headline per scene */
+.cap{position:absolute;left:var(--cap-l);top:var(--cap-t);width:var(--cap-w);opacity:0}
+.kick{font-size:var(--kick-fs);font-weight:500;line-height:1;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.head{font-size:var(--head-fs);font-weight:700;line-height:1.1;margin-top:var(--head-mt);text-wrap:balance}
+.head em{font-style:normal;color:var(--accent2)}
+
+.prog-track,.prog-fill{position:absolute;left:var(--prog-l);top:var(--prog-t);width:var(--prog-w);height:4px;border-radius:2px}
+.prog-track{background:rgba(31,42,68,.12)}
+.prog-fill{background:var(--accent);transform-origin:0 50%}
+
+/* the mascot */
+.mascot{position:absolute;left:var(--m-l);top:var(--m-t);width:var(--m-w);height:var(--m-h);z-index:6;pointer-events:none}
+.mascot div{position:absolute;inset:0}
+.m-talk,.m-hop{transform-origin:50% 100%}
+.mascot .m-shadow{top:auto;left:18%;right:18%;bottom:-6px;height:18px;border-radius:50%;background:rgba(31,42,68,.18);filter:blur(4px)}
+.pose{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:0;
+  filter:drop-shadow(0 6px 10px rgba(31,42,68,.18))}
+.bounce{position:absolute;left:var(--bn-l);top:var(--bn-t);width:var(--bn-w);height:var(--bn-h);border:0;background:transparent;z-index:6;pointer-events:none}
+
+/* the speech bubble: every word, the spoken one highlighted */
+.bubble{position:absolute;left:var(--bub-l);top:var(--bub-t);width:var(--bub-w);min-height:var(--bub-minh);box-sizing:border-box;padding:18px 22px;
+  background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(31,42,68,.16);z-index:7;opacity:0}
+.bubble::after{content:"";position:absolute;left:var(--tail-l);top:var(--tail-t);width:0;height:0;border:16px solid transparent;border-top:22px solid #fff;
+  transform:rotate(var(--tail-rot));transform-origin:50% 0}
+.chunk{position:absolute;left:22px;right:22px;top:18px;font-size:var(--bub-fs);font-weight:500;line-height:1.3;opacity:0}
+.w{border-radius:6px;padding:0 2px;margin:0 -2px}
+
+/* the card: 740 x 510, scaled per format; one layer per scene */
+.card{position:absolute;left:var(--card-l);top:var(--card-t);width:740px;height:510px;transform:scale(var(--card-s));transform-origin:0 0;
+  border-radius:22px;background:#fff;box-shadow:0 18px 50px rgba(31,42,68,.18);overflow:hidden;z-index:3}
+.layer{position:absolute;inset:0;opacity:0;overflow:hidden}
+
+/* shot: one screenshot, fitted, over a blurred copy of itself; a slow push-in */
+.shot-bg{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(18px) saturate(1.1);opacity:.55}
+.shot-kb{position:absolute;inset:0}
+.shot-img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain;border-radius:10px}
+.shot-img.fill{inset:0;width:100%;height:100%;object-fit:cover;border-radius:0}
+.chip{position:absolute;left:18px;bottom:18px;max-width:640px;padding:9px 18px;border-radius:999px;background:rgba(31,42,68,.86);color:#fff;
+  font-size:20px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0}
+.chip b{color:var(--chip-accent,#ffd166);font-weight:700;margin-right:8px}
+
+/* grid: up to four screenshots popping in */
+.tile{position:absolute;width:346px;height:231px;border-radius:14px;overflow:hidden;background:#f1f4f9;box-shadow:0 6px 16px rgba(31,42,68,.16);opacity:0}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile span{position:absolute;left:8px;bottom:8px;padding:4px 10px;border-radius:999px;background:rgba(31,42,68,.86);color:#fff;font-size:15px;font-weight:500;white-space:nowrap}
+.tile:nth-child(1){left:16px;top:16px}.tile:nth-child(2){left:378px;top:16px}
+.tile:nth-child(3){left:16px;top:263px}.tile:nth-child(4){left:378px;top:263px}
+
+/* stats: numbers that count up */
+.stats{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:0 54px}
+.stat{display:flex;align-items:center;gap:22px;opacity:0}
+.st-win{height:96px;overflow:hidden;width:250px;text-align:right;flex:none}
+.st-num{height:96px;line-height:96px;font-size:84px;font-weight:700;color:var(--accent);letter-spacing:-.02em}
+.st-lab{font-size:34px;font-weight:500;line-height:1.1}
+.stats-note{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:20px;color:#5b6987}
+
+/* title: a big statement card */
+.tcard{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 50px;gap:18px}
+.tc-big{font-size:58px;font-weight:700;line-height:1.08;text-wrap:balance}
+.tc-big em{font-style:normal;color:var(--accent2)}
+.tc-small{font-size:26px;color:#4a5878;line-height:1.3;text-wrap:balance}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:6px}
+.pill{padding:8px 18px;border-radius:999px;background:var(--bg1);border:2px solid var(--accent);color:var(--ink);font-size:21px;font-weight:500;opacity:0}
+
+/* cover: the book, its address, and "free" */
+.cov{position:absolute;left:40px;top:26px;width:660px;height:346px;object-fit:cover;border-radius:12px;box-shadow:0 6px 18px rgba(31,42,68,.18)}
+.url{position:absolute;left:0;top:388px;width:740px;text-align:center;font-size:31px;font-weight:700;color:var(--accent)}
+.free{position:absolute;left:0;top:440px;width:740px;text-align:center;opacity:0}
+.free span{display:inline-block;padding:8px 24px;border-radius:999px;background:var(--accent2);color:#fff;font-size:24px;font-weight:700}

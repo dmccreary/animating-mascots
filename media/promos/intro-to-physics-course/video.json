@@ -1,0 +1,163 @@
+{
+  "slug": "intro-to-physics-course",
+  "title": "Introduction to Physics: 30-second promo, narrated by Bounce",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "intro-to-physics-course-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 9.15,
+      "scene": "shot",
+      "caption": "Physics you can play with"
+    },
+    {
+      "from": 9.15,
+      "to": 10.4,
+      "scene": "shot",
+      "caption": "See the invisible"
+    },
+    {
+      "from": 10.4,
+      "to": 11.875,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 11.875,
+      "to": 14.15,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 14.15,
+      "to": 19.35,
+      "scene": "stats",
+      "caption": "A full-year course"
+    },
+    {
+      "from": 19.35,
+      "to": 21.75,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 21.75,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every classroom"
+    }
+  ],
+  "music": {
+    "seed": 5,
+    "bpm": 120,
+    "transpose": 0,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 10.4
+      },
+      "bass": {
+        "from": 9.15,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 9.15,
+        "soft_gain": 0.06,
+        "full_from": 11.875
+      },
+      "kick": {
+        "from": 10.4,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 11.875,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 9.4
+      },
+      {
+        "type": "click",
+        "t": 10.65
+      },
+      {
+        "type": "click",
+        "t": 12.12
+      },
+      {
+        "type": "scale",
+        "t": 14.5,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 19.6
+      },
+      {
+        "type": "bell",
+        "t": 22.0,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 22.12,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

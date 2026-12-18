@@ -1,0 +1,173 @@
+{
+  "slug": "search-microsims",
+  "title": "MicroSim Search and Similarity: 30-second promo, narrated by Bounce",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "search-microsims-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 3.35,
+      "scene": "shot",
+      "caption": "Find the perfect simulation"
+    },
+    {
+      "from": 3.35,
+      "to": 9.575,
+      "scene": "stats",
+      "caption": "3,764 MicroSims, one search"
+    },
+    {
+      "from": 9.575,
+      "to": 11.2,
+      "scene": "shot",
+      "caption": "Filter &middot; Find similar &middot; Reuse"
+    },
+    {
+      "from": 11.2,
+      "to": 12.575,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 12.575,
+      "to": 13.425,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 13.425,
+      "to": 14.825,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 14.825,
+      "to": 18.525,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 18.525,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Find one. Reuse it."
+    }
+  ],
+  "music": {
+    "seed": 7,
+    "bpm": 120,
+    "transpose": 2,
+    "progression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 9.575
+      },
+      "bass": {
+        "from": 3.35,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 3.35,
+        "soft_gain": 0.06,
+        "full_from": 11.2
+      },
+      "kick": {
+        "from": 9.575,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 11.2,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "scale",
+        "t": 3.7,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 9.82
+      },
+      {
+        "type": "click",
+        "t": 11.45
+      },
+      {
+        "type": "click",
+        "t": 12.82
+      },
+      {
+        "type": "click",
+        "t": 13.68
+      },
+      {
+        "type": "click",
+        "t": 15.07
+      },
+      {
+        "type": "bell",
+        "t": 18.77,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 18.89,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

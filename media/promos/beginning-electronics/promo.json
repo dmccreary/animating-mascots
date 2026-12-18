@@ -1,0 +1,187 @@
+{
+  "slug": "beginning-electronics",
+  "output": "beginning-electronics-promo-30s",
+  "book": {
+    "title": "Beginning Electronics",
+    "kicker": "Beginning Electronics · a free interactive textbook",
+    "url": "https://dmccreary.github.io/beginning-electronics/",
+    "cover": "ws:beginning-electronics/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Volt the Robot",
+    "rig": "png",
+    "poses": {
+      "welcome": "ws:beginning-electronics/docs/img/mascot/welcome.png",
+      "tip": "ws:beginning-electronics/docs/img/mascot/tip.png",
+      "thinking": "ws:beginning-electronics/docs/img/mascot/thinking.png",
+      "encouraging": "ws:beginning-electronics/docs/img/mascot/encouraging.png",
+      "celebration": "ws:beginning-electronics/docs/img/mascot/celebration.png"
+    }
+  },
+  "theme": {
+    "accent": "#1e7fd8",
+    "accent2": "#f08c00",
+    "word": "#1e7fd8",
+    "bg1": "#e2efff",
+    "bg2": "#f3f8ff",
+    "bg3": "#fff2df",
+    "glow": "#ffedd2"
+  },
+  "voice": "am_echo",
+  "speed": 1.1,
+  "beats": [
+    {
+      "text": "Hi, I'm Volt! Let's light it up!"
+    },
+    {
+      "text": "Beginning Electronics teaches circuits on a breadboard, with no soldering and no coding.",
+      "gap": 0.25
+    },
+    {
+      "text": "Wire up LEDs, meet the resistor family, and build a battery charger, step by step."
+    },
+    {
+      "text": "Twenty-six chapters, eight project kits, and more than seventy simulations."
+    },
+    {
+      "text": "It's made for grades five through twelve, and curious adults too."
+    },
+    {
+      "text": "Beginning Electronics. Free online, for every builder."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "pose": "welcome",
+      "head": "Let's <em>light it up!</em>",
+      "img": "ws:beginning-electronics/docs/sims/multi-led-configuration-explorer/multi-led-configuration-explorer.png",
+      "size": [
+        800,
+        930
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        520
+      ],
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Multi-LED Explorer"
+      }
+    },
+    {
+      "beat": 1,
+      "kind": "shot",
+      "pose": "tip",
+      "head": "No soldering. <em>No coding.</em>",
+      "img": "ws:beginning-electronics/docs/sims/button-led-breadboard/button-led-breadboard.png",
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Push Button and LED"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "resistor",
+      "kind": "shot",
+      "head": "Learn by <em>building</em>",
+      "img": "ws:beginning-electronics/docs/sims/resistor-family-infographic/resistor-family-infographic.png",
+      "size": [
+        800,
+        900
+      ],
+      "crop": [
+        0,
+        0,
+        800,
+        450
+      ],
+      "chip": {
+        "tag": "MicroSim",
+        "text": "Meet the Resistor Family"
+      }
+    },
+    {
+      "beat": 2,
+      "word": "battery",
+      "kind": "shot",
+      "img": "ws:beginning-electronics/docs/sims/tp4056-lipo-charging-wiring/tp4056-lipo-charging-wiring.png",
+      "size": [
+        1680,
+        1180
+      ],
+      "crop": [
+        0,
+        0,
+        1680,
+        640
+      ],
+      "chip": {
+        "tag": "MicroSim",
+        "text": "TP4056 Charging Circuit"
+      }
+    },
+    {
+      "beat": 3,
+      "kind": "stats",
+      "pose": "encouraging",
+      "head": "A complete <em>course</em>",
+      "items": [
+        {
+          "n": 26,
+          "label": "chapters",
+          "word": "Twenty-six"
+        },
+        {
+          "n": 8,
+          "label": "project kits",
+          "word": "eight"
+        },
+        {
+          "n": 70,
+          "label": "simulations",
+          "word": "seventy",
+          "plus": true
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "kind": "title",
+      "pose": "thinking",
+      "head": null,
+      "big": "Grades <em>5-12</em>",
+      "small": "and curious adults too",
+      "pills": [
+        "Breadboards",
+        "LEDs",
+        "Resistors",
+        "555 timers",
+        "Motors"
+      ]
+    },
+    {
+      "beat": 5,
+      "kind": "cover",
+      "pose": "celebration",
+      "head": "Free for <em>every builder</em>",
+      "free": "Free to read online",
+      "freeWord": "Free"
+    }
+  ],
+  "music": {
+    "seed": 21,
+    "bpm": 128,
+    "transpose": 0,
+    "progression": [
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "final_chord": "Am"
+  }
+}
