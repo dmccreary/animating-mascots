@@ -64,6 +64,7 @@ for F in portrait landscape; do
 [md][v]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" \
     -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$WORK/$F.mp4"
   mv "$WORK/$F.mp4" "$OUT"
+  rm -f "$SILENT"   # the picture-only video was only an input to the mix: no silent versions are kept
   LOUD="$(ffmpeg -nostdin -hide_banner -nostats -i "$OUT" -vn -af "ebur128=peak=true:framelog=quiet" -f null - 2>&1 | sed -n '/Summary/,$p')"
   echo "$F: $OUT  ($(du -h "$OUT" | cut -f1)), $(echo "$LOUD" | awk '/I:/ {print $2" LUFS"; exit}'), true peak $(echo "$LOUD" | awk '/Peak:/ {print $2" dBFS"; exit}')"
 done

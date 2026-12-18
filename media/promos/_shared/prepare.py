@@ -18,6 +18,7 @@ re-time the picture or the music after editing only the scenes.
 
 Run it with a Python that has Kokoro (the `tts` conda env); ffmpeg must be on PATH.
 """
+import hashlib
 import json
 import os
 import pathlib
@@ -33,39 +34,68 @@ DURATION = 30.0
 LEAD_MS = 250  # a scene appears this long before the word that names it
 
 
-def speak(spec, work):
-    """Speak each beat; return the timeline segments and the beat clips' end times."""
-    segments, inputs, delays = [], [], []
-    beats = spec["beats"]
-    prev_end = 0
-    for i, beat in enumerate(beats):
-        out = work / f"beat{i + 1}"
-        subprocess.run([sys.executable, str(MAKE_CLIP), beat["text"], str(out),
-                        "--voice", spec["voice"], "--speed", str(spec.get("speed", 1.0))],
+CACHE = pathlib.Path(os.environ.get("PROMO_VOICE_CACHE", pathlib.Path.home() / "Library/Caches/book-promo-voices"))
+TARGET_END_MS = 27000   # the last line should end about here, before the finale
+MAX_EXTRA_GAP_MS = 900  # at most this much extra pause is added between two lines
+
+
+def clip_for(text, voice, speed):
+    """Speak one line, or reuse it from the cache (outside any repo) if it was spoken before."""
+    key = hashlib.sha256(f"{voice}|{speed}|{text}".encode()).hexdigest()[:20]
+    out = CACHE / key
+    if not (out.with_suffix(".json").exists() and out.with_suffix(".mp3").exists()):
+        CACHE.mkdir(parents=True, exist_ok=True)
+        subprocess.run([sys.executable, str(MAKE_CLIP), text, str(out), "--voice", voice, "--speed", str(speed)],
                        check=True, stdout=subprocess.DEVNULL)
-        clip = json.loads(out.with_suffix(".json").read_text())
-        # a line starts at its "at" second, or a short gap after the line before it ends
-        if "at" in beat:
-            shift = round(beat["at"] * 1000)
-        else:
-            shift = 400 if i == 0 else prev_end + round(beat.get("gap", spec.get("gap", 0.05)) * 1000)
-        pieces = []
-        for seg in clip["segments"]:
-            pieces += [{"text": w["text"], "startMs": w["startMs"] + shift, "endMs": w["endMs"] + shift,
-                        "phonemes": [{"p": p["p"], "startMs": p["startMs"] + shift,
-                                      "endMs": p["endMs"] + shift} for p in w["phonemes"]]}
-                       for w in seg["pieces"]]
-        segments.append({"text": beat["text"], "beat": i,
-                         "startMs": pieces[0]["startMs"] if pieces else shift,
-                         "endMs": pieces[-1]["endMs"] if pieces else shift + clip["durationMs"],
+    return out, json.loads(out.with_suffix(".json").read_text())
+
+
+def speak(spec, work):
+    """Speak each beat, place the lines on the 30 s timeline, and mix the voice track.
+
+    A line starts at its "at" second, or right after the line before it plus a short gap
+    ("gap", default 0.05 s; Kokoro adds about 0.35 s of silence around every clip). If the
+    script would end well before TARGET_END_MS, the spare time is shared out between the
+    lines (at most MAX_EXTRA_GAP_MS each), so the video has no long silence at the end."""
+    beats = spec["beats"]
+    clips = [clip_for(b["text"], spec["voice"], spec.get("speed", 1.0)) for b in beats]
+    words = [[w for seg in c["segments"] for w in seg["pieces"]] for _, c in clips]
+
+    def place(extra):
+        shifts, prev_end = [], 0
+        for i, b in enumerate(beats):
+            if "at" in b:
+                sh = round(b["at"] * 1000)
+            elif i == 0:
+                sh = 400
+            else:
+                sh = prev_end + round(b.get("gap", spec.get("gap", 0.05)) * 1000) + extra
+            shifts.append(sh)
+            prev_end = sh + (words[i][-1]["endMs"] if words[i] else clips[i][1]["durationMs"])
+        return shifts, prev_end
+
+    shifts, natural_end = place(0)
+    free = sum(1 for i, b in enumerate(beats) if i and "at" not in b)
+    if free and natural_end < TARGET_END_MS:
+        extra = min(MAX_EXTRA_GAP_MS, (TARGET_END_MS - natural_end) // free)
+        shifts, _ = place(extra)
+        print(f"  spread: {extra} ms more between lines (the script ran {(TARGET_END_MS - natural_end) / 1000:.1f} s short)")
+
+    segments, inputs = [], []
+    for i, b in enumerate(beats):
+        sh = shifts[i]
+        pieces = [{"text": w["text"], "startMs": w["startMs"] + sh, "endMs": w["endMs"] + sh,
+                   "phonemes": [{"p": p["p"], "startMs": p["startMs"] + sh, "endMs": p["endMs"] + sh}
+                                for p in w["phonemes"]]} for w in words[i]]
+        segments.append({"text": b["text"], "beat": i,
+                         "startMs": pieces[0]["startMs"] if pieces else sh,
+                         "endMs": pieces[-1]["endMs"] if pieces else sh + clips[i][1]["durationMs"],
                          "pieces": pieces})
-        prev_end = segments[-1]["endMs"]
-        inputs += ["-i", str(out.with_suffix(".mp3"))]
-        delays.append(shift)
-    chains = "".join(f"[{k}:a]aresample=48000,adelay={d}|{d}[a{k}];" for k, d in enumerate(delays))
-    mix = "".join(f"[a{k}]" for k in range(len(delays)))
+        inputs += ["-i", str(clips[i][0].with_suffix(".mp3"))]
+    chains = "".join(f"[{k}:a]aresample=48000,adelay={d}|{d}[a{k}];" for k, d in enumerate(shifts))
+    mix = "".join(f"[a{k}]" for k in range(len(shifts)))
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", *inputs, "-filter_complex",
-                    f"{chains}{mix}amix=inputs={len(delays)}:normalize=0,apad,atrim=0:{DURATION},"
+                    f"{chains}{mix}amix=inputs={len(shifts)}:normalize=0,apad,atrim=0:{DURATION},"
                     f"aformat=channel_layouts=stereo[out]",
                     "-map", "[out]", "-ar", "48000", str(work / "narration.wav")], check=True)
     return segments

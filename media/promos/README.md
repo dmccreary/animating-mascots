@@ -16,9 +16,9 @@ folder, `~/Movies/{book}-promo-30s/`:
 ~/Movies/ecology-promo-30s/
     ecology-promo-30s.mp4                   portrait, voice + music
     ecology-promo-30s-landscape.mp4         landscape, voice + music
-    ecology-promo-30s-silent.mp4            portrait, picture only
-    ecology-promo-30s-landscape-silent.mp4  landscape, picture only
 ```
+
+No silent (picture-only) versions are kept: the build deletes them once the voice is mixed in.
 
 ## The ten books
 

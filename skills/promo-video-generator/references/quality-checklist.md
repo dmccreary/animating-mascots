@@ -1,0 +1,44 @@
+# Quality Checklist
+
+## Before rendering: contact sheets (`check.sh`)
+
+Pick times that land inside every scene: the first second, mid-hook, each visual, mid-stats
+(after the last counter's word), the character line, and the finale (28.3 s).
+
+**Both formats**
+
+- [ ] Every headline fits: one line in landscape, at most two in portrait, no orphan word
+- [ ] Rubik is the font, not a serif fallback (fallback means Google Fonts failed to load)
+- [ ] Each scene shows the visual its line names, at the moment the word is spoken
+- [ ] Screenshots are readable and not mostly blank; crops cut off no part of the subject
+- [ ] Chips do not cover the subject
+- [ ] Counters show their final values at a time after the last counter's word
+- [ ] The speech bubble shows the words being spoken, with the current word highlighted
+- [ ] The bubble is gone in the finale (it hides 0.6 s after the last word)
+- [ ] The pose matches the scene (welcome, tip, encouraging, thinking, celebration)
+- [ ] The cover keeps its title band; the URL is correct
+
+**Portrait only**
+
+- [ ] Headline, card, mascot and bubble sit inside the yellow Shorts safe box
+- [ ] Nothing important is below y 1025 (the Shorts title and description cover it)
+
+## After rendering
+
+- [ ] `build.sh` printed `quality : OK` for both formats
+- [ ] The final mix is about -14 LUFS, with true peak at or below -1 dBFS
+- [ ] `~/Movies/{book}-promo-30s/` holds exactly two MP4s, with no `-silent` or `-preview`
+- [ ] `OK: no rendered media inside` the repo
+- [ ] Spot-check frames from the MP4 (`ffmpeg -ss T -i FILE -frames:v 1 f.png`) at 1, 12 and 28 s
+- [ ] Tell the user you cannot listen to the audio, and give them the `open` commands
+
+## Common faults seen so far
+
+| Fault | Cause |
+|---|---|
+| 5-8 s of silence at the end | script too short; fixed by auto-spread, or add words |
+| Last line cut off by the finale | script too long; cut words or raise speed |
+| A scene flashes for under a second | two anchors on adjacent words |
+| A counter shows a number like 153 | the frame is mid-count; not a fault |
+| Card overlaps Shorts buttons | layout drift; the portrait card scale must stay at 0.811 or below |
+| An empty bubble lingers | the bubble end is tied to the last word; check `narration.js` exists and is fresh |
