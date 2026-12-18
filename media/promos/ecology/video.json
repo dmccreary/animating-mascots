@@ -25,36 +25,36 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 8.95,
+      "to": 9.725,
       "scene": "shot",
       "caption": "Everything's connected"
     },
     {
-      "from": 8.95,
-      "to": 10.025,
+      "from": 9.725,
+      "to": 10.8,
       "scene": "shot",
       "caption": "Hands-on simulations"
     },
     {
-      "from": 10.025,
-      "to": 13.9,
+      "from": 10.8,
+      "to": 14.675,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 13.9,
-      "to": 19.3,
+      "from": 14.675,
+      "to": 20.075,
       "scene": "stats",
       "caption": "A complete course"
     },
     {
-      "from": 19.3,
-      "to": 23.575,
+      "from": 20.075,
+      "to": 24.35,
       "scene": "shot",
       "caption": "Think like an ecologist"
     },
     {
-      "from": 23.575,
+      "from": 24.35,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every classroom"
@@ -81,38 +81,38 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 10.025
+        "full_from": 10.8
       },
       "bass": {
-        "from": 8.95,
+        "from": 9.725,
         "gain": 0.24
       },
       "hats": {
-        "from": 8.95,
+        "from": 9.725,
         "soft_gain": 0.06,
-        "full_from": 13.9
+        "full_from": 14.675
       },
       "kick": {
-        "from": 10.025,
+        "from": 10.8,
         "gain": 0.6
       },
       "snare": {
-        "from": 13.9,
+        "from": 14.675,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 9.2
+        "t": 9.97
       },
       {
         "type": "click",
-        "t": 10.28
+        "t": 11.05
       },
       {
         "type": "scale",
-        "t": 14.25,
+        "t": 15.03,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -120,18 +120,18 @@
       },
       {
         "type": "click",
-        "t": 19.55
+        "t": 20.32
       },
       {
         "type": "bell",
-        "t": 23.82,
+        "t": 24.6,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 23.94,
+        "t": 24.720000000000002,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16

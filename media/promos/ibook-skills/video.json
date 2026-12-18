@@ -1,0 +1,173 @@
+{
+  "slug": "ibook-skills",
+  "title": "Agent Skills for Intelligent Textbooks: 30-second promo, narrated by Kit the Otter",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "ibook-skills-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 3.73,
+      "scene": "shot",
+      "caption": "Right tool, right task"
+    },
+    {
+      "from": 3.73,
+      "to": 10.71,
+      "scene": "title",
+      "caption": "AI agents that build textbooks"
+    },
+    {
+      "from": 10.71,
+      "to": 12.01,
+      "scene": "shot",
+      "caption": "One skill per step"
+    },
+    {
+      "from": 12.01,
+      "to": 13.26,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 13.26,
+      "to": 15.965,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 15.965,
+      "to": 20.245,
+      "scene": "stats",
+      "caption": "A complete toolkit"
+    },
+    {
+      "from": 20.245,
+      "to": 22.925,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 22.925,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free for every author"
+    }
+  ],
+  "music": {
+    "seed": 77,
+    "bpm": 120,
+    "transpose": -2,
+    "progression": [
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 10.71
+      },
+      "bass": {
+        "from": 3.73,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 3.73,
+        "soft_gain": 0.06,
+        "full_from": 12.01
+      },
+      "kick": {
+        "from": 10.71,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 12.01,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 3.98
+      },
+      {
+        "type": "click",
+        "t": 10.96
+      },
+      {
+        "type": "click",
+        "t": 12.26
+      },
+      {
+        "type": "click",
+        "t": 13.51
+      },
+      {
+        "type": "scale",
+        "t": 16.310000000000002,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 20.5
+      },
+      {
+        "type": "bell",
+        "t": 23.18,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 23.3,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

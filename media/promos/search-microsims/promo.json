@@ -22,7 +22,11 @@
   "speed": 1.1,
   "beats": [
     {
-      "text": "Hi, I'm Bounce! Looking for the perfect simulation?"
+      "text": "Hi!"
+    },
+    {
+      "text": "I'm Bounce! Looking for the perfect simulation?",
+      "gap": 0.05
     },
     {
       "text": "MicroSim Search covers over three thousand seven hundred MicroSims from dozens of free textbooks.",
@@ -50,14 +54,14 @@
       }
     },
     {
-      "beat": 1,
+      "beat": 2,
       "kind": "stats",
       "head": "<em>3,764</em> MicroSims, one search",
       "items": [
         {
           "n": 3764,
           "label": "MicroSims",
-          "word": "three"
+          "word": "over"
         },
         {
           "n": 70,
@@ -70,12 +74,13 @@
           "label": "search facets",
           "word": "textbooks"
         }
-      ]
+      ],
+      "word": "over"
     },
     {
-      "beat": 2,
+      "beat": 3,
       "kind": "shot",
-      "head": "Filter &middot; Find similar &middot; <em>Reuse</em>",
+      "head": "Filter. Find. <em>Reuse.</em>",
       "img": "ws:microsims/media/promo-30s/img/search-filtered.jpg",
       "fit": "fill",
       "origin": "30% 20%",
@@ -85,7 +90,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "Bloom's",
       "kind": "shot",
       "img": "ws:search-microsims/docs/sims/blooms-taxonomy-pyramid/blooms-taxonomy-pyramid.png",
@@ -95,7 +100,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "similar",
       "kind": "shot",
       "img": "ws:microsims/media/promo-30s/img/search-similar.jpg",
@@ -107,24 +112,14 @@
       }
     },
     {
-      "beat": 2,
-      "word": "map",
-      "kind": "shot",
-      "img": "ws:search-microsims/docs/sims/pca-map/pca-map.jpg",
-      "chip": {
-        "tag": "Search",
-        "text": "A map of meaning"
-      }
-    },
-    {
-      "beat": 3,
+      "beat": 4,
       "kind": "title",
       "head": null,
       "big": "No server. <em>No sign-up.</em>",
       "small": "Everything runs in your browser"
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "cover",
       "head": "Find one. <em>Reuse it.</em>",
       "free": "Free to use",

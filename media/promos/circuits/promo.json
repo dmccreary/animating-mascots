@@ -31,7 +31,11 @@
   "speed": 1.1,
   "beats": [
     {
-      "text": "Hi, I'm Sparky the Lightbulb!"
+      "text": "Hi!"
+    },
+    {
+      "text": "I'm Sparky the Lightbulb!",
+      "gap": 0.05
     },
     {
       "text": "Circuits One is a college course in analog circuits, with a focus on audio signals.",
@@ -63,7 +67,7 @@
       }
     },
     {
-      "beat": 1,
+      "beat": 2,
       "word": "audio",
       "kind": "shot",
       "pose": "tip",
@@ -75,7 +79,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "phasors",
       "kind": "shot",
       "head": "See the <em>math move</em>",
@@ -86,17 +90,7 @@
       }
     },
     {
-      "beat": 2,
-      "word": "Euler's",
-      "kind": "shot",
-      "img": "ws:circuits/docs/sims/euler-circle/euler-circle.png",
-      "chip": {
-        "tag": "MicroSim",
-        "text": "Euler's Formula"
-      }
-    },
-    {
-      "beat": 2,
+      "beat": 3,
       "word": "water",
       "kind": "shot",
       "img": "ws:circuits/docs/sims/water-flow-analogy/water-flow-analogy.png",
@@ -106,7 +100,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -130,7 +124,7 @@
       ]
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "title",
       "pose": "thinking",
       "head": null,
@@ -145,7 +139,7 @@
       ]
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every engineer</em>",

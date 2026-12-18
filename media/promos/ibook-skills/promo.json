@@ -31,7 +31,11 @@
   "speed": 1.1,
   "beats": [
     {
-      "text": "Hi, I'm Kit the Otter! Right tool, right task!"
+      "text": "Hi!"
+    },
+    {
+      "text": "I'm Kit the Otter! Right tool, right task!",
+      "gap": 0.05
     },
     {
       "text": "Agent Skills for Intelligent Textbooks shows teachers and authors how AI agents can build a whole textbook.",
@@ -56,20 +60,12 @@
       "kind": "shot",
       "pose": "welcome",
       "head": "Right tool, <em>right task</em>",
-      "img": "ws:ibook-skills/docs/sims/claude-code-tshirt-design/claude-code-tshirt-design.png",
-      "size": [
-        800,
-        600
-      ],
-      "crop": [
-        0,
-        0,
-        800,
-        230
-      ]
+      "img": "ws:ibook-skills/docs/img/cover.png",
+      "fit": "fill",
+      "bg": false
     },
     {
-      "beat": 1,
+      "beat": 2,
       "kind": "title",
       "pose": "tip",
       "head": "AI agents that <em>build textbooks</em>",
@@ -77,7 +73,7 @@
       "small": "For teachers and textbook authors"
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "course",
       "kind": "shot",
       "head": "One skill <em>per step</em>",
@@ -98,7 +94,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "learning",
       "kind": "shot",
       "img": "ws:ibook-skills/docs/sims/graph-viewer/graph-viewer.png",
@@ -118,7 +114,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "chapters",
       "kind": "title",
       "big": "Chapters, quizzes, <em>simulations</em>",
@@ -140,7 +136,7 @@
       ]
     },
     {
-      "beat": 3,
+      "beat": 4,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>toolkit</em>",
@@ -163,7 +159,7 @@
       ]
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "title",
       "pose": "thinking",
       "head": null,
@@ -171,7 +167,7 @@
       "small": "Token-frugal by design"
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every author</em>",

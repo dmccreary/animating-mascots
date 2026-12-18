@@ -31,7 +31,11 @@
   "speed": 1.1,
   "beats": [
     {
-      "text": "Hi, I'm Gregor! Let's investigate!"
+      "text": "Hi!"
+    },
+    {
+      "text": "I'm Gregor! Let's investigate!",
+      "gap": 0.05
     },
     {
       "text": "Biology is an interactive course for advanced high school students, from molecules to ecosystems.",
@@ -63,7 +67,7 @@
       }
     },
     {
-      "beat": 1,
+      "beat": 2,
       "kind": "title",
       "pose": "tip",
       "head": "From molecules <em>to ecosystems</em>",
@@ -71,7 +75,7 @@
       "small": "For advanced high school students, grades 11-12"
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "animal",
       "kind": "grid",
       "head": "Diagrams you can <em>explore</em>",
@@ -97,7 +101,7 @@
       ]
     },
     {
-      "beat": 3,
+      "beat": 4,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -120,7 +124,7 @@
       ]
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "shot",
       "pose": "thinking",
       "head": "What does the <em>evidence</em> say?",
@@ -131,7 +135,7 @@
       }
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every investigator</em>",

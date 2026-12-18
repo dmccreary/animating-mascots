@@ -21,8 +21,8 @@ FAILED=()
 for b in "${BOOKS[@]}"; do
   echo; echo "################ $b"
   if [ "$b" = microsims ]; then
-    VIDEO_OUT_DIR="$HOME/Movies/microsims-promo-30s" "$WS/microsims/media/promo-30s/build.sh" ${OPTS[@]+"${OPTS[@]}"} || FAILED+=("$b")
-    rm -f "$HOME/Movies/microsims-promo-30s/"*-silent.mp4   # no silent versions are kept
+    VIDEO_OUT_DIR="$HOME/Movies/MicroSims-Promos" "$WS/microsims/media/promo-30s/build.sh" ${OPTS[@]+"${OPTS[@]}"} || FAILED+=("$b")
+    rm -f "$HOME/Movies/MicroSims-Promos/"*-silent.mp4   # no silent versions are kept
   else
     "$HERE/_shared/build.sh" "$HERE/$b" ${OPTS[@]+"${OPTS[@]}"} || FAILED+=("$b")
   fi

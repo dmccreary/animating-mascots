@@ -25,48 +25,42 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 3.35,
+      "to": 5.675,
       "scene": "shot",
       "caption": "Find the perfect simulation"
     },
     {
-      "from": 3.35,
-      "to": 9.575,
+      "from": 5.675,
+      "to": 11.375,
       "scene": "stats",
       "caption": "3,764 MicroSims, one search"
     },
     {
-      "from": 9.575,
-      "to": 11.2,
+      "from": 11.375,
+      "to": 13.0,
       "scene": "shot",
-      "caption": "Filter &middot; Find similar &middot; Reuse"
+      "caption": "Filter. Find. Reuse."
     },
     {
-      "from": 11.2,
-      "to": 12.575,
-      "scene": "shot",
-      "caption": ""
-    },
-    {
-      "from": 12.575,
-      "to": 13.425,
+      "from": 13.0,
+      "to": 14.375,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 13.425,
-      "to": 14.825,
+      "from": 14.375,
+      "to": 17.525,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 14.825,
-      "to": 18.525,
+      "from": 17.525,
+      "to": 22.125,
       "scene": "title",
       "caption": ""
     },
     {
-      "from": 18.525,
+      "from": 22.125,
       "to": 30.0,
       "scene": "cover",
       "caption": "Find one. Reuse it."
@@ -93,30 +87,30 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 9.575
+        "full_from": 11.375
       },
       "bass": {
-        "from": 3.35,
+        "from": 5.675,
         "gain": 0.24
       },
       "hats": {
-        "from": 3.35,
+        "from": 5.675,
         "soft_gain": 0.06,
-        "full_from": 11.2
+        "full_from": 13.0
       },
       "kick": {
-        "from": 9.575,
+        "from": 11.375,
         "gain": 0.6
       },
       "snare": {
-        "from": 11.2,
+        "from": 13.0,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "scale",
-        "t": 3.7,
+        "t": 6.02,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -124,34 +118,30 @@
       },
       {
         "type": "click",
-        "t": 9.82
+        "t": 11.62
       },
       {
         "type": "click",
-        "t": 11.45
+        "t": 13.25
       },
       {
         "type": "click",
-        "t": 12.82
+        "t": 14.62
       },
       {
         "type": "click",
-        "t": 13.68
-      },
-      {
-        "type": "click",
-        "t": 15.07
+        "t": 17.77
       },
       {
         "type": "bell",
-        "t": 18.77,
+        "t": 22.38,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 18.89,
+        "t": 22.5,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16

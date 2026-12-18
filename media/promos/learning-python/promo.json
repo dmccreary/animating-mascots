@@ -31,7 +31,11 @@
   "speed": 1.1,
   "beats": [
     {
-      "text": "Hi, I'm Monty! Let's code it together!"
+      "text": "Hi!"
+    },
+    {
+      "text": "I'm Monty! Let's code it together!",
+      "gap": 0.05
     },
     {
       "text": "Learning Python takes you from coding with blocks to writing real Python, right in your browser.",
@@ -56,14 +60,14 @@
       "kind": "shot",
       "pose": "welcome",
       "head": "Let's code it <em>together!</em>",
-      "img": "ws:learning-python/docs/sims/fractal-tree-explorer/fractal-tree-explorer.png",
+      "img": "ws:learning-python/docs/sims/modulo-clock/modulo-clock.png",
       "chip": {
         "tag": "MicroSim",
-        "text": "Fractal Tree Explorer"
+        "text": "Modulo Clock"
       }
     },
     {
-      "beat": 1,
+      "beat": 2,
       "kind": "title",
       "pose": "tip",
       "head": "From blocks <em>to real code</em>",
@@ -78,7 +82,7 @@
       ]
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "fractal",
       "kind": "shot",
       "head": "Learn by <em>playing</em>",
@@ -89,7 +93,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "colors",
       "kind": "shot",
       "img": "ws:learning-python/docs/sims/rgb-color-mixer/rgb-color-mixer.png",
@@ -99,7 +103,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "Venn",
       "kind": "shot",
       "img": "ws:learning-python/docs/sims/set-operations-venn/set-operations-venn.png",
@@ -109,7 +113,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -132,7 +136,7 @@
       ]
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "shot",
       "pose": "thinking",
       "head": "Ages <em>10-14</em>",
@@ -143,7 +147,7 @@
       }
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every young coder</em>",

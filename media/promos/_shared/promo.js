@@ -222,7 +222,7 @@
       var sp=el('span','w',ce); sp.textContent=w.text; if(j<c.length-1)ce.appendChild(document.createTextNode(' '));
       var next=c[j+1]?c[j+1].s:w.e+120; win(sp,w.s-40,Math.max(w.e,next-40),ONW,OFFW);
     });
-    var a=c[0].s-150, nxt=chunks[i+1], b=nxt&&nxt[0].s-c[c.length-1].e<900?nxt[0].s-150:c[c.length-1].e+700;
+    var a=c[0].s-150, nxt=chunks[i+1], b=nxt&&nxt[0].s-c[c.length-1].e<2500?nxt[0].s-150:c[c.length-1].e+700;
     win(ce,a,b,{opacity:1},{opacity:0});
   });
 

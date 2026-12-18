@@ -56,7 +56,8 @@ def speak(spec, work):
     A line starts at its "at" second, or right after the line before it plus a short gap
     ("gap", default 0.05 s; Kokoro adds about 0.35 s of silence around every clip). If the
     script would end well before TARGET_END_MS, the spare time is shared out between the
-    lines (at most MAX_EXTRA_GAP_MS each), so the video has no long silence at the end."""
+    lines (at most MAX_EXTRA_GAP_MS each), so the video has no long silence at the end.
+    A line with its own "gap" keeps exactly that pause: the spare time goes elsewhere."""
     beats = spec["beats"]
     clips = [clip_for(b["text"], spec["voice"], spec.get("speed", 1.0)) for b in beats]
     words = [[w for seg in c["segments"] for w in seg["pieces"]] for _, c in clips]
@@ -69,13 +70,13 @@ def speak(spec, work):
             elif i == 0:
                 sh = 400
             else:
-                sh = prev_end + round(b.get("gap", spec.get("gap", 0.05)) * 1000) + extra
+                sh = prev_end + round(b.get("gap", spec.get("gap", 0.05)) * 1000) + (0 if "gap" in b else extra)
             shifts.append(sh)
             prev_end = sh + (words[i][-1]["endMs"] if words[i] else clips[i][1]["durationMs"])
         return shifts, prev_end
 
     shifts, natural_end = place(0)
-    free = sum(1 for i, b in enumerate(beats) if i and "at" not in b)
+    free = sum(1 for i, b in enumerate(beats) if i and "at" not in b and "gap" not in b)
     if free and natural_end < TARGET_END_MS:
         extra = min(MAX_EXTRA_GAP_MS, (TARGET_END_MS - natural_end) // free)
         shifts, _ = place(extra)

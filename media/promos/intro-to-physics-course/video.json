@@ -25,42 +25,42 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 9.15,
+      "to": 9.67,
       "scene": "shot",
       "caption": "Physics you can play with"
     },
     {
-      "from": 9.15,
-      "to": 10.4,
+      "from": 9.67,
+      "to": 10.92,
       "scene": "shot",
       "caption": "See the invisible"
     },
     {
-      "from": 10.4,
-      "to": 11.875,
+      "from": 10.92,
+      "to": 12.395,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 11.875,
-      "to": 14.15,
+      "from": 12.395,
+      "to": 14.93,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 14.15,
-      "to": 19.35,
+      "from": 14.93,
+      "to": 20.39,
       "scene": "stats",
       "caption": "A full-year course"
     },
     {
-      "from": 19.35,
-      "to": 21.75,
+      "from": 20.39,
+      "to": 23.05,
       "scene": "title",
       "caption": ""
     },
     {
-      "from": 21.75,
+      "from": 23.05,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every classroom"
@@ -87,42 +87,42 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 10.4
+        "full_from": 10.92
       },
       "bass": {
-        "from": 9.15,
+        "from": 9.67,
         "gain": 0.24
       },
       "hats": {
-        "from": 9.15,
+        "from": 9.67,
         "soft_gain": 0.06,
-        "full_from": 11.875
+        "full_from": 12.395
       },
       "kick": {
-        "from": 10.4,
+        "from": 10.92,
         "gain": 0.6
       },
       "snare": {
-        "from": 11.875,
+        "from": 12.395,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 9.4
+        "t": 9.92
       },
       {
         "type": "click",
-        "t": 10.65
+        "t": 11.17
       },
       {
         "type": "click",
-        "t": 12.12
+        "t": 12.64
       },
       {
         "type": "scale",
-        "t": 14.5,
+        "t": 15.28,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -130,18 +130,18 @@
       },
       {
         "type": "click",
-        "t": 19.6
+        "t": 20.64
       },
       {
         "type": "bell",
-        "t": 22.0,
+        "t": 23.3,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 22.12,
+        "t": 23.42,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16
