@@ -25,36 +25,36 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 9.67,
+      "to": 9.925,
       "scene": "shot",
       "caption": "Physics you can play with"
     },
     {
-      "from": 9.67,
-      "to": 10.92,
+      "from": 9.925,
+      "to": 11.175,
       "scene": "shot",
       "caption": "See the invisible"
     },
     {
-      "from": 10.92,
-      "to": 12.395,
+      "from": 11.175,
+      "to": 12.65,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 12.395,
-      "to": 14.93,
+      "from": 12.65,
+      "to": 15.1,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 14.93,
-      "to": 20.39,
+      "from": 15.1,
+      "to": 20.475,
       "scene": "stats",
       "caption": "A full-year course"
     },
     {
-      "from": 20.39,
+      "from": 20.475,
       "to": 23.05,
       "scene": "title",
       "caption": ""
@@ -87,42 +87,42 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 10.92
+        "full_from": 11.175
       },
       "bass": {
-        "from": 9.67,
+        "from": 9.925,
         "gain": 0.24
       },
       "hats": {
-        "from": 9.67,
+        "from": 9.925,
         "soft_gain": 0.06,
-        "full_from": 12.395
+        "full_from": 12.65
       },
       "kick": {
-        "from": 10.92,
+        "from": 11.175,
         "gain": 0.6
       },
       "snare": {
-        "from": 12.395,
+        "from": 12.65,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 9.92
+        "t": 10.18
       },
       {
         "type": "click",
-        "t": 11.17
+        "t": 11.43
       },
       {
         "type": "click",
-        "t": 12.64
+        "t": 12.9
       },
       {
         "type": "scale",
-        "t": 15.28,
+        "t": 15.45,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -130,7 +130,7 @@
       },
       {
         "type": "click",
-        "t": 20.64
+        "t": 20.73
       },
       {
         "type": "bell",

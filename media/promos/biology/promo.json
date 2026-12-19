@@ -35,7 +35,7 @@
     },
     {
       "text": "I'm Gregor! Let's investigate!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Biology is an interactive course for advanced high school students, from molecules to ecosystems.",

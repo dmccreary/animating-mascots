@@ -20,9 +20,10 @@ scenes) and `video.json` (formats, storyboard and music), both generated. The pa
 | `mascot.frame`, `mascot.seed` | bounce | `"ws:bounce-avatar/frame.html"`, `7` |
 | `theme` | no | CSS colors: `accent` (kicker, numbers, URL), `accent2` (`<em>`, pills), `word` (the spoken-word highlight), `bg1`/`bg2`/`bg3` (background gradient), `glow` |
 | `voice`, `speed` | yes | a Kokoro voice (`am_*`/`af_*`), and 1.05-1.15 |
-| `gap` | no | default pause between lines, in seconds (0.05) |
+| `gap` | no | default pause between lines, in seconds (0.05), added to the silence the voice leaves around each clip |
+| beat `pause` | no | exact silence in seconds from the previous line's last word to this line's first word; use 0.4 on the line after "Hi!" |
 | `bubbleChars` | no | max characters per speech-bubble chunk (38) |
-| `beats` | yes | the script: `[{text, gap?, at?}]` |
+| `beats` | yes | the script: `[{text, gap?, at?}]`. The first two are always `"Hi!"` and `"I'm {name}! ..."` with `"pause": 0.4`. A beat's own `gap` or `pause` is not stretched by auto-spread |
 | `scenes` | yes | the picture: see below |
 | `music` | no | `seed`, `bpm` (112-128), `transpose`, `progression` (from C, G, Am, F, Dm, Em), `final_chord`, extra `accents` |
 

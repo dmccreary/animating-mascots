@@ -26,20 +26,19 @@
     },
     {
       "text": "I'm Bounce! Looking for the perfect simulation?",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
-      "text": "MicroSim Search covers over three thousand seven hundred MicroSims from dozens of free textbooks.",
-      "gap": 0.25
+      "text": "MicroSim Search covers over three thousand seven hundred MicroSims from dozens of free textbooks."
     },
     {
       "text": "Filter by subject, grade and Bloom's level, then find similar ones on a map of meaning."
     },
     {
-      "text": "It all runs right in your browser, with no server and no sign-up."
+      "text": "It all runs right in your browser, with no server, no sign-up and no cost."
     },
     {
-      "text": "MicroSim Search. Find one, and reuse it today."
+      "text": "MicroSim Search. Find the right MicroSim, and use it in your class today."
     }
   ],
   "scenes": [

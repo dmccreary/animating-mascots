@@ -35,11 +35,10 @@
     },
     {
       "text": "I'm Bailey the Beaver!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
-      "text": "In ecology, everything's connected, and here you can watch it happen.",
-      "gap": 0.25
+      "text": "In ecology, everything's connected, and here you can watch it happen."
     },
     {
       "text": "Explore carbon cycles, rain shadows and energy pyramids in eighty-three hands-on simulations."

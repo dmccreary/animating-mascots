@@ -31,11 +31,14 @@
   "speed": 1.1,
   "beats": [
     {
-      "text": "Hi, I'm Bailey the Beaver!"
+      "text": "Hi!"
     },
     {
-      "text": "In ecology, everything's connected, and here you can watch it happen.",
-      "gap": 0.25
+      "text": "I'm Bailey the Beaver!",
+      "pause": 0.4
+    },
+    {
+      "text": "In ecology, everything's connected, and here you can watch it happen."
     },
     {
       "text": "Explore carbon cycles, rain shadows and energy pyramids in eighty-three hands-on simulations."
@@ -63,7 +66,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "rain",
       "kind": "shot",
       "pose": "tip",
@@ -75,7 +78,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "word": "energy",
       "kind": "shot",
       "img": "ws:ecology/docs/sims/energy-pyramid/energy-pyramid.png",
@@ -85,7 +88,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -108,7 +111,7 @@
       ]
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "shot",
       "pose": "thinking",
       "head": "Think like an <em>ecologist</em>",
@@ -119,7 +122,7 @@
       }
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every classroom</em>",

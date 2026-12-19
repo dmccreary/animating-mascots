@@ -35,7 +35,7 @@
     },
     {
       "text": "I'm Sparky the Lightbulb!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Circuits One is a college course in analog circuits, with a focus on audio signals.",

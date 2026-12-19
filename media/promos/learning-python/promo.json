@@ -35,7 +35,7 @@
     },
     {
       "text": "I'm Monty! Let's code it together!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Learning Python takes you from coding with blocks to writing real Python, right in your browser.",

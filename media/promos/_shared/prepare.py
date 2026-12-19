@@ -57,7 +57,9 @@ def speak(spec, work):
     ("gap", default 0.05 s; Kokoro adds about 0.35 s of silence around every clip). If the
     script would end well before TARGET_END_MS, the spare time is shared out between the
     lines (at most MAX_EXTRA_GAP_MS each), so the video has no long silence at the end.
-    A line with its own "gap" keeps exactly that pause: the spare time goes elsewhere."""
+    A line with its own "gap" keeps exactly that pause: the spare time goes elsewhere. A line
+    with "pause" starts exactly that many seconds after the last word before it (word to word,
+    whatever silence the voice adds), which is how "Hi!" gets the same pause in every promo."""
     beats = spec["beats"]
     clips = [clip_for(b["text"], spec["voice"], spec.get("speed", 1.0)) for b in beats]
     words = [[w for seg in c["segments"] for w in seg["pieces"]] for _, c in clips]
@@ -69,6 +71,8 @@ def speak(spec, work):
                 sh = round(b["at"] * 1000)
             elif i == 0:
                 sh = 400
+            elif "pause" in b and words[i]:  # exact silence from the last word before to this line's first word
+                sh = prev_end + round(b["pause"] * 1000) - words[i][0]["startMs"]
             else:
                 sh = prev_end + round(b.get("gap", spec.get("gap", 0.05)) * 1000) + (0 if "gap" in b else extra)
             shifts.append(sh)
@@ -76,7 +80,7 @@ def speak(spec, work):
         return shifts, prev_end
 
     shifts, natural_end = place(0)
-    free = sum(1 for i, b in enumerate(beats) if i and "at" not in b and "gap" not in b)
+    free = sum(1 for i, b in enumerate(beats) if i and "at" not in b and "gap" not in b and "pause" not in b)
     if free and natural_end < TARGET_END_MS:
         extra = min(MAX_EXTRA_GAP_MS, (TARGET_END_MS - natural_end) // free)
         shifts, _ = place(extra)
@@ -96,9 +100,9 @@ def speak(spec, work):
     chains = "".join(f"[{k}:a]aresample=48000,adelay={d}|{d}[a{k}];" for k, d in enumerate(shifts))
     mix = "".join(f"[a{k}]" for k in range(len(shifts)))
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", *inputs, "-filter_complex",
-                    f"{chains}{mix}amix=inputs={len(shifts)}:normalize=0,apad,atrim=0:{DURATION},"
+                    f"{chains}{mix}amix=inputs={len(shifts)}:normalize=0,apad=whole_dur={DURATION},"
                     f"aformat=channel_layouts=stereo[out]",
-                    "-map", "[out]", "-ar", "48000", str(work / "narration.wav")], check=True)
+                    "-map", "[out]", "-t", str(DURATION), "-ar", "48000", str(work / "narration.wav")], check=True)
     return segments
 
 

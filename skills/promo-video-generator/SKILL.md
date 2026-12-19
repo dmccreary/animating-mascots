@@ -106,8 +106,8 @@ lip-sync rig. Tell the user the book has no mascot of its own.
 
 ### 3. Write the script and storyboard
 
-Read `references/script-guide.md`. In short: 5-6 lines and 57-73 words. Open with "Hi, I'm
-{name}!" plus the catchphrase. Then say what the book is and who it is for, name three visuals
+Read `references/script-guide.md`. In short: 6-7 lines (counting "Hi!") and 57-73 words. Open with "Hi!" as a
+line of its own, then "I'm {name}!" plus the catchphrase: the pause after "Hi" is required. Then say what the book is and who it is for, name three visuals
 as you show them, give a numbers line, add a character line, and close with "{Title}. Free
 online, for every {reader}." Anchor each scene to the word that names it.
 

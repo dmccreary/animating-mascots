@@ -25,48 +25,48 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 3.73,
+      "to": 4.1,
       "scene": "shot",
       "caption": "Right tool, right task"
     },
     {
-      "from": 3.73,
-      "to": 10.71,
+      "from": 4.1,
+      "to": 10.987,
       "scene": "title",
       "caption": "AI agents that build textbooks"
     },
     {
-      "from": 10.71,
-      "to": 12.01,
+      "from": 10.987,
+      "to": 12.287,
       "scene": "shot",
       "caption": "One skill per step"
     },
     {
-      "from": 12.01,
-      "to": 13.26,
+      "from": 12.287,
+      "to": 13.537,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 13.26,
-      "to": 15.965,
+      "from": 13.537,
+      "to": 16.149,
       "scene": "title",
       "caption": ""
     },
     {
-      "from": 15.965,
-      "to": 20.245,
+      "from": 16.149,
+      "to": 20.336,
       "scene": "stats",
       "caption": "A complete toolkit"
     },
     {
-      "from": 20.245,
-      "to": 22.925,
+      "from": 20.336,
+      "to": 22.923,
       "scene": "title",
       "caption": ""
     },
     {
-      "from": 22.925,
+      "from": 22.923,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every author"
@@ -93,46 +93,46 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 10.71
+        "full_from": 10.987
       },
       "bass": {
-        "from": 3.73,
+        "from": 4.1,
         "gain": 0.24
       },
       "hats": {
-        "from": 3.73,
+        "from": 4.1,
         "soft_gain": 0.06,
-        "full_from": 12.01
+        "full_from": 12.287
       },
       "kick": {
-        "from": 10.71,
+        "from": 10.987,
         "gain": 0.6
       },
       "snare": {
-        "from": 12.01,
+        "from": 12.287,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 3.98
+        "t": 4.35
       },
       {
         "type": "click",
-        "t": 10.96
+        "t": 11.24
       },
       {
         "type": "click",
-        "t": 12.26
+        "t": 12.54
       },
       {
         "type": "click",
-        "t": 13.51
+        "t": 13.79
       },
       {
         "type": "scale",
-        "t": 16.310000000000002,
+        "t": 16.5,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -140,18 +140,18 @@
       },
       {
         "type": "click",
-        "t": 20.5
+        "t": 20.59
       },
       {
         "type": "bell",
-        "t": 23.18,
+        "t": 23.17,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 23.3,
+        "t": 23.290000000000003,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16

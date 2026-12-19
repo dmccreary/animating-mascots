@@ -30,7 +30,7 @@
     },
     {
       "text": "I'm Bounce! I'm a bouncing ball, so physics is kind of my thing.",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Introduction to Physics turns a year of high school physics into things you can play with.",

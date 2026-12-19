@@ -35,7 +35,7 @@
     },
     {
       "text": "I'm Monty! Let's build something amazing!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Learning MicroPython shows you how to program real hardware with a four-dollar Raspberry Pi Pico.",

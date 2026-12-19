@@ -35,7 +35,7 @@
     },
     {
       "text": "I'm Kit the Otter! Right tool, right task!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Agent Skills for Intelligent Textbooks shows teachers and authors how AI agents can build a whole textbook.",

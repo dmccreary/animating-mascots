@@ -25,48 +25,48 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 3.28,
+      "to": 3.375,
       "scene": "shot",
       "caption": "Let's code it together!"
     },
     {
-      "from": 3.28,
-      "to": 9.61,
+      "from": 3.375,
+      "to": 9.681,
       "scene": "title",
       "caption": "From blocks to real code"
     },
     {
-      "from": 9.61,
-      "to": 10.81,
+      "from": 9.681,
+      "to": 10.881,
       "scene": "shot",
       "caption": "Learn by playing"
     },
     {
-      "from": 10.81,
-      "to": 12.36,
+      "from": 10.881,
+      "to": 12.431,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 12.36,
-      "to": 14.29,
+      "from": 12.431,
+      "to": 14.337,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 14.29,
-      "to": 19.745,
+      "from": 14.337,
+      "to": 19.768,
       "scene": "stats",
       "caption": "A complete course"
     },
     {
-      "from": 19.745,
-      "to": 23.75,
+      "from": 19.768,
+      "to": 23.749,
       "scene": "shot",
       "caption": "Ages 10-14"
     },
     {
-      "from": 23.75,
+      "from": 23.749,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every young coder"
@@ -93,46 +93,46 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 9.61
+        "full_from": 9.681
       },
       "bass": {
-        "from": 3.28,
+        "from": 3.375,
         "gain": 0.24
       },
       "hats": {
-        "from": 3.28,
+        "from": 3.375,
         "soft_gain": 0.06,
-        "full_from": 10.81
+        "full_from": 10.881
       },
       "kick": {
-        "from": 9.61,
+        "from": 9.681,
         "gain": 0.6
       },
       "snare": {
-        "from": 10.81,
+        "from": 10.881,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 3.53
+        "t": 3.62
       },
       {
         "type": "click",
-        "t": 9.86
+        "t": 9.93
       },
       {
         "type": "click",
-        "t": 11.06
+        "t": 11.13
       },
       {
         "type": "click",
-        "t": 12.61
+        "t": 12.68
       },
       {
         "type": "scale",
-        "t": 14.639999999999999,
+        "t": 14.69,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -140,7 +140,7 @@
       },
       {
         "type": "click",
-        "t": 20.0
+        "t": 20.02
       },
       {
         "type": "bell",

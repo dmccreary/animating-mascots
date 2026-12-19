@@ -4,7 +4,8 @@
 
 | Line | About | Purpose | Example (Ecology, Bailey the Beaver) |
 |---|---|---|---|
-| 1 | 0-3 s | hook: name + catchphrase | "Hi, I'm Bailey the Beaver!" |
+| 1 | 0-1 s | greeting, a line of its own | "Hi!" |
+| 1b | 1-3 s | hook: name + catchphrase | "I'm Bailey the Beaver!" |
 | 2 | 3-8 s | what the book is (and for whom) | "In ecology, everything's connected, and here you can watch it happen." |
 | 3 | 8-14 s | three named visuals, one scene each | "Explore carbon cycles, rain shadows and energy pyramids in eighty-three hands-on simulations." |
 | 4 | 14-19 s | the numbers line (stats scene) | "Seventeen chapters, three hundred eighty concepts, and a quiz for every chapter." |
@@ -35,9 +36,17 @@
 
 ## Pauses
 
+**Rule: "Hi!" is always a line of its own.** Never write "Hi, I'm Volt!" as one line: Kokoro
+barely pauses at a comma, so the greeting runs straight into the name. Split it into two beats,
+`{"text": "Hi!"}` then `{"text": "I'm Volt! Let's light it up!", "pause": 0.4}`. `pause` is the
+silence from the end of "Hi" to the start of "I'm", measured word to word, so it comes out the
+same 0.4 s for every voice. (The trailing silence Kokoro adds varies from voice to voice, so a
+plain `gap` gives anywhere from 0.25 to 0.45 s.) Auto-spread never stretches a `pause`. Every promo, including hand-built ones like the MicroSims promo, follows this rule.
+
 Kokoro adds about 0.35 s of silence around every clip, so lines already sound separated with
-the default `gap` (0.05 s). Add `"gap": 0.25` after a line that needs a breath, typically line
-1. `prepare.py` adds up to 0.9 s more per gap when a script runs short. Pin a line with `"at"`
+the default `gap` (0.05 s). Add `"gap": 0.25` before a line that needs a longer breath. `prepare.py` adds up to 0.9 s more
+per gap when a script runs short, except before a line that sets its own `gap`: that pause stays
+exactly as written. Pin a line with `"at"`
 only to sync with something exact.
 
 ## Voices

@@ -35,7 +35,7 @@
     },
     {
       "text": "I'm Volt! Let's light it up!",
-      "gap": 0.05
+      "pause": 0.4
     },
     {
       "text": "Beginning Electronics teaches circuits on a breadboard, with no soldering and no coding.",
