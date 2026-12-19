@@ -25,36 +25,36 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 3.2,
+      "to": 3.94,
       "scene": "shot",
       "caption": "Let's investigate!"
     },
     {
-      "from": 3.2,
-      "to": 10.125,
+      "from": 3.94,
+      "to": 10.805,
       "scene": "title",
       "caption": "From molecules to ecosystems"
     },
     {
-      "from": 10.125,
-      "to": 14.875,
+      "from": 10.805,
+      "to": 15.495,
       "scene": "grid",
       "caption": "Diagrams you can explore"
     },
     {
-      "from": 14.875,
-      "to": 19.775,
+      "from": 15.495,
+      "to": 20.335,
       "scene": "stats",
       "caption": "A complete course"
     },
     {
-      "from": 19.775,
-      "to": 23.6,
+      "from": 20.335,
+      "to": 24.1,
       "scene": "shot",
       "caption": "What does the evidence say?"
     },
     {
-      "from": 23.6,
+      "from": 24.1,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every investigator"
@@ -81,50 +81,50 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 10.125
+        "full_from": 10.805
       },
       "bass": {
-        "from": 3.2,
+        "from": 3.94,
         "gain": 0.24
       },
       "hats": {
-        "from": 3.2,
+        "from": 3.94,
         "soft_gain": 0.06,
-        "full_from": 14.875
+        "full_from": 15.495
       },
       "kick": {
-        "from": 10.125,
+        "from": 10.805,
         "gain": 0.6
       },
       "snare": {
-        "from": 14.875,
+        "from": 15.495,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 3.45
+        "t": 4.19
       },
       {
         "type": "click",
-        "t": 10.38
+        "t": 11.05
       },
       {
         "type": "click",
-        "t": 10.56
+        "t": 11.23
       },
       {
         "type": "click",
-        "t": 10.74
+        "t": 11.41
       },
       {
         "type": "click",
-        "t": 10.92
+        "t": 11.59
       },
       {
         "type": "scale",
-        "t": 15.219999999999999,
+        "t": 15.84,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -132,18 +132,18 @@
       },
       {
         "type": "click",
-        "t": 20.02
+        "t": 20.59
       },
       {
         "type": "bell",
-        "t": 23.85,
+        "t": 24.35,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 23.970000000000002,
+        "t": 24.470000000000002,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16

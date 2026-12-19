@@ -25,42 +25,42 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 6.9,
+      "to": 7.11,
       "scene": "shot",
       "caption": "Analog circuits, alive"
     },
     {
-      "from": 6.9,
-      "to": 9.35,
+      "from": 7.11,
+      "to": 9.56,
       "scene": "shot",
       "caption": "Built around audio"
     },
     {
-      "from": 9.35,
-      "to": 12.0,
+      "from": 9.56,
+      "to": 12.21,
       "scene": "shot",
       "caption": "See the math move"
     },
     {
-      "from": 12.0,
-      "to": 13.8,
+      "from": 12.21,
+      "to": 14.01,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 13.8,
-      "to": 18.8,
+      "from": 14.01,
+      "to": 19.01,
       "scene": "stats",
       "caption": "A complete course"
     },
     {
-      "from": 18.8,
-      "to": 23.45,
+      "from": 19.01,
+      "to": 23.66,
       "scene": "title",
       "caption": ""
     },
     {
-      "from": 23.45,
+      "from": 23.66,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every engineer"
@@ -87,42 +87,42 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 9.35
+        "full_from": 9.56
       },
       "bass": {
-        "from": 6.9,
+        "from": 7.11,
         "gain": 0.24
       },
       "hats": {
-        "from": 6.9,
+        "from": 7.11,
         "soft_gain": 0.06,
-        "full_from": 12.0
+        "full_from": 12.21
       },
       "kick": {
-        "from": 9.35,
+        "from": 9.56,
         "gain": 0.6
       },
       "snare": {
-        "from": 12.0,
+        "from": 12.21,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 7.15
+        "t": 7.36
       },
       {
         "type": "click",
-        "t": 9.6
+        "t": 9.81
       },
       {
         "type": "click",
-        "t": 12.25
+        "t": 12.46
       },
       {
         "type": "scale",
-        "t": 14.15,
+        "t": 14.36,
         "step": 0.075,
         "preset": "pentatonic12",
         "dur": 0.14,
@@ -130,18 +130,18 @@
       },
       {
         "type": "click",
-        "t": 19.05
+        "t": 19.26
       },
       {
         "type": "bell",
-        "t": 23.7,
+        "t": 23.91,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 23.82,
+        "t": 24.03,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16

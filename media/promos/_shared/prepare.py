@@ -26,6 +26,8 @@ import re
 import subprocess
 import sys
 
+import numpy as np
+
 SHARED = pathlib.Path(__file__).resolve().parent
 WS = SHARED.parents[3]  # ~/Documents/ws: the book repos and bounce-avatar sit here
 BOUNCE = pathlib.Path(os.environ.get("BOUNCE_AVATAR", WS / "bounce-avatar"))
@@ -36,6 +38,7 @@ LEAD_MS = 250  # a scene appears this long before the word that names it
 
 CACHE = pathlib.Path(os.environ.get("PROMO_VOICE_CACHE", pathlib.Path.home() / "Library/Caches/book-promo-voices"))
 TARGET_END_MS = 27000   # the last line should end about here, before the finale
+SILENCE_DB = -42        # quieter than this counts as silence when a "pause" is measured
 MAX_EXTRA_GAP_MS = 900  # at most this much extra pause is added between two lines
 
 
@@ -50,6 +53,19 @@ def clip_for(text, voice, speed):
     return out, json.loads(out.with_suffix(".json").read_text())
 
 
+def sound_edges(mp3):
+    """When the sound in a clip really starts and stops, in ms. The voice tool's word times are
+    not enough: they end "Hi" up to 0.2 s before the voice has faded out."""
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(mp3), "-ac", "1", "-ar", "16000",
+                          "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    a = np.frombuffer(raw, dtype="<f4")
+    a = a[:len(a) // 160 * 160].reshape(-1, 160)  # 10 ms windows
+    loud = np.flatnonzero(np.sqrt((a ** 2).mean(axis=1)) > 10 ** (SILENCE_DB / 20))
+    if not len(loud):
+        sys.exit(f"no sound in {mp3}")
+    return int(loud[0]) * 10, int(loud[-1] + 1) * 10
+
+
 def speak(spec, work):
     """Speak each beat, place the lines on the 30 s timeline, and mix the voice track.
 
@@ -58,11 +74,13 @@ def speak(spec, work):
     script would end well before TARGET_END_MS, the spare time is shared out between the
     lines (at most MAX_EXTRA_GAP_MS each), so the video has no long silence at the end.
     A line with its own "gap" keeps exactly that pause: the spare time goes elsewhere. A line
-    with "pause" starts exactly that many seconds after the last word before it (word to word,
-    whatever silence the voice adds), which is how "Hi!" gets the same pause in every promo."""
+    with "pause" gets exactly that many seconds of real silence before it, measured in the sound
+    itself (see sound_edges), so the greeting has the same pauses in every voice."""
     beats = spec["beats"]
     clips = [clip_for(b["text"], spec["voice"], spec.get("speed", 1.0)) for b in beats]
     words = [[w for seg in c["segments"] for w in seg["pieces"]] for _, c in clips]
+
+    edges = [sound_edges(out.with_suffix(".mp3")) for out, _ in clips]
 
     def place(extra):
         shifts, prev_end = [], 0
@@ -71,8 +89,8 @@ def speak(spec, work):
                 sh = round(b["at"] * 1000)
             elif i == 0:
                 sh = 400
-            elif "pause" in b and words[i]:  # exact silence from the last word before to this line's first word
-                sh = prev_end + round(b["pause"] * 1000) - words[i][0]["startMs"]
+            elif "pause" in b:
+                sh = shifts[-1] + edges[i - 1][1] + round(b["pause"] * 1000) - edges[i][0]
             else:
                 sh = prev_end + round(b.get("gap", spec.get("gap", 0.05)) * 1000) + (0 if "gap" in b else extra)
             shifts.append(sh)

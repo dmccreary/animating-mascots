@@ -5,7 +5,7 @@
 | Line | About | Purpose | Example (Ecology, Bailey the Beaver) |
 |---|---|---|---|
 | 1 | 0-1 s | greeting, a line of its own | "Hi!" |
-| 1b | 1-3 s | hook: name + catchphrase | "I'm Bailey the Beaver!" |
+| 1b | 1-4 s | hook: name, then the catchphrase on its own line | "I'm Volt!" "Let's light it up!" |
 | 2 | 3-8 s | what the book is (and for whom) | "In ecology, everything's connected, and here you can watch it happen." |
 | 3 | 8-14 s | three named visuals, one scene each | "Explore carbon cycles, rain shadows and energy pyramids in eighty-three hands-on simulations." |
 | 4 | 14-19 s | the numbers line (stats scene) | "Seventeen chapters, three hundred eighty concepts, and a quiz for every chapter." |
@@ -36,12 +36,22 @@
 
 ## Pauses
 
-**Rule: "Hi!" is always a line of its own.** Never write "Hi, I'm Volt!" as one line: Kokoro
-barely pauses at a comma, so the greeting runs straight into the name. Split it into two beats,
-`{"text": "Hi!"}` then `{"text": "I'm Volt! Let's light it up!", "pause": 0.4}`. `pause` is the
-silence from the end of "Hi" to the start of "I'm", measured word to word, so it comes out the
-same 0.4 s for every voice. (The trailing silence Kokoro adds varies from voice to voice, so a
-plain `gap` gives anywhere from 0.25 to 0.45 s.) Auto-spread never stretches a `pause`. Every promo, including hand-built ones like the MicroSims promo, follows this rule.
+**Rule: "Hi!" and the name are each a line of their own, with a pause after both.** Never write
+"Hi, I'm Volt! Let's light it up!" as one line: Kokoro barely pauses at a comma or an
+exclamation point, so the greeting, the name and the catchphrase run together. Write three beats:
+
+```json
+{"text": "Hi!"},
+{"text": "I'm Volt!", "pause": 0.45},
+{"text": "Let's light it up!", "pause": 0.45}
+```
+
+`pause` is real silence, which `prepare.py` measures in the sound itself, so it is the same for
+every voice. Don't judge a pause by the printed line times: the voice tool marks "Hi" as finished
+up to 0.2 s before it has faded out. A `gap` doesn't work here either, because the silence around
+a clip differs from voice to voice. Auto-spread never stretches a `pause`. If the name has no
+catchphrase after it, the next line's normal gap is enough. Every promo follows this rule,
+including hand-built ones like the MicroSims promo.
 
 Kokoro adds about 0.35 s of silence around every clip, so lines already sound separated with
 the default `gap` (0.05 s). Add `"gap": 0.25` before a line that needs a longer breath. `prepare.py` adds up to 0.9 s more

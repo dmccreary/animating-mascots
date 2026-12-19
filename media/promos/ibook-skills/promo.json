@@ -34,8 +34,12 @@
       "text": "Hi!"
     },
     {
-      "text": "I'm Kit the Otter! Right tool, right task!",
-      "pause": 0.4
+      "text": "I'm Kit the Otter!",
+      "pause": 0.45
+    },
+    {
+      "text": "Right tool, right task!",
+      "pause": 0.45
     },
     {
       "text": "Agent Skills for Intelligent Textbooks shows teachers and authors how AI agents can build a whole textbook.",
@@ -65,7 +69,7 @@
       "bg": false
     },
     {
-      "beat": 2,
+      "beat": 3,
       "kind": "title",
       "pose": "tip",
       "head": "AI agents that <em>build textbooks</em>",
@@ -73,7 +77,7 @@
       "small": "For teachers and textbook authors"
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "course",
       "kind": "shot",
       "head": "One skill <em>per step</em>",
@@ -94,7 +98,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "learning",
       "kind": "shot",
       "img": "ws:ibook-skills/docs/sims/graph-viewer/graph-viewer.png",
@@ -114,7 +118,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "chapters",
       "kind": "title",
       "big": "Chapters, quizzes, <em>simulations</em>",
@@ -136,7 +140,7 @@
       ]
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>toolkit</em>",
@@ -159,7 +163,7 @@
       ]
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "title",
       "pose": "thinking",
       "head": null,
@@ -167,7 +171,7 @@
       "small": "Token-frugal by design"
     },
     {
-      "beat": 6,
+      "beat": 7,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every author</em>",

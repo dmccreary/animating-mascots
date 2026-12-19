@@ -25,8 +25,12 @@
       "text": "Hi!"
     },
     {
-      "text": "I'm Bounce! Looking for the perfect simulation?",
-      "pause": 0.4
+      "text": "I'm Bounce!",
+      "pause": 0.45
+    },
+    {
+      "text": "Looking for the perfect simulation?",
+      "pause": 0.45
     },
     {
       "text": "MicroSim Search covers over three thousand seven hundred MicroSims from dozens of free textbooks."
@@ -53,7 +57,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "kind": "stats",
       "head": "<em>3,764</em> MicroSims, one search",
       "items": [
@@ -77,7 +81,7 @@
       "word": "over"
     },
     {
-      "beat": 3,
+      "beat": 4,
       "kind": "shot",
       "head": "Filter. Find. <em>Reuse.</em>",
       "img": "ws:microsims/media/promo-30s/img/search-filtered.jpg",
@@ -89,7 +93,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "Bloom's",
       "kind": "shot",
       "img": "ws:search-microsims/docs/sims/blooms-taxonomy-pyramid/blooms-taxonomy-pyramid.png",
@@ -99,7 +103,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "similar",
       "kind": "shot",
       "img": "ws:microsims/media/promo-30s/img/search-similar.jpg",
@@ -111,14 +115,14 @@
       }
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "title",
       "head": null,
       "big": "No server. <em>No sign-up.</em>",
       "small": "Everything runs in your browser"
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "cover",
       "head": "Find one. <em>Reuse it.</em>",
       "free": "Free to use",

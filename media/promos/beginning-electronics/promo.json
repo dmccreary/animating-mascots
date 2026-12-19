@@ -34,8 +34,12 @@
       "text": "Hi!"
     },
     {
-      "text": "I'm Volt! Let's light it up!",
-      "pause": 0.4
+      "text": "I'm Volt!",
+      "pause": 0.45
+    },
+    {
+      "text": "Let's light it up!",
+      "pause": 0.45
     },
     {
       "text": "Beginning Electronics teaches circuits on a breadboard, with no soldering and no coding.",
@@ -77,7 +81,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "kind": "shot",
       "pose": "tip",
       "head": "No soldering. <em>No coding.</em>",
@@ -88,7 +92,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "resistor",
       "kind": "shot",
       "head": "Learn by <em>building</em>",
@@ -109,7 +113,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "battery",
       "kind": "shot",
       "img": "ws:beginning-electronics/docs/sims/tp4056-lipo-charging-wiring/tp4056-lipo-charging-wiring.png",
@@ -129,7 +133,7 @@
       }
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -153,7 +157,7 @@
       ]
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "title",
       "pose": "thinking",
       "head": null,
@@ -168,7 +172,7 @@
       ]
     },
     {
-      "beat": 6,
+      "beat": 7,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every builder</em>",

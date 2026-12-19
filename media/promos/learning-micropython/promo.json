@@ -34,8 +34,12 @@
       "text": "Hi!"
     },
     {
-      "text": "I'm Monty! Let's build something amazing!",
-      "pause": 0.4
+      "text": "I'm Monty!",
+      "pause": 0.45
+    },
+    {
+      "text": "Let's build something amazing!",
+      "pause": 0.45
     },
     {
       "text": "Learning MicroPython shows you how to program real hardware with a four-dollar Raspberry Pi Pico.",
@@ -65,7 +69,7 @@
       "bg": false
     },
     {
-      "beat": 2,
+      "beat": 3,
       "kind": "shot",
       "pose": "tip",
       "head": "Real hardware, <em>real Python</em>",
@@ -77,7 +81,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "rainbow",
       "kind": "shot",
       "head": "Build it. <em>Code it.</em>",
@@ -89,7 +93,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "sensors",
       "kind": "shot",
       "img": "ws:learning-micropython/docs/kits/sht40-temp-display/sht40-smartwatch-display.jpg",
@@ -100,7 +104,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "robots",
       "kind": "shot",
       "img": "ws:learning-micropython/docs/img/maker-pi-rp2040-robot.jpg",
@@ -111,7 +115,7 @@
       }
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -134,7 +138,7 @@
       ]
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "title",
       "pose": "thinking",
       "head": null,
@@ -142,7 +146,7 @@
       "small": "Ages 10-18 &middot; no experience needed"
     },
     {
-      "beat": 6,
+      "beat": 7,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every maker</em>",

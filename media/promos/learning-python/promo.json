@@ -34,8 +34,12 @@
       "text": "Hi!"
     },
     {
-      "text": "I'm Monty! Let's code it together!",
-      "pause": 0.4
+      "text": "I'm Monty!",
+      "pause": 0.45
+    },
+    {
+      "text": "Let's code it together!",
+      "pause": 0.45
     },
     {
       "text": "Learning Python takes you from coding with blocks to writing real Python, right in your browser.",
@@ -67,7 +71,7 @@
       }
     },
     {
-      "beat": 2,
+      "beat": 3,
       "kind": "title",
       "pose": "tip",
       "head": "From blocks <em>to real code</em>",
@@ -82,7 +86,7 @@
       ]
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "fractal",
       "kind": "shot",
       "head": "Learn by <em>playing</em>",
@@ -93,7 +97,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "colors",
       "kind": "shot",
       "img": "ws:learning-python/docs/sims/rgb-color-mixer/rgb-color-mixer.png",
@@ -103,7 +107,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "Venn",
       "kind": "shot",
       "img": "ws:learning-python/docs/sims/set-operations-venn/set-operations-venn.png",
@@ -113,7 +117,7 @@
       }
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "stats",
       "pose": "encouraging",
       "head": "A complete <em>course</em>",
@@ -136,7 +140,7 @@
       ]
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "shot",
       "pose": "thinking",
       "head": "Ages <em>10-14</em>",
@@ -147,7 +151,7 @@
       }
     },
     {
-      "beat": 6,
+      "beat": 7,
       "kind": "cover",
       "pose": "celebration",
       "head": "Free for <em>every young coder</em>",

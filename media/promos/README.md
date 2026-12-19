@@ -99,9 +99,9 @@ media/promos/_shared/check.sh media/promos/ecology             # contact sheets 
 - **Pictures:** `"ws:{repo}/docs/..."` names a file in a book repo beside this one.
   `prepare.py` checks that it exists and turns it into a relative path.
 - **Beats:** one spoken line each. A line starts right after the one before it ends. Add
-  `"gap"` (seconds) to add a pause before a line, `"pause"` to set the exact silence since the
-  last word, or `"at"` to pin its start. "Hi!" is always a line of its own, and the line after it
-  has `"pause": 0.4`. `prepare.py`
+  `"gap"` (seconds) to add a pause before a line, `"pause"` to set the exact
+  silence before it (measured in the sound), or `"at"` to pin its start. "Hi!", "I'm {name}!" and
+  the catchphrase are always separate lines, the last two with `"pause": 0.45`. `prepare.py`
   prints every line's start and end time and flags overlaps. The last line must end by 28 s.
 - **Scenes** start at their line's first word (`"beat"`, counting from 0), or at a named
   `"word"` in that line. Each scene has a `"kind"`:

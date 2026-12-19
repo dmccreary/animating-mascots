@@ -7,7 +7,7 @@ Pick times that land inside every scene: the first second, mid-hook, each visual
 
 **Both formats**
 
-- [ ] Line 1 is just "Hi!" and line 2 starts "I'm {name}!", 0.4 s apart in `prepare.py`'s output (line 1's end to line 2's start)
+- [ ] "Hi!", "I'm {name}!" and the catchphrase are separate lines, the last two with `"pause": 0.45`
 - [ ] Every headline fits: one line in landscape, at most two in portrait, no orphan word
 - [ ] Rubik is the font, not a serif fallback (fallback means Google Fonts failed to load)
 - [ ] Each scene shows the visual its line names, at the moment the word is spoken
@@ -39,7 +39,7 @@ Pick times that land inside every scene: the first second, mid-hook, each visual
 |---|---|
 | 5-8 s of silence at the end | script too short; fixed by auto-spread, or add words |
 | Last line cut off by the finale | script too long; cut words or raise speed |
-| "Hi, I'm..." runs together | the greeting shares a line with the name; split "Hi!" into its own beat |
+| "Hi, I'm..." runs together | the greeting, name or catchphrase share a line; split them and give each `"pause": 0.45` |
 | A scene flashes for under a second | two anchors on adjacent words |
 | A counter shows a number like 153 | the frame is mid-count; not a fault |
 | Card overlaps Shorts buttons | layout drift; the portrait card scale must stay at 0.811 or below |

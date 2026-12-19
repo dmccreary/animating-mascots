@@ -29,8 +29,12 @@
       "text": "Hi!"
     },
     {
-      "text": "I'm Bounce! I'm a bouncing ball, so physics is kind of my thing.",
-      "pause": 0.4
+      "text": "I'm Bounce!",
+      "pause": 0.45
+    },
+    {
+      "text": "I'm a bouncing ball, so physics is kind of my thing.",
+      "pause": 0.45
     },
     {
       "text": "Introduction to Physics turns a year of high school physics into things you can play with.",
@@ -61,7 +65,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "waves",
       "kind": "shot",
       "head": "See the <em>invisible</em>",
@@ -82,7 +86,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "electric",
       "kind": "shot",
       "img": "ws:intro-to-physics-course/docs/sims/electric-field-lines/electric-field-lines.png",
@@ -92,7 +96,7 @@
       }
     },
     {
-      "beat": 3,
+      "beat": 4,
       "word": "Doppler",
       "kind": "shot",
       "img": "ws:intro-to-physics-course/docs/sims/doppler-effect/doppler-effect.png",
@@ -102,7 +106,7 @@
       }
     },
     {
-      "beat": 4,
+      "beat": 5,
       "kind": "stats",
       "head": "A full-year <em>course</em>",
       "items": [
@@ -125,14 +129,14 @@
       ]
     },
     {
-      "beat": 5,
+      "beat": 6,
       "kind": "title",
       "head": null,
       "big": "Failure is just <em>data</em>.",
       "small": "Grades 10-12 &middot; motion, forces, energy, waves, light and circuits"
     },
     {
-      "beat": 6,
+      "beat": 7,
       "kind": "cover",
       "head": "Free for <em>every classroom</em>",
       "free": "Free to read online",

@@ -25,36 +25,36 @@
   "storyboard": [
     {
       "from": 0.0,
-      "to": 9.475,
+      "to": 9.48,
       "scene": "shot",
       "caption": "Everything's connected"
     },
     {
-      "from": 9.475,
-      "to": 10.55,
+      "from": 9.48,
+      "to": 10.555,
       "scene": "shot",
       "caption": "Hands-on simulations"
     },
     {
-      "from": 10.55,
-      "to": 14.425,
+      "from": 10.555,
+      "to": 14.43,
       "scene": "shot",
       "caption": ""
     },
     {
-      "from": 14.425,
-      "to": 19.825,
+      "from": 14.43,
+      "to": 19.83,
       "scene": "stats",
       "caption": "A complete course"
     },
     {
-      "from": 19.825,
-      "to": 24.1,
+      "from": 19.83,
+      "to": 24.105,
       "scene": "shot",
       "caption": "Think like an ecologist"
     },
     {
-      "from": 24.1,
+      "from": 24.105,
       "to": 30.0,
       "scene": "cover",
       "caption": "Free for every classroom"
@@ -81,30 +81,30 @@
         "from": 0.0,
         "gain": 0.09,
         "gain_full": 0.11,
-        "full_from": 10.55
+        "full_from": 10.555
       },
       "bass": {
-        "from": 9.475,
+        "from": 9.48,
         "gain": 0.24
       },
       "hats": {
-        "from": 9.475,
+        "from": 9.48,
         "soft_gain": 0.06,
-        "full_from": 14.425
+        "full_from": 14.43
       },
       "kick": {
-        "from": 10.55,
+        "from": 10.555,
         "gain": 0.6
       },
       "snare": {
-        "from": 14.425,
+        "from": 14.43,
         "gain": 0.3
       }
     },
     "accents": [
       {
         "type": "click",
-        "t": 9.72
+        "t": 9.73
       },
       {
         "type": "click",
@@ -120,18 +120,18 @@
       },
       {
         "type": "click",
-        "t": 20.07
+        "t": 20.08
       },
       {
         "type": "bell",
-        "t": 24.35,
+        "t": 24.36,
         "midi": 79,
         "dur": 0.25,
         "gain": 0.16
       },
       {
         "type": "bell",
-        "t": 24.470000000000002,
+        "t": 24.48,
         "midi": 84,
         "dur": 0.45,
         "gain": 0.16
