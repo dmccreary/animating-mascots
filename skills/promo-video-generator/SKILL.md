@@ -3,12 +3,12 @@ name: promo-video-generator
 description: Creates a 30-second promo video for an intelligent textbook, narrated by the book's mascot, in two formats - portrait 1080x1920 (YouTube Shorts, the default) and landscape 1920x1080. Writes a promo.json recipe (script, scenes, theme) in animating-mascots/media/promos/{book}/, voices the script offline with Kokoro, renders one shared Web-Animations page frame by frame with headless Chromium, synthesizes a chiptune bed that ducks under the voice, and writes the two MP4s to ~/Movies/{book}-promo-30s/, with a ready-to-paste YouTube title, description and tags beside them, then lists the finished promo in TODO.md as ready to publish. Only the recipe goes in git. Use when asked for a book promo, a 30-second textbook video, a mascot-narrated teaser, promos for the top books by traffic, a YouTube title or description for a promo, or to refresh an existing promo.
 license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 metadata:
-  ibook.version: "1.1"
+  ibook.version: "2.0"
 ---
 
 # Promo Video Generator
 
-**Version:** 1.1
+**Version:** 2.0
 
 Turns one intelligent textbook into a 30-second, 30 fps promo narrated by its mascot, built
 from one recipe in two versions:
@@ -35,10 +35,14 @@ animating-mascots/media/promos/
 It is the Bounce template (`microsims/media/promo-30s`) made data-driven, so ten books share
 one page.
 
+It follows the workflow the *Animating Mascots* textbook teaches. Read
+`references/mascot-workflow.md` first: it maps each chapter to a step here and names the
+stages the skill does not do yet.
+
 ## Rules (not negotiable)
 
 1. **No media in git.** The videos go to `~/Movies/{book}-promo-30s/`, one folder per book,
-   holding only the portrait and landscape MP4s and `youtube-description.txt`. Silent (picture-only) videos are made only as
+   holding only the portrait and landscape MP4s, the `.srt` captions and `youtube-description.txt`. Silent (picture-only) videos are made only as
    inputs to the mix, and `build.sh` deletes them. Frames, WAVs and voice clips live in temp
    folders or `~/Library/Caches/book-promo-voices/`. `media/.gitignore` blocks media files.
 2. **No copied pictures.** Reference screenshots, poses and covers in the book's own repo with
@@ -60,6 +64,8 @@ one page.
 6. **Never start or kill `mkdocs serve` / `zensical serve`.** This skill does not need them.
 7. **Look before you render.** Run `check.sh` and read both contact sheets before every full
    build. A full build takes about 15 minutes per book; a check takes 30 seconds.
+8. **No paid service without a yes.** The build is free; its one network request is for the
+   font. Ask before using any paid art, video or voice service.
 
 ## Prerequisites (check once)
 
@@ -131,6 +137,17 @@ cached, so re-timing takes under a second unless a line's text, voice or speed c
 both sheets (`portrait.png` has the yellow Shorts safe box) against
 `references/quality-checklist.md`. Fix `promo.json`, re-run, and look again.
 
+Then prove the page draws from its clock alone (chapter 18), once per new recipe and after
+any change to `_shared/`:
+
+```bash
+skills/promo-video-generator/scripts/check_determinism.sh $P/{book}
+```
+
+A Bounce recipe can differ by a few pixels near the mascot in portrait, because his rig
+steps forward from the last frame it drew. Report it; do not hide it. A difference in a
+`png` recipe is a fault to fix.
+
 ### 6. Build
 
 ```bash
@@ -152,10 +169,17 @@ Chromium workers. Add new books to `RANKED` in `build-all.sh`.
 | Frame | portrait 1080x1920, landscape 1920x1080 |
 | Final loudness (after the voice mix) | -14 LUFS, +/- 1 |
 | True peak | at or below -1 dBFS |
-| `~/Movies/{book}-promo-30s/` | exactly two MP4s, no `-silent`; plus `youtube-description.txt` after step 8 |
+| `~/Movies/{book}-promo-30s/` | exactly two MP4s, no `-silent`; plus the `.srt`, and `youtube-description.txt` after step 8 |
 | Repo | `OK: no rendered media inside`; `git status` shows only `media/promos/{book}/` (and `TODO.md` after step 9) |
 
-You cannot listen to the result. Say so, and give the user the `open` command for each file.
+Then write the caption file and one contact sheet of each finished video, and read the sheets:
+
+```bash
+skills/promo-video-generator/scripts/make_captions.py {book}
+ffmpeg -nostdin -i ~/Movies/{book}-promo-30s/{book}-promo-30s.mp4 -vf "fps=1/2,scale=216:-1,tile=5x3" -frames:v 1 "$(mktemp -d)/sheet.png"
+```
+
+You cannot listen to the result or judge the lip sync. Say so, and give the user the `open` command for each file.
 To spot-check the finished picture, extract frames:
 `ffmpeg -ss 12 -i FILE -frames:v 1 /tmp/f.png`.
 
@@ -186,7 +210,8 @@ the end, and move it to "Published". Drop tracking tags such as `?feature=share`
 
 ### 10. Report and commit
 
-Report each book's two paths, its narrator and voice, the script, and any fact you rounded or
+Report each book's two video paths and caption file, which mouth it has
+(`references/mascot-workflow.md`), its narrator and voice, the script, and any fact you rounded or
 could not verify. Show the YouTube title, description and tags in separate code blocks, so each
 can be copied on its own. Commit `media/promos/{book}/` (promo.json, animation.html, and the
 generated narration.js and video.json) only when the user asks.
@@ -195,6 +220,9 @@ generated narration.js and video.json) only when the user asks.
 
 | File | Purpose |
 |---|---|
+| `references/mascot-workflow.md` | the textbook's stages, what is missing, rigs, tool licenses |
+| `scripts/make_captions.py` | writes the `.srt` caption file from the word times |
+| `scripts/check_determinism.sh` | renders one moment twice and compares |
 | `references/script-guide.md` | the 30-second structure, word budget, voices, timing rules |
 | `references/visuals-guide.md` | choosing and cropping screenshots and photos |
 | `references/recipe-reference.md` | every `promo.json` field and scene kind |

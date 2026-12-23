@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slate rig check sheet</title>
+<style>
+  body{margin:0;padding:20px;width:1500px;background:#fff;font:16px/1.4 system-ui,sans-serif;color:#1f2a44}
+  h2{font-size:20px;margin:12px 0 6px}
+  .row{display:grid;gap:8px}
+  figure{margin:0;background:#eef1f8;border-radius:8px;text-align:center}
+  figure div{height:270px}
+  figure.close div{height:170px}
+  figcaption{padding:2px 0 4px}
+</style>
+</head>
+<body>
+<script src="rig.js"></script>
+<script>
+(function () {
+  function row(title, cols, items, box) {
+    var h = document.createElement('h2'); h.textContent = title; document.body.appendChild(h);
+    var r = document.createElement('div'); r.className = 'row'; r.style.gridTemplateColumns = 'repeat(' + cols + ',1fr)';
+    document.body.appendChild(r);
+    items.forEach(function (it) {
+      var f = document.createElement('figure'), d = document.createElement('div'), c = document.createElement('figcaption');
+      if (box) f.className = 'close';
+      c.textContent = it[0]; f.appendChild(d); f.appendChild(c); r.appendChild(f);
+      var s = SlateRig.create(d); s.pose(it[1]);
+      if (box) s.svg.setAttribute('viewBox', box);
+    });
+  }
+  var names = { X: 'rest', A: 'M B P', B: 'EE S T', C: 'EH', D: 'AH', E: 'ER AW', F: 'OO W', G: 'F V', H: 'L' };
+  row('Nine mouth shapes', 9, SlateRig.shapes.map(function (k) { return [k + '  (' + names[k] + ')', { mouth: k }]; }), '370 610 390 270');
+  row('Blink', 5, [0, .25, .5, .75, 1].map(function (b) { return ['closed ' + b * 100 + '%', { blink: b }]; }), '350 390 440 290');
+  row('Pose library', 5, SlateRig.poses.map(function (p) { return [p, { gesture: p }]; }));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slate rig</title>
+<style>
+  html,body{margin:0;height:100%;background:#eef1f8}
+  main{width:100vw;height:100vh;overflow:hidden}
+  svg{display:block}
+</style>
+</head>
+<body>
+<main></main>
+<!-- narration.js sets window.NARRATION: {segments:[{pieces:[{text,startMs,endMs,phonemes}]}]} -->
+<script src="narration.js"></script>
+<script src="rig.js"></script>
+<script>
+(function () {
+  var slate = SlateRig.create(document.querySelector('main'), window.NARRATION);
+  var rendering = false, start = null, last = 0;
+  var segs = (window.NARRATION && NARRATION.segments) || [];
+  segs.forEach(function (s) { s.pieces.forEach(function (w) { last = Math.max(last, w.endMs); }); });
+  var loop = Math.max(6000, last + 1500);
+  window.__seek = function (ms) {
+    rendering = true;
+    slate.draw(ms);
+    /* repaint from scratch, so a frame does not depend on which frame was drawn before it */
+    slate.svg.style.display = 'none';
+    slate.svg.getBoundingClientRect();
+    slate.svg.style.display = '';
+  };
+  requestAnimationFrame(function live(now) {
+    if (rendering) return;
+    if (start === null) start = now;
+    slate.draw((now - start) % loop);
+    requestAnimationFrame(live);
+  });
+})();
+</script>
+</body>
+</html>

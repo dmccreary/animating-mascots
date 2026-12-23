@@ -42,6 +42,8 @@ TEACHERS AND MENTORS
 {Teacher's guide: URL, if there is one}
 Source on GitHub: {repo_url}
 {One sentence on the license, as docs/license.md states it.}
+The voice in this video is AI-generated (Kokoro). The music was synthesized for this video.
+{Mascot art credit and license, if the book or character sheet states one.}
 
 {One question that invites a comment.}
 
@@ -65,6 +67,8 @@ Drop any line the book cannot back up. Do not leave an empty heading or a placeh
 | Hashtags | Exactly three, no spaces, on the last line. |
 | Tags | 500 characters at most in all. |
 | Timestamps | None. YouTube chapters must each last 10 seconds or more. |
+| Captions | Upload `{book}-promo-30s.srt` with both videos. |
+| AI and audience | Answer YouTube's questions on altered or synthetic content and on "made for kids" honestly. |
 | Prices | Only a price the book itself states, and only for the item it describes. |
 
 **Numbers a viewer can check.** If a number in the video could be contradicted by a page in

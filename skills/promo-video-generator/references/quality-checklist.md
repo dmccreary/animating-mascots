@@ -27,8 +27,11 @@ Pick times that land inside every scene: the first second, mid-hook, each visual
 ## After rendering
 
 - [ ] `build.sh` printed `quality : OK` for both formats
+- [ ] `check_determinism.sh` passed, or the difference is explained (Bounce, a few pixels)
+- [ ] `make_captions.py` wrote the `.srt`, and its lines match the script
+- [ ] The contact sheet of each finished MP4 shows no blank scene or missing mascot
 - [ ] The final mix is about -14 LUFS, with true peak at or below -1 dBFS
-- [ ] `~/Movies/{book}-promo-30s/` holds exactly two MP4s, with no `-silent` or `-preview`
+- [ ] `~/Movies/{book}-promo-30s/` holds exactly two MP4s and the `.srt`, with no `-silent` or `-preview`
 - [ ] `youtube-description.txt` is in the same folder, matches the video, and passes the checks in
       `youtube-guide.md` (no `<` or `>`, no leftover `{...}`, every link returns 200)
 - [ ] `add_publish_todo.py {book}` added both videos to "Ready to publish" in `TODO.md`
