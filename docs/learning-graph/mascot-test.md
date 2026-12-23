@@ -1,6 +1,6 @@
 ---
 title: Slate mascot image test
-description: Check the transparent backgrounds and four-pixel borders of Slate’s seven poses.
+description: Check the transparent backgrounds, borders, and admonition styles for Slate’s seven poses.
 hide:
   - toc
 ---
@@ -111,6 +111,40 @@ alpha value above 10 on a scale of 0 to 255 as artwork.
 </div>
 
 </div>
+
+## Admonition styles
+
+Each pose has its own box. Check that Slate sits to the left of the text, that
+the title is easy to read, and that nothing spills out of the box.
+
+!!! mascot-neutral "Behind the Scenes"
+    ![Slate standing with a small smile](../img/mascot/neutral.png){ class="mascot-admonition-img" }
+    Film crews clap a board like me so the editor can match the picture to the sound. It is a loud job, but somebody has to start the scene.
+
+!!! mascot-welcome "Sound and Picture, Together!"
+    ![Slate waving hello](../img/mascot/welcome.png){ class="mascot-admonition-img" }
+    Today one flat drawing learns to say hello. By the end of this chapter, so will yours.
+
+!!! mascot-thinking "Why Does Late Feel Wrong?"
+    ![Slate looking up and thinking](../img/mascot/thinking.png){ class="mascot-admonition-img" }
+    Clap your hands and notice that you see it and hear it as one event. What would your brain decide if the sound came half a second later?
+
+!!! mascot-tip "Put the Pivot at the Shoulder"
+    ![Slate pointing up](../img/mascot/tip.png){ class="mascot-admonition-img" }
+    Set the pivot where the arm meets the body before you animate a wave. Anywhere else, and I stop waving and start being a helicopter.
+
+!!! mascot-warning "Close Those Lips!"
+    ![Slate holding up both hands](../img/mascot/warning.png){ class="mascot-admonition-img" }
+    A mouth left open on *M*, *B*, or *P* looks like bad dubbing. Use the closed-lips shape for all three, even if it lasts only a moment.
+
+!!! mascot-encourage "Take Two!"
+    ![Slate giving a thumbs up](../img/mascot/encouraging.png){ class="mascot-admonition-img" }
+    Lip sync rarely looks right on the first try. Fix one word, play it again, and then move on to the next.
+
+!!! mascot-celebration "That's a Wrap!"
+    ![Slate jumping for joy](../img/mascot/celebration.png){ class="mascot-admonition-img" }
+    You matched a mouth shape to every sound in a sentence. Your mascot can finally finish a thought, and now it may never stop talking.
+
 <style>
 .mascot-test-summary {
   margin: 1rem 0;

@@ -1,0 +1,58 @@
+/* ============================================
+   Learning Mascot: Slate the Clapperboard
+
+   One admonition style per pose. Usage:
+
+     !!! mascot-tip "Line It Up"
+         ![Slate pointing up](../../img/mascot/tip.png){ class="mascot-admonition-img" }
+         Body text goes here after the image.
+
+   Every box has a light background because Slate has a navy outline that
+   would disappear on a dark one. Title colors are dark enough for white text
+   (at least 4.5:1), which is why "thinking" uses a deeper orange than the
+   book's #FF9800 accent.
+   ============================================ */
+
+:root {
+  --mascot-size: 90px; /* image height; the width follows each pose */
+}
+
+.md-typeset .mascot-welcome     { --mascot-title: #3f51b5; --mascot-bg: #e8eaf6; } /* indigo */
+.md-typeset .mascot-thinking    { --mascot-title: #b84a00; --mascot-bg: #fff3e0; } /* deep orange */
+.md-typeset .mascot-tip         { --mascot-title: #00796b; --mascot-bg: #e0f2f1; } /* teal */
+.md-typeset .mascot-warning     { --mascot-title: #c62828; --mascot-bg: #ffebee; } /* red */
+.md-typeset .mascot-encourage   { --mascot-title: #0271b3; --mascot-bg: #e1f5fe; } /* blue */
+.md-typeset .mascot-celebration { --mascot-title: #6a1b9a; --mascot-bg: #f3e5f5; } /* purple */
+.md-typeset .mascot-neutral     { --mascot-title: #546e7a; --mascot-bg: #eceff1; } /* gray */
+
+/* ---- Box: body-size text, and tall enough to hold the image ---- */
+.md-typeset :is(.admonition, details):is(.mascot-welcome, .mascot-thinking, .mascot-tip,
+  .mascot-warning, .mascot-encourage, .mascot-celebration, .mascot-neutral) {
+  display: flow-root;
+  font-size: inherit;
+  border-color: var(--mascot-title);
+  background-color: var(--mascot-bg);
+}
+
+/* ---- Title: plain text on a solid color, with no icon ---- */
+.md-typeset :is(.mascot-welcome, .mascot-thinking, .mascot-tip, .mascot-warning,
+  .mascot-encourage, .mascot-celebration, .mascot-neutral) > :is(.admonition-title, summary) {
+  padding-left: 0.8rem;
+  text-align: left;
+  color: white;
+  background-color: var(--mascot-title);
+}
+.md-typeset :is(.mascot-welcome, .mascot-thinking, .mascot-tip, .mascot-warning,
+  .mascot-encourage, .mascot-celebration, .mascot-neutral) > :is(.admonition-title, summary)::before {
+  display: none;
+}
+
+/* ---- Slate, to the left of the text ----
+   The .md-typeset prefix outranks the theme's `img { height: auto }`. */
+.md-typeset img.mascot-admonition-img {
+  float: left;
+  width: auto;
+  height: var(--mascot-size);
+  margin: 0 0.8em 0.3em 0;
+  pointer-events: none;
+}

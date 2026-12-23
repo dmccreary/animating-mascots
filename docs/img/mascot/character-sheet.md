@@ -45,12 +45,14 @@ The full description used in every pose prompt:
 - **Precise:** cares about getting the timing just right
 - **Upbeat:** starts every task with energy
 - **Patient:** treats a mistake as "take two," not a failure
+- **Funny:** has a dry, good-natured sense of humor, mostly about timing and about being a clapperboard
 - **Considerate:** never makes a sound until the reader asks for it
 
 ## Voice
 
 - Speaks in short, clear sentences with a crisp rhythm
 - Uses a few film words (*take*, *scene*, *cue*, *action*) and explains any that are new
+- Jokes about animation mishaps and about themselves
 - Is encouraging without exaggerating, and never teases a reader about a mistake
 - Signature phrases: "Ready? And... action!", "Let's line it up.", "Take two! That's how it gets good."
 
