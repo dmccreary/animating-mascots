@@ -109,12 +109,16 @@ The same seed gives the same gaps on every computer. Worked example: generate al
 
 #### Diagram: Layer Referee
 
+<iframe src="../../sims/layer-priority-mixer/main.html" width="100%" height="603px" scrolling="no" title="Interactive MicroSim: Layer Referee"></iframe>
+
+[Run Layer Referee Fullscreen](../../sims/layer-priority-mixer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Layer Referee</summary>
 Type: microsim
 **sim-id:** layer-priority-mixer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -182,12 +186,16 @@ The white is drawn first, then the clipped pupil and a lid in the face color, pa
 
 #### Diagram: Blink Timing Lab
 
+<iframe src="../../sims/blink-timing-lab/main.html" width="100%" height="813px" scrolling="no" title="Interactive MicroSim: Blink Timing Lab"></iframe>
+
+[Run Blink Timing Lab Fullscreen](../../sims/blink-timing-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Blink Timing Lab</summary>
 Type: microsim
 **sim-id:** blink-timing-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 
@@ -326,12 +334,16 @@ Each key is a time in seconds and a shoulder angle. Start with five entries: wav
 
 #### Diagram: Gesture Cue Timeline
 
+<iframe src="../../sims/gesture-cue-timeline/main.html" width="100%" height="844px" scrolling="no" title="Interactive MicroSim: Gesture Cue Timeline"></iframe>
+
+[Run Gesture Cue Timeline Fullscreen](../../sims/gesture-cue-timeline/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Gesture Cue Timeline</summary>
 Type: microsim
 **sim-id:** gesture-cue-timeline<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Create<br/>
 **Bloom Verb:** compose<br/>
 
@@ -362,12 +374,16 @@ Type: microsim
 
 #### Diagram: What Keeps Slate Alive
 
+<iframe src="../../sims/life-signs-poster/main.html" width="100%" height="714px" scrolling="no" title="Interactive MicroSim: What Keeps Slate Alive"></iframe>
+
+[Run What Keeps Slate Alive Fullscreen](../../sims/life-signs-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>What Keeps Slate Alive</summary>
 Type: infographic
 **sim-id:** life-signs-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** summarize<br/>
 

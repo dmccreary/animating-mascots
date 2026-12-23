@@ -127,12 +127,16 @@ Worked example: a 90-degree arm raise written as 3 degrees per frame takes 30 fr
 
 #### Diagram: The Great Beaver Race
 
+<iframe src="../../sims/frame-independence-race/main.html" width="100%" height="765px" scrolling="no" title="Interactive MicroSim: The Great Beaver Race"></iframe>
+
+[Run The Great Beaver Race Fullscreen](../../sims/frame-independence-race/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Great Beaver Race</summary>
 Type: microsim
 **sim-id:** frame-independence-race<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/search-microsims/tree/main/docs/sims/animation-control-panel<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
@@ -263,12 +267,16 @@ You can also apply an easing to a morph or a fade, not only an angle, because it
 
 #### Diagram: Progress Bender
 
+<iframe src="../../sims/lerp-easing-calculator/main.html" width="100%" height="748px" scrolling="no" title="Interactive MicroSim: Progress Bender"></iframe>
+
+[Run Progress Bender Fullscreen](../../sims/lerp-easing-calculator/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Progress Bender</summary>
 Type: microsim
 **sim-id:** lerp-easing-calculator<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 
@@ -429,12 +437,16 @@ A **state machine** is a model with a fixed set of states and rules for moving b
 
 #### Diagram: Blend Mixer
 
+<iframe src="../../sims/motion-blend-mixer/main.html" width="100%" height="672px" scrolling="no" title="Interactive MicroSim: Blend Mixer"></iframe>
+
+[Run Blend Mixer Fullscreen](../../sims/motion-blend-mixer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Blend Mixer</summary>
 Type: microsim
 **sim-id:** motion-blend-mixer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** use<br/>
 
@@ -512,12 +524,16 @@ Worked example: you ship Anime.js inside a textbook page. It is MIT, so keep its
 
 #### Diagram: Build or Borrow Poster
 
+<iframe src="../../sims/animation-library-chooser/main.html" width="100%" height="689px" scrolling="no" title="Interactive MicroSim: Build or Borrow Poster"></iframe>
+
+[Run Build or Borrow Poster Fullscreen](../../sims/animation-library-chooser/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Build or Borrow Poster</summary>
 Type: infographic
 **sim-id:** animation-library-chooser<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** recommend<br/>
 

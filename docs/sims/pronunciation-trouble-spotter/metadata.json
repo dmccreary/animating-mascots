@@ -1,0 +1,57 @@
+{
+  "title": "Which Word Will Trip the Voice",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of three script lines. Choose the words that a speech model is at risk of mispronouncing, and compare the caption with the spoken text.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 592,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Which Word Will Trip the Voice",
+    "learningObjectives": [
+      "The learner will assess which words in three script lines a speech model is at risk of mispronouncing."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "heteronym, pronunciation dictionary, G2P, difficult pronunciation categories"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 592
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Your script says \"Close the SQL window.\" Which words would you check, and what would the spoken text say?"
+    ],
+    "commonMisconceptions": [
+      "Long words are the risky ones.",
+      "A modern model never errs on short words."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 2 of 3 lines, within two attempts per line."
+    ]
+  },
+  "chapter": "10-sounds-of-speech"
+}

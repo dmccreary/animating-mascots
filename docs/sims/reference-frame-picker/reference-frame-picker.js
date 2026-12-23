@@ -319,7 +319,8 @@ function showFields() {
     if (f.options) { input.option('choose one', ''); f.options.forEach((name, i) => input.option(name, String(i))); }
     else input.attribute('autocomplete', 'off');
     if (f.unit) createSpan(f.unit).parent(holder);
-    input.elt.addEventListener('keydown', e => { if (e.key === 'Enter') submitFields(); });
+    // preventDefault keeps the same key press from also clicking the Next button, which takes the focus
+    input.elt.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); submitFields(); } });
     return input;
   });
   quiz.submit = createButton(quiz.submitLabel || 'Check my answer').addClass('primary').parent(bar);

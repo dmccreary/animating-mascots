@@ -1,0 +1,59 @@
+{
+  "title": "Sort the Sounds",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Sort twelve phonemes into five bins by the mouth movement that a viewer would see.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 572,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Sort the Sounds",
+    "learningObjectives": [
+      "The learner will classify twelve ARPAbet phonemes by the mouth movement a viewer would see."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "ARPAbet, vowel, consonant, bilabial, lip and teeth sounds"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 572
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why can a lip reader confuse mom and pop?"
+    ],
+    "commonMisconceptions": [
+      "Every phoneme has its own visible shape.",
+      "Similar letters look similar."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 10 of 12 on the first attempt."
+    ]
+  },
+  "chapter": "10-sounds-of-speech"
+}

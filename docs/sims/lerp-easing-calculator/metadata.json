@@ -1,0 +1,59 @@
+{
+  "title": "Progress Bender",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Clamp, ease, and lerp by hand to find the angle of an arm, and then watch the arm confirm your answer.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 744,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Progress Bender",
+    "learningObjectives": [
+      "The learner will calculate an arm angle from a time, using clamping, an easing function, and linear interpolation, to within 1 degree."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "linear interpolation, progress, clamp, easing functions"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 744
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "What is the angle 10 seconds after the move has ended, and which function guarantees it?"
+    ],
+    "commonMisconceptions": [
+      "Easing changes the start or end value.",
+      "Progress can exceed 1."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 angles, each within 1 degree."
+    ]
+  },
+  "chapter": "08-browser-animation-javascript"
+}

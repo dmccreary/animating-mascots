@@ -1,0 +1,59 @@
+{
+  "title": "Points Versus Potato",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Choose the largest simplification tolerance that keeps a smile, an eye, and a clapper stick within 2 units of the original.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 668,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Points Versus Potato",
+    "learningObjectives": [
+      "The learner will judge the largest simplification tolerance that keeps each of three mascot outlines within 2 units of the original."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "path point count, tolerance, path simplification, corner"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 668
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Two outlines have the same number of points after simplifying. One looks fine, and the other looks like a potato. What is different about the shapes?"
+    ],
+    "commonMisconceptions": [
+      "Fewer points is always better.",
+      "One tolerance suits every shape."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 3, within two attempts each."
+    ]
+  },
+  "chapter": "06-tracing-pictures-to-paths"
+}

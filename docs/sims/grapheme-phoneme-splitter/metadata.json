@@ -1,0 +1,59 @@
+{
+  "title": "Letters Versus Sounds",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Count the sounds in eight words, and then see which letters make each sound and which stay silent.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 561,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Linguistics",
+    "topic": "Letters Versus Sounds",
+    "learningObjectives": [
+      "The learner will differentiate letters from phonemes by stating the phoneme count of eight English words."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "differentiate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "grapheme, phoneme, silent letter"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 561
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "How many sounds are in the word *knee*, and why is the answer not four?"
+    ],
+    "commonMisconceptions": [
+      "One letter is one sound.",
+      "Silent letters are spoken briefly."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 6 of 8 on the first attempt."
+    ]
+  },
+  "chapter": "10-sounds-of-speech"
+}

@@ -1,0 +1,44 @@
+.life { display: grid; grid-template-columns: minmax(240px, 5fr) 6fr; gap: 12px; }
+.stage { position: relative; background: white; border: 2px solid #1A237E; border-radius: 8px; overflow: hidden; display: flex; justify-content: center; align-items: center; }
+.stage .frame { position: relative; width: 282px; max-width: 100%; }
+.stage svg { display: block; width: 100%; }
+.spot { position: absolute; width: 30px; height: 30px; min-height: 0; padding: 0; margin: -15px 0 0 -15px; border-radius: 50%; border-width: 2px; font-weight: bold; text-align: center; line-height: 1; }
+.spot.seen { background: #FFE0B2; border-color: #1A237E; }
+.spot.now { background: #1A237E; color: white; border-color: #FF9800; border-width: 3px; }
+.moves { display: grid; gap: 6px; }
+.move { text-align: left; display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; padding: 4px 12px; }
+.move .num { font-weight: bold; }
+.move b { font-size: 16px; min-width: 84px; }
+.move small { font-size: 15px; }
+.move.now { background: #FFE0B2; border-color: #1A237E; box-shadow: inset 6px 0 0 #1A237E; padding-left: 16px; }
+.quizzing .choices { display: grid; grid-template-columns: 1fr 1fr; }
+.choices button { text-align: left; }
+.finger { display: none; }
+
+.slate .body, .slate .eyes, .slate .brows, .slate .pupil, .slate .arm-right { transform-box: view-box; }
+.breathe .body { transform-origin: 100px 212px; animation: breathe 3.5s ease-in-out 1; }
+.blink .eyes { transform-origin: 100px 108px; animation: blink 2s linear 1; }
+.gaze .pupil { animation: gaze 2s ease-out 1; }
+.brow .brows { animation: brow 1.6s ease-in-out 1; }
+.tilt .body { transform-origin: 100px 205px; animation: tilt 2.2s ease-in-out 1; }
+.point .arm-right { animation: point 1.95s ease-in-out 1; }
+.point .finger { display: block; }
+.point .arm-right .hand path { display: none; }
+.point .arm-right .hand .finger { display: block; }
+@keyframes breathe { 50% { transform: scaleY(1.01); } }
+@keyframes blink { 0%, 30% { transform: scaleY(1); } 33%, 35% { transform: scaleY(.06); } 40%, 100% { transform: scaleY(1); } }
+@keyframes gaze { 0%, 15% { transform: translateX(0); } 19%, 75% { transform: translateX(5px); } 79%, 100% { transform: translateX(0); } }
+@keyframes brow { 25%, 70% { transform: translateY(-5px); } }
+@keyframes tilt { 25%, 70% { transform: rotate(6deg); } }
+@keyframes point { 0% { transform: rotate(0); } 5% { transform: rotate(8deg); } 23%, 74% { transform: rotate(-100deg); } 100% { transform: rotate(0); } }
+/* With reduced motion, show the pose at its furthest point and hold it. */
+@media (prefers-reduced-motion: reduce) {
+  .stage * { animation: none !important; }
+  .breathe .body { transform: scaleY(1.01); }
+  .blink .eyes { transform: scaleY(.06); }
+  .gaze .pupil { transform: translateX(5px); }
+  .brow .brows { transform: translateY(-5px); }
+  .tilt .body { transform: rotate(6deg); }
+  .point .arm-right { transform: rotate(-100deg); }
+}
+@media (max-width: 600px) { .life { grid-template-columns: 1fr; } .stage .frame { width: 230px; } .quizzing .choices { grid-template-columns: 1fr; } }

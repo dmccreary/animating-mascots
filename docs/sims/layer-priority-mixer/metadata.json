@@ -1,0 +1,58 @@
+{
+  "title": "Layer Referee",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Read four overlapping animation layers and name the one in charge of a part at five moments of a clip.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 599,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Layer Referee",
+    "learningObjectives": [
+      "The learner will examine which layer controls each part at chosen moments of a clip."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "animation layers, priority, idle motion, gesture"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 599
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Idle motion starts again while a gesture is still running. Which one should control the body, and why?"
+    ],
+    "commonMisconceptions": [
+      "The last layer to start always wins."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 correct on the first attempt."
+    ]
+  },
+  "chapter": "09-eyes-hands-body-language"
+}

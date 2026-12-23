@@ -1,0 +1,58 @@
+{
+  "title": "The Great Beaver Race",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Predict when two beavers finish at three frame rates, and see why one of them always arrives on time.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 761,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Great Beaver Race",
+    "learningObjectives": [
+      "The learner will compare the arrival times of frame-counted and time-based movement at three frame rates."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "compare",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "animation loop, elapsed time, frame independence, frames per second"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 761
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Which runner would still arrive on cue on a computer that draws only 20 frames per second?"
+    ],
+    "commonMisconceptions": [
+      "The same code moves at the same speed everywhere."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 4 predictions, each within 0.2 seconds."
+    ]
+  },
+  "chapter": "08-browser-animation-javascript"
+}

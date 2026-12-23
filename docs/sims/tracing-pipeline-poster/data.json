@@ -1,0 +1,19 @@
+{
+  "title": "Slate's Tracing Pipeline",
+  "question": "Something went wrong. Which stage did it?",
+  "note": "The pictures are made from the simplified drawing of Slate. The faults are staged for this poster.",
+  "hidden": "Open to see what happens here",
+  "stages": [
+    { "name": "Simplify colors", "text": "Each pixel moves to the nearest allowed color.", "alt": "A close view of Slate made of pixels. Above a slanted line the edges are blurry. Below it every pixel is one flat color." },
+    { "name": "Find edges", "text": "Boundaries are marked where the color changes, as a staircase of pixel sides.", "alt": "The same view as staircase outlines that follow the sides of the pixels." },
+    { "name": "Fit curves", "text": "Lines and Bézier curves replace the staircase, keeping sharp corners.", "alt": "The same view as smooth outlines with a few square points on them." },
+    { "name": "Stack shapes", "text": "The shapes are written to an SVG file in paint order.", "alt": "Slate's board, face, eyes, and mouth as four sheets, one above another." }
+  ],
+  "faults": [
+    { "id": "rings", "text": "Thin muddy rings around every outline", "answer": "Simplify colors", "why": "Edge blends were kept as colors of their own.", "alt": "An eye with thin brown and gray rings beside its outline" },
+    { "id": "bent", "text": "A straight stick drawn as three bent pieces from a tiny image", "answer": "Find edges", "why": "Large pixel steps gave poor evidence about the boundary.", "alt": "A striped stick whose long sides bend twice" },
+    { "id": "wobbly", "text": "An eye outlined with thirty wobbly curves", "answer": "Fit curves", "why": "The tolerance was too tight.", "alt": "An eye with a bumpy outline crowded with points" },
+    { "id": "melted", "text": "The stick's corners look melted", "answer": "Fit curves", "why": "The corner threshold let sharp turns be smoothed.", "alt": "A striped stick with soft, rounded ends" },
+    { "id": "hidden", "text": "An arm hides behind the board when it should be in front", "answer": "Stack shapes", "why": "Paint order decides what covers what.", "alt": "Slate with one arm covered by the board. A dashed line shows where the arm should be seen." }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Build or Borrow",
+  "question": "Build it or borrow it?",
+  "note": "Licenses checked December 2026. Terms can change, so read the current license before you publish.",
+  "options": [
+    { "name": "Browser APIs", "icon": "browser", "what": "CSS transitions, CSS keyframes, the Web Animations API, and request<wbr>AnimationFrame. They are already on the reader's computer.", "license": "Built in" },
+    { "name": "Anime.js", "icon": "timeline", "what": "A small library with timelines, easing, springs, and SVG helpers, including morphTo().", "license": "MIT, open source" },
+    { "name": "Motion", "icon": "spring", "what": "A library for springs and general web animation.", "license": "MIT, open source" },
+    { "name": "Flubber", "icon": "morph", "what": "A library that blends one outline into another, even when they do not match.", "license": "MIT, open source" },
+    { "name": "GSAP", "icon": "stack", "what": "A widely used library with timelines and many plugins, one of them for shape morphing.", "license": "Free, proprietary" },
+    { "name": "Rive", "icon": "bones", "what": "A drawing-and-rigging app with bones and state machines, plus players that run its files in a page.", "license": "Commercial editor, open-source runtimes" }
+  ],
+  "needs": [
+    { "text": "A pose fade with no download", "answer": "Browser APIs", "why": "A CSS transition does this.", "hint": "Which option adds nothing to the page?" },
+    { "text": "Morph two shapes with different point counts, with an open-source library that does only that", "answer": "Flubber", "why": "It estimates the correspondence and is MIT.", "hint": "Look for a tool with a single job, and check its license." },
+    { "text": "A timeline, easing, and morphing in one small MIT library", "answer": "Anime.js", "why": "It covers all three.", "hint": "One library has to do all three jobs under an MIT license." },
+    { "text": "A team already licensed and comfortable, building an ordinary free textbook site, wanting a mature morph plugin", "answer": "GSAP", "why": "Allowed for websites; it is not open source.", "hint": "This team does not need open source. Which library has a morph plugin?" },
+    { "text": "A designer who wants to rig and animate visually", "answer": "Rive", "why": "It is an editor, not only a library.", "hint": "Which option can be used without writing code?" }
+  ]
+}

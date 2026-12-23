@@ -1,0 +1,57 @@
+{
+  "title": "Slate's Tracing Pipeline Poster",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster that opens the four stages of a tracer and asks which stage caused each of five faults.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 661,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Slate's Tracing Pipeline Poster",
+    "learningObjectives": [
+      "The learner will explain which tracing stage causes each of five visible faults in a traced mascot."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "image tracing, color quantization, edge detection, curve fitting, corner detection"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 661
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A traced shoe has the right colors but a flat, lumpy toe. Which stage would you look at first, and why?"
+    ],
+    "commonMisconceptions": [
+      "Every fault is fixed by allowing more colors.",
+      "The tracer knows which shapes form an arm."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 on the first attempt."
+    ]
+  },
+  "chapter": "06-tracing-pictures-to-paths"
+}

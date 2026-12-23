@@ -57,6 +57,41 @@ Plotly, Venn.js).
 - [Mask and Fill](mask-and-inpaint/index.md): predict what happens to a flat picture when you keep, delete, or fill the pixels under a mask
 - [Reference Clip Frame Picker](reference-frame-picker/index.md): compare twelve frames of Slate and choose the best one to trace for each of four needs
 
+## Chapter 6: Tracing Pictures into Vector Paths
+
+- [Slate's Tracing Pipeline Poster](tracing-pipeline-poster/index.md): an interactive poster that opens the four stages of a tracer and asks which stage caused each of five faults
+- [Hole or No Hole](winding-direction-lab/index.md): predict whether the inner loop of a path is a hole, given the direction of both loops and the fill rule
+- [Points Versus Potato](path-simplification-lab/index.md): choose the largest simplification tolerance that keeps a smile, an eye, and a clapper stick within 2 units of the original
+- [Which Tracing Method](tracing-method-picker/index.md): recommend VTracer, Potrace, upscaling, guided hand tracing, or agent-drawn shapes for each of six mascot situations
+
+## Chapter 7: Rigging a Two-Dimensional Character
+
+- [Slate Taken Apart](slate-rig-parts-poster/index.md): an interactive poster of Slate pulled apart into eight parts. Learn the job of each part, and then choose what it is attached to
+- [Pivot and Hierarchy Workbench](rig-hierarchy-workbench/index.md): tilt Slate's body, turn the shoulder, and turn the wrist to bring the hand to three marks, and see which parts ride along
+- [Morph or Muddle](path-point-matcher/index.md): read two mouth paths, predict whether one will morph cleanly into the other, and scrub the blend to see why
+- [Rig File Inspector](rig-file-inspector/index.md): watch four broken rigs perform the welcome pose, and find the one line of data that causes each fault
+
+## Chapter 8: Browser Animation with JavaScript
+
+- [The Great Beaver Race](frame-independence-race/index.md): predict when two beavers finish at three frame rates, and see why one of them always arrives on time
+- [Progress Bender](lerp-easing-calculator/index.md): clamp, ease, and lerp by hand to find the angle of an arm, and then watch the arm confirm your answer
+- [Blend Mixer](motion-blend-mixer/index.md): set the weights of three motions so that their blend tilts Slate to a target angle
+- [Build or Borrow Poster](animation-library-chooser/index.md): an interactive poster of six ways to animate a web page and their licenses. Recommend one for each of five projects
+
+## Chapter 9: Eyes, Hands, and Body Language
+
+- [Layer Referee](layer-priority-mixer/index.md): read four overlapping animation layers and name the one in charge of a part at five moments of a clip
+- [Blink Timing Lab](blink-timing-lab/index.md): watch three blink schedules on identical faces, and judge which one looks alive and why
+- [Gesture Cue Timeline](gesture-cue-timeline/index.md): plan two gestures for one sentence so that each stroke lands on its word and the gestures do not overlap
+- [What Keeps Slate Alive](life-signs-poster/index.md): an interactive poster of six small movements. Reveal the typical amount of each one, and then match it to its job
+
+## Chapter 10: The Sounds of Speech
+
+- [Letters Versus Sounds](grapheme-phoneme-splitter/index.md): count the sounds in eight words, and then see which letters make each sound and which stay silent
+- [Clap the Beat](syllable-stress-marker/index.md): count the syllables in six words, pick the stressed one, and watch the beat with the stressed syllable larger
+- [Sort the Sounds](phoneme-visibility-sorter/index.md): sort twelve phonemes into five bins by the mouth movement that a viewer would see
+- [Which Word Will Trip the Voice](pronunciation-trouble-spotter/index.md): an interactive poster of three script lines. Choose the words that a speech model is at risk of mispronouncing, and compare the caption with the spoken text
+
 ## For the Whole Book
 
 - [Learning Graph Viewer](graph-viewer/index.md): search and explore the concepts in this book and how

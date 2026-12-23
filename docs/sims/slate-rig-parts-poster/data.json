@@ -1,0 +1,16 @@
+{
+  "title": "Slate Taken Apart",
+  "question": "What holds what?",
+  "note": "\"Root\" means the whole character. \"Right\" and \"left\" are the viewer's. Here, \"board\" stands for the whole body that tilts. A rig file often adds a <code>body</code> group for that job, as the next section shows.",
+  "parents": ["root", "board", "arm-right", "arm-left", "clapper"],
+  "parts": [
+    { "name": "board", "answer": "root", "why": "Everything on the body rides with it.", "extra": "The feet are not on this list. They stay planted while the board tilts." },
+    { "name": "arm-right", "answer": "board", "why": "Turns at the shoulder and carries its hand." },
+    { "name": "hand-right", "answer": "arm-right", "why": "Goes wherever the arm goes." },
+    { "name": "arm-left", "answer": "board", "why": "Turns at the other shoulder." },
+    { "name": "hand-left", "answer": "arm-left", "why": "Goes wherever the arm goes." },
+    { "name": "eyes", "answer": "board", "why": "Stay on the face when the board tilts." },
+    { "name": "mouth", "answer": "board", "why": "Stays on the face when the board tilts." },
+    { "name": "clapper", "answer": "board", "why": "Turns at the hinge.", "extra": "The stripes ride with the stick, so they need no pivot of their own." }
+  ]
+}

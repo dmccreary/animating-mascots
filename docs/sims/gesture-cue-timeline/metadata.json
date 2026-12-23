@@ -1,0 +1,59 @@
+{
+  "title": "Gesture Cue Timeline",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Plan two gestures for one sentence so that each stroke lands on its word and the gestures do not overlap.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 840,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Gesture Cue Timeline",
+    "learningObjectives": [
+      "The learner will compose a gesture plan for one sentence in which every stroke lands within 0.1 s of its word and no gestures overlap."
+    ],
+    "bloomsTaxonomy": "Create",
+    "bloomVerb": "compose",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "gesture, stroke, gesture library, gesture map, gaze"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 840
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A nod has its stroke 0.15 s after it starts. When should it start to land on a word at 2.60 s?"
+    ],
+    "commonMisconceptions": [
+      "A gesture starts on its word.",
+      "More gestures are better."
+    ],
+    "assessmentOpportunities": [
+      "Both strokes are within 0.1 s of their words, the gestures do not overlap, and each gesture suits its word."
+    ]
+  },
+  "chapter": "09-eyes-hands-body-language"
+}

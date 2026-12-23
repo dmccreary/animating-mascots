@@ -1,0 +1,16 @@
+{
+  "title": "What Keeps Slate Alive",
+  "question": "What is each little move for?",
+  "note": "The amounts come from this chapter. They are starting points, so watch your own mascot and adjust.",
+  "intro": "Choose a number on Slate, or a name in the list, to see the move and its typical amount. Then match each move to its job.",
+  "hidden": "Choose to reveal",
+  "tail": "What is it for? Decide before the quiz asks.",
+  "movements": [
+    { "name": "Breathing", "move": "breathe", "spot": [100, 176], "amount": "about 1 percent over 3 to 4 s", "job": "Keeps a still body from looking frozen" },
+    { "name": "Blinking", "move": "blink", "spot": [57, 118], "amount": "about 0.2 s every 2 to 6 s", "job": "Makes the eyes look alive" },
+    { "name": "Gaze", "move": "gaze", "spot": [143, 118], "amount": "quick shift, then hold", "job": "Shows where to look" },
+    { "name": "Eyebrows", "move": "brow", "spot": [100, 67], "amount": "a few units", "job": "Shows feeling about the words" },
+    { "name": "Head tilt", "move": "tilt", "spot": [28, 72], "amount": "3 to 8 degrees", "job": "Suggests interest or a question" },
+    { "name": "Pointing", "move": "point", "spot": [196, 146], "amount": "one clear stroke and hold", "job": "Directs attention to a place" }
+  ]
+}

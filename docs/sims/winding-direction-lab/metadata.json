@@ -1,0 +1,59 @@
+{
+  "title": "Hole or No Hole",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Predict whether the inner loop of a path is a hole, given the direction of both loops and the fill rule.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 622,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Hole or No Hole",
+    "learningObjectives": [
+      "The learner will infer whether the inner shape of a two-loop path is a hole, given both directions and the fill rule."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "infer",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "path, winding direction, clockwise, counterclockwise, the nonzero and evenodd fill rules"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 622
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A traced mouth has teeth that vanished under solid navy. What two changes could bring the hole back?"
+    ],
+    "commonMisconceptions": [
+      "An inner shape is always a hole.",
+      "Direction matters under evenodd."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 correct."
+    ]
+  },
+  "chapter": "06-tracing-pictures-to-paths"
+}

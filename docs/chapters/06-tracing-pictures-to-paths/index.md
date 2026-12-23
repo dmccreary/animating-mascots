@@ -219,12 +219,16 @@ A **Catmull-Rom spline** is a smooth curve that passes *through* every point you
 
 #### Diagram: Slate's Tracing Pipeline Poster
 
+<iframe src="../../sims/tracing-pipeline-poster/main.html" width="100%" height="665px" scrolling="no" title="Interactive MicroSim: Slate's Tracing Pipeline Poster"></iframe>
+
+[Run Slate's Tracing Pipeline Poster Fullscreen](../../sims/tracing-pipeline-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Slate's Tracing Pipeline Poster</summary>
 Type: infographic
 **sim-id:** tracing-pipeline-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 
@@ -345,12 +349,16 @@ For the square in the code, the four terms are 0, 10000, 10000, and 0, so the ar
 
 #### Diagram: Hole or No Hole
 
+<iframe src="../../sims/winding-direction-lab/main.html" width="100%" height="626px" scrolling="no" title="Interactive MicroSim: Hole or No Hole"></iframe>
+
+[Run Hole or No Hole Fullscreen](../../sims/winding-direction-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Hole or No Hole</summary>
 Type: microsim
 **sim-id:** winding-direction-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
 
@@ -509,12 +517,16 @@ The result is A, D, E: a flat run followed by a sharp turn. The two tiny wobbles
 
 #### Diagram: Points Versus Potato
 
+<iframe src="../../sims/path-simplification-lab/main.html" width="100%" height="672px" scrolling="no" title="Interactive MicroSim: Points Versus Potato"></iframe>
+
+[Run Points Versus Potato Fullscreen](../../sims/path-simplification-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Points Versus Potato</summary>
 Type: microsim
 **sim-id:** path-simplification-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 
@@ -710,12 +722,16 @@ The course's main method combines them: enlarge if small, trace automatically fo
 
 #### Diagram: Which Tracing Method
 
+<iframe src="../../sims/tracing-method-picker/main.html" width="100%" height="566px" scrolling="no" title="Interactive MicroSim: Which Tracing Method"></iframe>
+
+[Run Which Tracing Method Fullscreen](../../sims/tracing-method-picker/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Which Tracing Method</summary>
 Type: microsim
 **sim-id:** tracing-method-picker<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** recommend<br/>
 

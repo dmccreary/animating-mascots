@@ -1,0 +1,56 @@
+{
+  "title": "What Keeps Slate Alive",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of six small movements. Reveal the typical amount of each one, and then match it to its job.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 710,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "What Keeps Slate Alive",
+    "learningObjectives": [
+      "The learner will summarize the job of six small movements by matching each to what it communicates."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "summarize",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "breathing, blinking, gaze, eyebrow expression, head tilt, pointing gesture"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 710
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Slate is about to ask the reader a question. Which small movement fits, and how large should it be?"
+    ],
+    "commonMisconceptions": [
+      "Idle movements are decoration with no rules."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 correct on the first attempt."
+    ]
+  },
+  "chapter": "09-eyes-hands-body-language"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Slate Taken Apart",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of Slate pulled apart into eight parts. Learn the job of each part, and then choose what it is attached to.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 643,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Slate Taken Apart",
+    "learningObjectives": [
+      "The learner will classify each part of Slate's rig by the part it is attached to."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "character rig, rest pose, body part separation, pivot (the transform origin from Chapter 4)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 643
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Slate's board tilts by 5 degrees. Which of the eight parts move with it?"
+    ],
+    "commonMisconceptions": [
+      "The hand is attached to the board.",
+      "The stripes need their own pivot."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8 on the first attempt."
+    ]
+  },
+  "chapter": "07-rigging-a-character"
+}

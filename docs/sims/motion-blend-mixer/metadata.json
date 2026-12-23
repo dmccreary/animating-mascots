@@ -1,0 +1,59 @@
+{
+  "title": "Blend Mixer",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Set the weights of three motions so that their blend tilts Slate to a target angle.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 668,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Blend Mixer",
+    "learningObjectives": [
+      "The learner will use blend weights to produce three target body tilts to within 0.5 degrees."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "use",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "weighted blending, weight, idle motion, gesture"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 668
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Two different sets of weights give the same tilt. What must they have in common?"
+    ],
+    "commonMisconceptions": [
+      "Weights must add to 1.",
+      "A blend can exceed its largest input."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is all three targets."
+    ]
+  },
+  "chapter": "08-browser-animation-javascript"
+}

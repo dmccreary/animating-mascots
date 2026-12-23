@@ -78,3 +78,28 @@
 - Some Tier A sections are still slightly under 500 words; the shortest has 436.
 - Arithmetic in the new simplification, color distance and easing examples was checked. The new code samples were not run.
 - `zensical build --strict` and the mascot validator pass.
+
+---
+
+## Chapters 11-20 (sequential)
+
+| Chapter | Concepts | Reader-facing words | Budget | Interactive elements | Mascot boxes |
+|---|---|---|---|---|---|
+| 11-digital-audio-basics | 17 of 17 | 4,331 | 5,110 to 7,950 | 5 | 6 |
+| 12-generating-speech-with-ai | 15 of 15 | 3,549 | 3,480 to 5,550 | 4 | 6 |
+| 13-a-voice-for-each-mascot | 15 of 15 | 2,963 | 2,970 to 4,800 | 4 | 6 |
+| 14-timing-speech-and-gestures | 17 of 17 | 3,539 | 3,210 to 5,200 | 4 | 6 |
+| 15-lip-syncing | 23 of 23 | 4,612 | 4,950 to 7,900 | 4 | 6 |
+| 16-building-the-clip-player | 16 of 16 | 3,561 | 3,090 to 5,000 | 4 | 6 |
+| 17-reader-choice-accessibility | 22 of 22 | 3,455 | 4,070 to 6,600 | 4 | 6 |
+| 18-rendering-promotional-videos | 20 of 20 | 3,918 | 3,830 to 6,200 | 4 | 6 |
+| 19-testing-quality-and-learning | 11 of 11 | 2,196 | 1,450 to 2,400 | 4 | 6 |
+| 20-automation-rights-capstone | 19 of 19 | 3,850 | 3,450 to 5,600 | 4 | 6 |
+
+- Start 2026-12-23 12:36:33, end 2026-12-23 13:02:22
+- Reader-facing words total 35,974. Word counts exclude specification blocks. Chapters 11, 13, 15 and 17 are below their budget range and were not padded. The other six are within it.
+- 41 new MicroSim specifications, none built. 7 use a catalog template, 34 are new, none reused.
+- Run and checked: the Chapter 14 time converter, the Chapter 15 lip-sync code (on two real Kokoro clips), the Chapter 16 clock, caption and player code (with a stub page, not a browser), the Chapter 17 preference code (with a stub cookie), the Chapter 18 FFmpeg commands (on test patterns), and the Chapter 20 hashing and cache code.
+- Not run: the FFmpeg commands in Chapters 11 and 13, PocketSphinx, Montreal Forced Aligner, Rhubarb, Chatterbox and Piper commands, and the Playwright samples in Chapters 18 and 19.
+- Chatterbox's project page says it is no longer maintained (since August 2026). Chapter 13 has a dated note. docs/course-description.md still names it as the main voice tool.
+- `zensical build --strict` and the mascot validator pass.

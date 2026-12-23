@@ -1,0 +1,58 @@
+{
+  "title": "Morph or Muddle",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Read two mouth paths, predict whether one will morph cleanly into the other, and scrub the blend to see why.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 769,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Morph or Muddle",
+    "learningObjectives": [
+      "The learner will examine pairs of paths and identify which matching rule a broken morph violates."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "path commands, winding direction, matching path points"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 769
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Two mouths look right on their own, but the morph squeezes flat halfway. Which rule would you check first?"
+    ],
+    "commonMisconceptions": [
+      "Two shapes that look similar will morph cleanly."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5."
+    ]
+  },
+  "chapter": "07-rigging-a-character"
+}

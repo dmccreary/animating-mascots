@@ -1,0 +1,29 @@
+{
+  "title": "Which Word Will Trip the Voice",
+  "question": "Which words would you check first?",
+  "note": "A listed word is at risk, not certain to fail. Another voice may say it correctly, so always listen to the result.",
+  "prompt": "Choose every word that a speech model is at risk of saying wrongly. Then submit the line.",
+  "captionTitle": "Caption, for the reader",
+  "spokenTitle": "Spoken text, for the voice",
+  "waiting": "Submit the line to see its spoken text.",
+  "lines": [
+    {
+      "words": ["I", "read", "the", "SVG", "file", "yesterday."],
+      "risky": { "read": "heteronym", "SVG": "acronym" },
+      "spoken": "I <mark>red</mark> the <mark>S V G</mark> file yesterday.",
+      "extra": "You could also reword the line to avoid \"read.\""
+    },
+    {
+      "words": ["Drag", "the", "Bézier", "handle", "of", "the", "viseme."],
+      "risky": { "Bézier": "borrowed name", "viseme": "technical term" },
+      "spoken": "Drag the <mark>BEZ-ee-ay</mark> handle of the <mark>VIZ-eem</mark>.",
+      "extra": "The respelling stays out of the caption."
+    },
+    {
+      "words": ["Our", "live", "demonstration", "runs", "at", "1080p."],
+      "risky": { "live": "heteronym", "1080p": "number with a letter" },
+      "spoken": "Our <mark>lyve</mark> demonstration runs at <mark>ten eighty P</mark>.",
+      "extra": "\"Demonstration\" is long but regular, so it is not on the list."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Which Tracing Method",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Recommend VTracer, Potrace, upscaling, guided hand tracing, or agent-drawn shapes for each of six mascot situations.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 562,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Which Tracing Method",
+    "learningObjectives": [
+      "The learner will recommend a tracing method or tool for each of six mascot situations."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "recommend",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "automatic tracing, VTracer, Potrace, guided hand tracing, agent-drawn shapes, image upscaling, cutout layers"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 562
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Your mascot needs to wave next month, but today you only need a sticker. Would you use one method or two?"
+    ],
+    "commonMisconceptions": [
+      "The automatic trace is the finished file.",
+      "One tool suits every drawing."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "06-tracing-pictures-to-paths"
+}

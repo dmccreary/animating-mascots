@@ -1,0 +1,59 @@
+{
+  "title": "Clap the Beat",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Count the syllables in six words, pick the stressed one, and watch the beat with the stressed syllable larger.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 662,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Phonetics",
+    "topic": "Clap the Beat",
+    "learningObjectives": [
+      "The learner will demonstrate syllable division and primary stress for six words."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "demonstrate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "syllable, word stress, schwa"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 662
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "How many beats does computer have, and which one is stressed?"
+    ],
+    "commonMisconceptions": [
+      "Vowel letters count syllables.",
+      "Every syllable is equally strong."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6. A word is correct when both the count and the stress are right."
+    ]
+  },
+  "chapter": "10-sounds-of-speech"
+}

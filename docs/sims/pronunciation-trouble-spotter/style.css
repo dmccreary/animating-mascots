@@ -1,0 +1,19 @@
+.booth { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; }
+.booth svg { width: 100%; display: block; }
+.script { position: relative; background: white; border: 2px solid #1A237E; border-radius: 10px; padding: 12px 14px; min-height: 92px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 8px; align-content: center; }
+.script::before { content: ''; position: absolute; left: -10px; top: 50%; width: 16px; height: 16px; margin-top: -8px; background: white; border-left: 2px solid #1A237E; border-bottom: 2px solid #1A237E; transform: rotate(45deg); }
+.word { position: relative; font-size: 19px; padding: 4px 12px; min-height: 60px; display: grid; justify-items: center; align-content: center; }
+.word small { font-size: 14px; font-weight: normal; min-height: 19px; }
+.word[aria-pressed=true] small { font-weight: bold; }
+.word.missed:disabled { background: #FFF6E6; border: 2px dashed #B3261E; color: #7a1712; font-weight: bold; }
+.texts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.texts div { background: white; border: 1.5px solid #9FA8DA; border-radius: 8px; padding: 8px 12px; min-height: 48px; }
+.texts h2 { margin: 0 0 4px; font-size: 15px; color: #1A237E; }
+.texts p { margin: 0; font-size: 17px; }
+.texts .waiting { color: #4a4f6a; font-size: 15px; }
+mark { background: #FFE0B2; color: #1c1c28; padding: 0 4px; border-radius: 3px; font-weight: bold; }
+@media (max-width: 520px) {
+  .booth { grid-template-columns: 1fr; gap: 10px; } .booth .who { width: 110px; margin: auto; }
+  .script::before { left: 50%; top: -10px; margin: 0 0 0 -8px; transform: rotate(135deg); }
+  .word { font-size: 17px; padding: 4px 9px; } .texts { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,14 @@
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.option { display: grid; grid-template-columns: 52px 1fr; column-gap: 10px; align-items: center; align-content: start; text-align: left; padding: 8px 10px; color: #1c1c28; }
+.option:disabled { color: #1c1c28; }
+.option svg { width: 52px; height: 44px; }
+.option b { font-size: 17px; color: #1A237E; }
+.option .cue { grid-column: 1 / -1; font-size: 14px; color: #4a4f6a; margin-top: 2px; }
+.option .more { grid-column: 1 / -1; font-size: 14px; line-height: 1.3; margin-top: 4px; font-weight: normal; color: #1c1c28; }
+.option .license { display: block; margin-top: 5px; font-weight: bold; color: #1A237E; }
+.option.right, .option.wrong { font-weight: normal; }
+.option .mark { font-weight: bold; }
+.option.open { border-style: solid; background: #FFFBF2; }
+.option.right, .option.right:disabled { background: #E3F4E5; }
+.option.wrong, .option.wrong:disabled { background: #FDE7E4; }
+@media (max-width: 600px) { .cards { grid-template-columns: 1fr 1fr; } .option { grid-template-columns: 40px 1fr; column-gap: 8px; padding: 7px 8px; } .option svg { width: 40px; height: 34px; } .option b { font-size: 16px; } }

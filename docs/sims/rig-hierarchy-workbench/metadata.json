@@ -1,0 +1,59 @@
+{
+  "title": "Pivot and Hierarchy Workbench",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Tilt Slate's body, turn the shoulder, and turn the wrist to bring the hand to three marks, and see which parts ride along.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 697,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Pivot and Hierarchy Workbench",
+    "learningObjectives": [
+      "The learner will solve three hand-placement targets by setting shoulder, wrist, and body angles to within 6 units."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "solve",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "part hierarchy, parent and child, pivot point, joint range, adding angles along a chain"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 697
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You turn Slate's wrist by 40 degrees. What happens to the arm, and what happens to the hand's angle on screen?"
+    ],
+    "commonMisconceptions": [
+      "Turning a child moves its parent.",
+      "The wrist pivot must be recalculated after the shoulder turns."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 3."
+    ]
+  },
+  "chapter": "07-rigging-a-character"
+}

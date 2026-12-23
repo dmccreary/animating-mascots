@@ -1,0 +1,19 @@
+.stages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.stage { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 7px 8px; text-align: center; }
+.stage b { font-size: 16px; }
+.stage .picture { width: 100%; max-width: 160px; aspect-ratio: 1; display: block; }
+.stage .picture svg { width: 100%; height: 100%; display: block; }
+.stage .about { font-size: 15px; line-height: 1.28; color: #1c1c28; font-weight: normal; min-height: 97px; display: block; }
+.stage .about.shut { color: #4a4f6a; font-style: italic; }
+.stage[aria-expanded=true]:not(.right):not(.wrong) { border-color: #1A237E; background: #FFF8EC; }
+.stage:hover:not(:disabled):not(.wrong) { background: #E8EAF6; }
+.fault { display: flex; gap: 14px; align-items: center; }
+.fault svg { width: 170px; height: 104px; flex: none; background: white; border: 2px solid #9FA8DA; border-radius: 6px; }
+@media (max-width: 600px) {
+  .stages { grid-template-columns: 1fr 1fr; }
+  .stage .picture { max-width: 104px; }
+  .stage .about { min-height: 78px; }
+  .fault { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+.stage.right:disabled .about, .stage.wrong .about { color: #1c1c28; }
+.stage[aria-disabled=true] { cursor: default; }

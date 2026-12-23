@@ -158,12 +158,16 @@ The last row is a correct result, not a bug. /p/ and /b/ differ only in voicing 
 
 #### Diagram: Letters Versus Sounds
 
+<iframe src="../../sims/grapheme-phoneme-splitter/main.html" width="100%" height="565px" scrolling="no" title="Interactive MicroSim: Letters Versus Sounds"></iframe>
+
+[Run Letters Versus Sounds Fullscreen](../../sims/grapheme-phoneme-splitter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Letters Versus Sounds</summary>
 Type: microsim
 **sim-id:** grapheme-phoneme-splitter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/reading-for-kindergarten/tree/main/docs/sims/sound-counter<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
@@ -383,12 +387,16 @@ Function words, such as *the*, *of*, *to*, and *and*, usually pass quickly with 
 
 #### Diagram: Clap the Beat
 
+<iframe src="../../sims/syllable-stress-marker/main.html" width="100%" height="666px" scrolling="no" title="Interactive MicroSim: Clap the Beat"></iframe>
+
+[Run Clap the Beat Fullscreen](../../sims/syllable-stress-marker/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Clap the Beat</summary>
 Type: microsim
 **sim-id:** syllable-stress-marker<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** demonstrate<br/>
 
@@ -494,12 +502,16 @@ Notice that *tomorrow* has all three digits: 0, then 1, then 2.
 
 #### Diagram: Sort the Sounds
 
+<iframe src="../../sims/phoneme-visibility-sorter/main.html" width="100%" height="576px" scrolling="no" title="Interactive MicroSim: Sort the Sounds"></iframe>
+
+[Run Sort the Sounds Fullscreen](../../sims/phoneme-visibility-sorter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Sort the Sounds</summary>
 Type: microsim
 **sim-id:** phoneme-visibility-sorter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/reading-for-kindergarten/tree/main/docs/sims/vowel-sound-explorer<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
@@ -588,12 +600,16 @@ Keep two texts: the **caption**, spelled correctly for the reader, and the **spo
 
 #### Diagram: Which Word Will Trip the Voice
 
+<iframe src="../../sims/pronunciation-trouble-spotter/main.html" width="100%" height="596px" scrolling="no" title="Interactive MicroSim: Which Word Will Trip the Voice"></iframe>
+
+[Run Which Word Will Trip the Voice Fullscreen](../../sims/pronunciation-trouble-spotter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Which Word Will Trip the Voice</summary>
 Type: infographic
 **sim-id:** pronunciation-trouble-spotter<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
 

@@ -1,0 +1,58 @@
+{
+  "title": "Rig File Inspector",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Watch four broken rigs perform the welcome pose, and find the one line of data that causes each fault.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 794,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Rig File Inspector",
+    "learningObjectives": [
+      "The learner will differentiate the causes of four broken rigs by reading their rig data and watching the symptom."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "differentiate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "rig data format, pivot, parent, naming conventions, joint range, pose deltas"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 794
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Slate's clapper stays shut in every pose. Which two lines of the rig file would you read first?"
+    ],
+    "commonMisconceptions": [
+      "Every movement fault is a drawing fault."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 on the first attempt."
+    ]
+  },
+  "chapter": "07-rigging-a-character"
+}

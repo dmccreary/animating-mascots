@@ -179,12 +179,16 @@ Faces deserve extra care, since they carry most of the expression. Keep the face
 
 #### Diagram: Slate Taken Apart
 
+<iframe src="../../sims/slate-rig-parts-poster/main.html" width="100%" height="647px" scrolling="no" title="Interactive MicroSim: Slate Taken Apart"></iframe>
+
+[Run Slate Taken Apart Fullscreen](../../sims/slate-rig-parts-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Slate Taken Apart</summary>
 Type: infographic
 **sim-id:** slate-rig-parts-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
 
@@ -308,12 +312,16 @@ The call does not copy the arm. It moves the one element, and you move it back b
 
 #### Diagram: Pivot and Hierarchy Workbench
 
+<iframe src="../../sims/rig-hierarchy-workbench/main.html" width="100%" height="701px" scrolling="no" title="Interactive MicroSim: Pivot and Hierarchy Workbench"></iframe>
+
+[Run Pivot and Hierarchy Workbench Fullscreen](../../sims/rig-hierarchy-workbench/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Pivot and Hierarchy Workbench</summary>
 Type: microsim
 **sim-id:** rig-hierarchy-workbench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** solve<br/>
 
@@ -427,12 +435,16 @@ A second habit prevents a subtle mismatch. SVG lets the same shape be written in
 
 #### Diagram: Morph or Muddle
 
+<iframe src="../../sims/path-point-matcher/main.html" width="100%" height="773px" scrolling="no" title="Interactive MicroSim: Morph or Muddle"></iframe>
+
+[Run Morph or Muddle Fullscreen](../../sims/path-point-matcher/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Morph or Muddle</summary>
 Type: microsim
 **sim-id:** path-point-matcher<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -553,12 +565,16 @@ A **hybrid picture plate** is the Level 2 alternative: keep the original raster 
 
 #### Diagram: Rig File Inspector
 
+<iframe src="../../sims/rig-file-inspector/main.html" width="100%" height="798px" scrolling="no" title="Interactive MicroSim: Rig File Inspector"></iframe>
+
+[Run Rig File Inspector Fullscreen](../../sims/rig-file-inspector/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Rig File Inspector</summary>
 Type: microsim
 **sim-id:** rig-file-inspector<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
 
@@ -578,7 +594,7 @@ Type: microsim
 |---|---|---|---|
 | 1 | arm-right pivot is [100, 110] | The arm swings away from the shoulder | The pivot is not on the joint. |
 | 2 | hand-right parent is "body" | The arm rises and the hand stays behind | The hand is not a child of the arm. |
-| 3 | welcome pose names "armRight" | Nothing moves | The name breaks the convention. |
+| 3 | welcome pose names "armRight" | The stick opens, but the arm stays down | The name breaks the convention. |
 | 4 | clapper range is [0, 45] | The stick never opens | The pose angle of -35 is clamped to 0. |
 
 **Provenance:** Base data from the section "Rig Data Format"; faults introduced for this sim.

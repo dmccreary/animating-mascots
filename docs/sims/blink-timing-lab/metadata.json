@@ -1,0 +1,59 @@
+{
+  "title": "Blink Timing Lab",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Watch three blink schedules on identical faces, and judge which one looks alive and why.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 809,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Blink Timing Lab",
+    "learningObjectives": [
+      "The learner will judge which of three blink schedules looks most natural and identify the property that makes it so."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "blinking, blink timing, seeded random numbers"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 809
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why would you store the seed with a clip?"
+    ],
+    "commonMisconceptions": [
+      "A perfectly regular blink is safest.",
+      "Random means different every run."
+    ],
+    "assessmentOpportunities": [
+      "The learner chooses the right face and the right reason within two attempts."
+    ]
+  },
+  "chapter": "09-eyes-hands-body-language"
+}

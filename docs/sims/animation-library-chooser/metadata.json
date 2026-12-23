@@ -1,0 +1,57 @@
+{
+  "title": "Build or Borrow Poster",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of six ways to animate a web page and their licenses. Recommend one for each of five projects.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 685,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Build or Borrow Poster",
+    "learningObjectives": [
+      "The learner will recommend an animation approach for five project needs, taking licenses into account."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "recommend",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "animation library, CSS transitions, requestAnimationFrame, open source, free but proprietary"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 685
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "What is the difference between a library that costs nothing and a library that is open source?"
+    ],
+    "commonMisconceptions": [
+      "Free means open source.",
+      "A library is always the professional choice."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 on the first attempt."
+    ]
+  },
+  "chapter": "08-browser-animation-javascript"
+}
