@@ -31,7 +31,6 @@ nav:
   - Home: index.md
   - About: about.md
   - Course Description: course-description.md
-  - Mascot Gallery: img/mascot/index.md
 
   - Chapters:
       - List of Chapters: chapters/index.md
@@ -63,10 +62,13 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Mascot Gallery: img/mascot/index.md
       - Mascot Test: learning-graph/mascot-test.md
 
   - MicroSims:
       - List of MicroSims: sims/index.md
+      - Five Levels of Intelligent Textbooks: sims/book-levels/index.md
+      - Effect Size Visualizer: sims/effect-size-visualizer/index.md
       - Learning Graph Viewer: sims/graph-viewer/index.md
 
   - References: references.md
@@ -123,15 +125,19 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
       pygments_lang_class: true
   - pymdownx.inlinehilite
   - pymdownx.snippets
-  # Currency-safe math: inline is \(...\) only, never single $. Run
-  # book-installer feature 5 (KaTeX) to add the renderer.
+  # Currency-safe math: inline is \(...\) only, never single $. KaTeX renders it
+  # (see extra_javascript and docs/javascripts/katex-config.js).
   - pymdownx.arithmatex:
       generic: true
       inline_syntax: ['round']
@@ -139,12 +145,18 @@ markdown_extensions:
 
 # Custom CSS — file is created by init-textbook
 extra_css:
+  - https://unpkg.com/katex@0.16/dist/katex.min.css
   - css/extra.css
   - css/mascot.css
 
 # Custom JavaScript — uncomment once a corresponding file exists
 # extra_javascript:
 #   - js/extra.js
+
+extra_javascript:
+  - javascripts/katex-config.js
+  - https://unpkg.com/katex@0.16/dist/katex.min.js
+  - https://unpkg.com/katex@0.16/dist/contrib/auto-render.min.js
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
