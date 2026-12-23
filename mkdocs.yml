@@ -132,9 +132,8 @@ theme:
   variant: classic
   # overrides/main.html adds the social preview meta tags.
   custom_dir: overrides
-  # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
-  # logo: img/logo.png
-  # favicon: img/favicon.ico
+  logo: img/mascot/neutral.png
+  favicon: img/favicon.ico
   palette:
     primary: 'indigo'
     accent: 'orange'
