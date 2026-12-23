@@ -2,6 +2,8 @@
 title: Learning Graph Viewer
 description: An interactive viewer for exploring the concepts in Animating Mascots and how they depend on each other
 status: built
+hide:
+  - toc
 ---
 
 # Learning Graph Viewer
@@ -26,14 +28,18 @@ This interactive viewer allows you to explore the learning graph for this course
 2. **Filter by Category**: Use the category checkboxes in the sidebar to show or hide groups of related concepts. Use "Check All" or "Uncheck All" for bulk operations.
 
 3. **Navigate the Graph**:
-   - Drag to pan around the graph
-   - Scroll to zoom in and out
-   - Click on a node to select it and highlight its connections
+
+    - Drag to pan around the graph
+    - Scroll to zoom in and out
+    - Click on a node to select it and highlight its connections
+    - Click the hamburger menu to collapse or expand the sidebar
 
 4. **View Statistics**: The sidebar shows counts of visible nodes, edges, and foundational concepts.
 
 ## Graph Structure
 
-- **Foundational Concepts** (left side): Prerequisites with no dependencies
-- **Advanced Concepts** (right side): Topics that build on multiple prerequisites
+- **Foundational Concepts**: Prerequisites with no dependencies
+- **Advanced Concepts**: Topics that build on multiple prerequisites
 - **Edges**: Arrows point from a concept to its prerequisites
+
+The graph uses a force-directed layout that positions related concepts near each other.
