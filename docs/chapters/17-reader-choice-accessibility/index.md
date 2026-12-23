@@ -570,3 +570,5 @@ Type: microsim
 !!! mascot-celebration "The Reader Is the Director Now"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You turned "never surprise anyone" into tested code, and made a mascot that is welcome in a silent library. That takes more skill than a jump and a wave. Next we take the same character somewhere it is allowed to be loud: the movies.
+
+[See Annotated References](./references.md)

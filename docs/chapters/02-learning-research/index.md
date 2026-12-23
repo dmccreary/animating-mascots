@@ -647,3 +647,5 @@ Type: microsim
 !!! mascot-celebration "Cut! That's a Good Take"
     ![Slate jumping with both arms raised among pieces of confetti](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now write a testable goal, spot a seductive detail, read an effect size, and defend a decision to keep me perfectly still. That last one is the most generous thing anyone has done for a reader all day.
+
+[See Annotated References](./references.md)

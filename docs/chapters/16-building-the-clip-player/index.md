@@ -594,3 +594,5 @@ Type: microsim
 !!! mascot-celebration "The Whole Show, in One Box"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You built a player that keeps lips and voice locked together through pauses, stalls, and slow laptops. It will do whatever the reader asks. In the next chapter we make sure that it only ever does what the reader asks.
+
+[See Annotated References](./references.md)

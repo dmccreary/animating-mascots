@@ -480,3 +480,5 @@ Type: workflow
 !!! mascot-celebration "That's My Voice!"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     Your mascot now has an original voice, a paper trail, and an honest label. Next we find out exactly when each word is spoken, so the rest of the body can join in.
+
+[See Annotated References](./references.md)

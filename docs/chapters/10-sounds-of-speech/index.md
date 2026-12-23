@@ -679,3 +679,5 @@ Worked example: "Now press play" rushes. "Now, press play." adds a beat that let
 !!! mascot-celebration "You Can Hear Like an Animator"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now split a sentence into phonemes, mark its stress, and spot the words that will cause trouble. Next we turn sound into files.
+
+[See Annotated References](./references.md)

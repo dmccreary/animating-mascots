@@ -623,3 +623,5 @@ Type: microsim
 !!! mascot-celebration "Curtain Up!"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You began with a picture that sat still, and you finish with a character that can speak, gesture, wait politely, and be rebuilt with one command. Slate's part in this show is over, and your mascot's is about to begin. Go and snap that clapper: *action!*
+
+[See Annotated References](./references.md)

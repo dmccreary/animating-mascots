@@ -846,3 +846,5 @@ You can now read and edit a character made of shapes. [Chapter 5](../05-characte
 !!! mascot-celebration "You Took Me Apart, Carefully"
     ![Slate jumping with both arms raised among pieces of confetti](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can read a path, place a curve, stack named layers, and pin a pivot at the joint instead of the drawing's corner. I have never felt so well organized.
+
+[See Annotated References](./references.md)

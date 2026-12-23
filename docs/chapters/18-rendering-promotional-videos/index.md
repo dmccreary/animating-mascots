@@ -574,3 +574,5 @@ Keep the video itself out of your Git repository. Store the recipe there instead
 !!! mascot-celebration "That's a Wrap!"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You made a film with no camera, no crew, and a star who never asked for a trailer. It looks wonderful, but does any of this help people *learn*? In the next chapter we stop guessing and find out.
+
+[See Annotated References](./references.md)

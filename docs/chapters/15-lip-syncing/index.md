@@ -600,3 +600,5 @@ Store these as numbers in the rig file: an openness factor, a gesture speed, and
 !!! mascot-celebration "Sound and Picture. Together."
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You took a list of sounds and made a face say them, with every *M*, *B*, and *P* properly shut. This is the hardest thing in the book, and I got to be the one talking. Next we build a proper player around it.
+
+[See Annotated References](./references.md)

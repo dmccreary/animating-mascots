@@ -1360,3 +1360,5 @@ the best thing a mascot can do is stand still and look supportive.
 !!! mascot-celebration "That's a Wrap on Chapter 1!"
     ![Slate jumping with both arms raised among pieces of confetti](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You worked out why a whole class can load a talking character in seconds, and you made me wave using a button, a class, and one honest event listener. I have been waiting to do that since I was drawn. I'll get the broom.
+
+[See Annotated References](./references.md)

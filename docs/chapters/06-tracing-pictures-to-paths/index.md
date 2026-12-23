@@ -788,3 +788,5 @@ Type: microsim
 !!! mascot-celebration "That's a Wrap on Pixels"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now turn a picture into named, lean SVG parts and prove the match in four views. Next comes the fun part: we put pins in the joints.
+
+[See Annotated References](./references.md)

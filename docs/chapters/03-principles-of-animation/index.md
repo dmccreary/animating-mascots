@@ -836,3 +836,5 @@ You can now describe a movement precisely. To perform it, you need a character m
 !!! mascot-celebration "Scene Complete"
     ![Slate jumping with both arms raised among pieces of confetti](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now block a movement with keyframes, work out any in-between, choose an easing for a reason, and hold a pose long enough to be understood. My arm thanks you for animating the angle and not sliding the hand.
+
+[See Annotated References](./references.md)

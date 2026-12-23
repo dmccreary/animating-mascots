@@ -444,3 +444,5 @@ Type: infographic
 !!! mascot-celebration "It's Alive (Politely)"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     Your mascot can now blink, breathe, look, and point on cue. It still has nothing to say, so next we take speech apart into its sounds.
+
+[See Annotated References](./references.md)

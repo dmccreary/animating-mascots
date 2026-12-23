@@ -884,3 +884,5 @@ You have the artwork. [Chapter 6](../06-tracing-pictures-to-paths/index.md) turn
 !!! mascot-celebration "That's a Matched Set"
     ![Slate jumping with both arms raised among pieces of confetti](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now write a brief, catch a sixth finger, clear a halo, line up poses, and plan a reference clip that gives a voice, a mouth chart, and gestures in one take. I have never looked so consistent.
+
+[See Annotated References](./references.md)

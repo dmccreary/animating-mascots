@@ -569,3 +569,5 @@ Gestures: wave (stroke 450, length 1950), point (stroke 450, length 1950), nod (
 !!! mascot-celebration "Right on Cue"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now say when any word begins, prove how accurate that is, and land a gesture on it. There is only one thing left standing still while I talk, and it's my mouth.
+
+[See Annotated References](./references.md)

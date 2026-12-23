@@ -420,3 +420,5 @@ The last row matters most. Decide *in advance* what would change your mind. Then
 !!! mascot-celebration "You Asked, and You Can Handle the Answer"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now prove that a clip works and find out honestly whether it helps. That makes you more than an animator. One chapter is left: we connect every step into a machine that you can run again next year, and then you build a mascot of your own.
+
+[See Annotated References](./references.md)

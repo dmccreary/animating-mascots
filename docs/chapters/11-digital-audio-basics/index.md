@@ -605,3 +605,5 @@ Type: workflow
 !!! mascot-celebration "Small File, Big Voice"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now read a waveform, level a voice in LUFS, and squeeze thirty seconds into about 90 KB. Next we need something worth compressing, so let's teach a computer to talk.
+
+[See Annotated References](./references.md)

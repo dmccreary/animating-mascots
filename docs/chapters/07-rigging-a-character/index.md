@@ -629,3 +629,5 @@ Type: microsim
 !!! mascot-celebration "Look, No Strings"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You built a puppet: named parts, honest pivots, matched mouths, and poses written as data. All it lacks is somebody to pull the numbers over time, and that is the next chapter.
+
+[See Annotated References](./references.md)

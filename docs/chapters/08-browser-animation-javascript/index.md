@@ -593,3 +593,5 @@ Type: infographic
 !!! mascot-celebration "It Moves!"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now pose a rig for any instant you like, at the right speed on any screen. Next we teach it to blink, look around, and gesture like it means it.
+
+[See Annotated References](./references.md)

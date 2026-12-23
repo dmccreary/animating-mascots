@@ -546,3 +546,5 @@ Type: microsim
 !!! mascot-celebration "It Speaks!"
     ![Slate jumping with the clapper wide open](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You wrote a script for listeners and turned it into speech on your own computer. The voice is borrowed, though. In the next chapter we give your mascot one that belongs to nobody else.
+
+[See Annotated References](./references.md)
