@@ -1,0 +1,2719 @@
+{
+  "faq_version": "1.0",
+  "generated_date": "2026-12-23",
+  "source_textbook": "Animating Mascots",
+  "total_questions": 106,
+  "questions": [
+    {
+      "id": "faq-001",
+      "category": "Getting Started Questions",
+      "question": "What is this book about?",
+      "answer": "This book teaches you how to make a textbook mascot talk. You start with a small cartoon character, usually drawn as still poses, and give it a mouth that follows the words, eyes that blink and look around, and hands that gesture on cue. Instead of generating a video for every line, the browser receives a drawing, a short voice recording, and a list of times, and JavaScript draws the performance while the audio plays.\n\nThe book covers the whole path: research on when animation helps, animation principles, SVG, AI-generated art, tracing, rigging, speech synthesis, timing, lip sync, the clip player, reader controls, promotional videos, testing, and rights. It ends with a capstone in which you bring one mascot to life and use it both inside a textbook and in a short promo. Start with the [course description](course-description.md) or the [chapter list](chapters/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Textbook Mascots",
+        "Timing",
+        "Gestures",
+        "Clip Player",
+        "Promotional Videos"
+      ],
+      "keywords": [
+        "about"
+      ],
+      "source_links": [
+        "docs/course-description.md",
+        "docs/chapters/index.md"
+      ],
+      "has_example": false,
+      "word_count": 142
+    },
+    {
+      "id": "faq-002",
+      "category": "Getting Started Questions",
+      "question": "Who is this book for?",
+      "answer": "The book is written for web developers, textbook authors, and instructional designers who can already build a web page by hand. College students in web development, digital media, or educational technology can use it too.\n\nYou should be comfortable with HTML, CSS, and JavaScript. You are *not* expected to know anything about animation, vector illustration, speech synthesis, phonetics, lip syncing, or audio and video production. Every term from those fields is defined and taught from the beginning, and the [glossary](glossary.md) is there when one slips your mind.\n\n**Example:** An author who maintains an online biology book, can edit its JavaScript, and has never drawn a keyframe is squarely the intended reader. So is an instructional designer who wants to know whether a talking character is worth the trouble before paying for one.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Keyframes"
+      ],
+      "keywords": [],
+      "source_links": [
+        "docs/glossary.md"
+      ],
+      "has_example": true,
+      "word_count": 132
+    },
+    {
+      "id": "faq-003",
+      "category": "Getting Started Questions",
+      "question": "What do I need to know before I start?",
+      "answer": "You should be able to write JavaScript that uses functions, objects, arrays, modules, promises, and DOM events; lay out a page with HTML and CSS; read and write JSON; debug with the browser's developer tools; run terminal commands; use Git and GitHub for basic version control; and give instructions to an AI assistant and then check what it did.\n\nA little Python helps, because several speech and image tools are Python programs. The book supplies those scripts and explains them where it matters. No GPU is required, and no drawing skill is assumed.\n\nIf some of this feels rusty, [Chapter 1](chapters/01-meet-the-talking-mascot/index.md) reviews the web skills used later, from the Document Object Model to promises, before the mascot starts moving. An introduction to HTML, CSS, JavaScript, or Git itself is outside the scope of the book.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "DOM Events",
+        "Document Object Model",
+        "AI Assistants"
+      ],
+      "keywords": [
+        "need",
+        "know",
+        "start"
+      ],
+      "source_links": [
+        "docs/chapters/01-meet-the-talking-mascot/index.md"
+      ],
+      "has_example": false,
+      "word_count": 135
+    },
+    {
+      "id": "faq-004",
+      "category": "Getting Started Questions",
+      "question": "What will I be able to do when I finish?",
+      "answer": "You will be able to take a set of still mascot poses and turn them into a character that speaks, blinks, and gestures in a web page. Along the way you will learn to:\n\n- Prepare art with AI tools and trace it into clean, named SVG layers\n- Rig the parts around pivot points and animate them with JavaScript\n- Generate or clone a voice and find the time of every word and sound\n- Drive a mouth from those times\n- Build a click-to-play player with captions and reader preferences\n- Render a 30-second promotional video\n- Check accessibility, file size, and licensing, and test whether the character helps learners\n\nJust as important, you will be able to say when a mascot should stay still. The full list of outcomes, arranged by Bloom's Taxonomy, is in the [course description](course-description.md).",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Named SVG Layers",
+        "Gestures",
+        "Promotional Videos",
+        "Pivot Points",
+        "Captions"
+      ],
+      "keywords": [
+        "able",
+        "finish"
+      ],
+      "source_links": [
+        "docs/course-description.md"
+      ],
+      "has_example": false,
+      "word_count": 141
+    },
+    {
+      "id": "faq-005",
+      "category": "Getting Started Questions",
+      "question": "How is the book organized?",
+      "answer": "The book has 20 [chapters](chapters/index.md) that follow the order you would build a mascot. Chapters 1–3 set the stage: mascots, learning research, and animation principles. Chapters 4–9 make and move the character: SVG, AI art, tracing, rigging, browser animation, and body language. Chapters 10–15 give it a voice and a mouth. Chapters 16–18 deliver it through a clip player, reader controls, and video. Chapters 19 and 20 cover testing, automation, rights, and the capstone.\n\nEach chapter lists its concepts and prerequisites, includes worked examples and interactive simulations, and ends with a chance to try things yourself. Concepts appear in dependency order, which you can inspect in the [learning graph](learning-graph/index.md). Reading in order is the easiest route, because later chapters lean on earlier ones.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Clip Player"
+      ],
+      "keywords": [
+        "organized"
+      ],
+      "source_links": [
+        "docs/chapters/index.md",
+        "docs/learning-graph/index.md"
+      ],
+      "has_example": false,
+      "word_count": 123
+    },
+    {
+      "id": "faq-006",
+      "category": "Getting Started Questions",
+      "question": "What is a MicroSim, and how do I use one?",
+      "answer": "A MicroSim is a small interactive web simulation that teaches one idea. You change something, such as a slider or a pivot point, and watch what happens. Some are interactive posters instead, where you explore the parts of a picture by hovering, clicking, or quizzing yourself.\n\nThe useful habit is to break things on purpose. Move the voice late, put the pivot in the wrong place, or turn off blinking, and notice exactly what goes wrong. Timing is very hard to learn from a paragraph and fairly easy to learn from a slider.\n\n**Example:** In [Find the Pivot](sims/svg-pivot-finder/index.md), you move the point an arm turns around. Put it at the shoulder and the arm swings. Put it in the middle and the mascot appears to be rehearsing as a helicopter. Browse them all in the [MicroSim list](sims/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "easy",
+      "concepts": [
+        "MicroSims",
+        "Timing",
+        "Pivot Points",
+        "Blinking"
+      ],
+      "keywords": [
+        "microsim",
+        "use",
+        "one",
+        "microsims"
+      ],
+      "source_links": [
+        "docs/sims/svg-pivot-finder/index.md",
+        "docs/sims/index.md"
+      ],
+      "has_example": true,
+      "word_count": 137
+    },
+    {
+      "id": "faq-007",
+      "category": "Getting Started Questions",
+      "question": "Do I need to buy any software or a GPU?",
+      "answer": "No. Open-source and free tools are the book's default for every step: rembg and SAM 2 for cutting out parts, VTracer and Inkscape for vector art, Kokoro, Piper, or Chatterbox Turbo for speech, PocketSphinx or the Montreal Forced Aligner for timing, and Playwright and FFmpeg for video. None of the speech steps requires a graphics processor, although one makes generation faster.\n\nPaid tools appear as options where they save repair time or reach a quality that open tools do not. They are used only while you make a clip. Their output is saved as an ordinary file, so the published textbook never depends on a paid service.\n\n**Example:** One optional step uses a commercial video model once per mascot, to create a reference clip and an original voice. Skip it and you can choose a preset voice and draw mouth shapes from the standard chart. See [Chapter 13](chapters/13-a-voice-for-each-mascot/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Timing",
+        "Mouth Shapes",
+        "Preset Voices",
+        "Montreal Forced Aligner"
+      ],
+      "keywords": [
+        "need",
+        "buy",
+        "any",
+        "software",
+        "gpu"
+      ],
+      "source_links": [
+        "docs/chapters/13-a-voice-for-each-mascot/index.md"
+      ],
+      "has_example": true,
+      "word_count": 148
+    },
+    {
+      "id": "faq-008",
+      "category": "Getting Started Questions",
+      "question": "Do I need to be able to draw?",
+      "answer": "No. The book assumes no drawing experience. AI image tools produce consistent poses, automatic tracers turn pixel art into rough vector outlines, and an AI coding agent can redraw each part as a named SVG shape under your direction. What you need is a good eye for errors and a willingness to check.\n\nThat checking matters. AI art tools are fond of six-fingered hands, mirrored features, and fake transparency. The skills taught here are about asking for what you want and noticing when you did not get it.\n\n**Example:** You ask a generator for your mascot waving. It returns a cheerful picture in which the eyebrow has moved to the other side. [Chapter 5](chapters/05-character-art-with-ai/index.md) shows how to compare each result against a character reference sheet, so that the drifting eyebrow is caught before you spend an afternoon tracing it.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Character Reference Sheets",
+        "Coding Agents"
+      ],
+      "keywords": [
+        "need",
+        "able",
+        "draw"
+      ],
+      "source_links": [
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 139
+    },
+    {
+      "id": "faq-009",
+      "category": "Getting Started Questions",
+      "question": "Why not just make a video for each line?",
+      "answer": "Video is a poor fit inside a textbook used by a large class on a slow connection. Each clip is a large file, changing one word means rendering it again, and a book with a hundred clips becomes slow and expensive to host.\n\nLightweight animation sends a drawing, a small voice recording, and a list of times. The character downloads once and is reused for every line it speaks.\n\n**Example:** In the book's measurements and estimates, a finished 30-second 1080p promo video is 9 to 20 MB. A second lightweight clip of the same length adds only about 95 KB, mostly voice.\n\nVideo still has its place. Many social platforms accept only video files, so promos must be rendered, and [Chapter 18](chapters/18-rendering-promotional-videos/index.md) shows how to do that from the same character and timing data.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Timing",
+        "Lightweight Animation"
+      ],
+      "keywords": [
+        "not",
+        "just",
+        "make",
+        "video",
+        "each",
+        "line"
+      ],
+      "source_links": [
+        "docs/chapters/18-rendering-promotional-videos/index.md"
+      ],
+      "has_example": true,
+      "word_count": 134
+    },
+    {
+      "id": "faq-010",
+      "category": "Getting Started Questions",
+      "question": "What is the capstone project?",
+      "answer": "The capstone asks you to bring one mascot to life and use it both ways, starting from a set of seven poses. You produce:\n\n- A hybrid or full vector character with a moving mouth, blinking eyes, and at least four gestures\n- Three textbook clips (a welcome, a tip, and a warning), each 10 seconds or shorter, with captions and playback controls\n- One 30-second promotional video in portrait and landscape\n- A repeatable build, and a short report on tools, licenses, file sizes, accessibility, and viewer feedback\n\nThe character must be under 200 KB compressed, each textbook clip must add less than 50 KB, and the published page may not call any paid or live service. [Chapter 20](chapters/20-automation-rights-capstone/index.md) describes the project and some alternatives, such as one player that runs three mascots.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Gestures",
+        "Playback Controls",
+        "Promotional Videos",
+        "Captions",
+        "Blinking"
+      ],
+      "keywords": [
+        "capstone",
+        "project"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": false,
+      "word_count": 134
+    },
+    {
+      "id": "faq-011",
+      "category": "Getting Started Questions",
+      "question": "What topics does the book leave out?",
+      "answer": "The book stays focused on lightweight, two-dimensional talking mascots. It does not cover 3D modeling or game engines, photorealistic talking heads or deepfakes, cloning anyone's voice without permission, live conversational tutors, training speech or image models, broadcast animation, singing or music composition, or an introduction to HTML, CSS, JavaScript, or Git.\n\nIt also does not cover designing a mascot from the very first idea. You begin with an existing character, either your own or one from a mascot gallery.\n\n**Example:** If you want a tutor that listens to a student and answers aloud in real time, this book will help with the face, the mouth shapes, and the reader controls, but not with the conversation. Its clips are prepared when the book is built and played back as ordinary files. The full list of exclusions is in the [course description](course-description.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Mouth Shapes"
+      ],
+      "keywords": [
+        "topics",
+        "leave",
+        "out"
+      ],
+      "source_links": [
+        "docs/course-description.md"
+      ],
+      "has_example": true,
+      "word_count": 140
+    },
+    {
+      "id": "faq-012",
+      "category": "Getting Started Questions",
+      "question": "May I reuse the material in this book?",
+      "answer": "The book is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0. You may share and adapt it if you give credit, link to the license, say whether you made changes, keep your use noncommercial, and release your adaptations under the same license. Commercial rights are reserved by the copyright holder. Read the [license page](license.md) for the terms and contact details.\n\nThat license covers this book's content. It does not automatically cover the tools, voice models, hosted services, or other people's mascots that you use in your own project, each of which has its own terms.\n\n**Example:** A teacher adapting a chapter for a free workshop can do so with attribution under the same license. A company folding it into a paid training product needs permission first.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [],
+      "keywords": [
+        "may",
+        "reuse",
+        "material"
+      ],
+      "source_links": [
+        "docs/license.md"
+      ],
+      "has_example": true,
+      "word_count": 124
+    },
+    {
+      "id": "faq-013",
+      "category": "Core Concepts",
+      "question": "What is a textbook mascot?",
+      "answer": "A textbook mascot is a recurring character who appears at chosen moments in a book to help the reader. Each appearance carries a signal. Researchers use the broader term **pedagogical agent** for any on-screen character that helps people learn, from a still cartoon guide to a talking virtual teacher.\n\nThe usual set is seven standard poses: neutral, welcome, thinking, tip, warning, encouraging, and celebration. A reader who learns that the warning pose means \"watch out here\" can spot trouble before reading a word.\n\n**Example:** This book's mascot, Slate, is a clapperboard. Slate opens each chapter with a welcome, and saves the warning pose for real pitfalls. A warning pose used as decoration would teach readers to ignore it. [Chapter 1](chapters/01-meet-the-talking-mascot/index.md) introduces the poses, and you can explore them in the [Seven Poses poster](sims/seven-poses-poster/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Textbook Mascots",
+        "Seven Standard Poses",
+        "Pedagogical Agents"
+      ],
+      "keywords": [
+        "textbook",
+        "textbook mascots"
+      ],
+      "source_links": [
+        "docs/chapters/01-meet-the-talking-mascot/index.md",
+        "docs/sims/seven-poses-poster/index.md"
+      ],
+      "has_example": true,
+      "word_count": 133
+    },
+    {
+      "id": "faq-014",
+      "category": "Core Concepts",
+      "question": "What is lightweight animation?",
+      "answer": "Lightweight animation is movement drawn on the reader's own device from a few small, reusable parts: a drawing, a voice recording, a list of times, and a player script. Nothing is stored as video. The browser reads the clock of the playing audio and works out what the character should look like at that instant.\n\nBecause the parts are separate, they can be replaced separately. Fix one mispronounced word and you regenerate a short audio file and its times, leaving the character untouched.\n\n**Example:** A chapter welcome needs the mascot drawing (downloaded once for the whole book), an audio file of the greeting, and a small JSON file listing when each word and sound occurs. A second greeting adds only the last two. [Chapter 1](chapters/01-meet-the-talking-mascot/index.md) compares the download costs, and the [Classroom Bandwidth Race](sims/classroom-bandwidth-race/index.md) lets you watch them.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Lightweight Animation"
+      ],
+      "keywords": [
+        "lightweight",
+        "animation",
+        "lightweight animation"
+      ],
+      "source_links": [
+        "docs/chapters/01-meet-the-talking-mascot/index.md",
+        "docs/sims/classroom-bandwidth-race/index.md"
+      ],
+      "has_example": true,
+      "word_count": 138
+    },
+    {
+      "id": "faq-015",
+      "category": "Core Concepts",
+      "question": "When does animating a mascot help learning?",
+      "answer": "Animate when the movement does a job the page cannot do as well without it. Good jobs include directing attention to part of a diagram, explaining a picture while the reader looks at it, showing how a term sounds, marking a rare and important moment, and supporting readers who prefer or need to listen.\n\nKeep the mascot still when the clip would only repeat nearby text, when the reader is solving a problem or using a MicroSim, or when the motion would compete with a diagram. The research benefit of on-screen characters is small on average, so the default choice is the still picture.\n\n**Example:** \"Look at the hinge\" spoken while the mascot points at the hinge saves the reader a search. The same mascot bouncing beside a formula only asks to be watched. [Chapter 2](chapters/02-learning-research/index.md) turns this into a decision sequence, and the [Director's Decision Desk](sims/animate-or-not-desk/index.md) lets you practice it.",
+      "bloom_level": "Evaluate",
+      "difficulty": "medium",
+      "concepts": [
+        "MicroSims"
+      ],
+      "keywords": [
+        "animating",
+        "help",
+        "learning"
+      ],
+      "source_links": [
+        "docs/chapters/02-learning-research/index.md",
+        "docs/sims/animate-or-not-desk/index.md"
+      ],
+      "has_example": true,
+      "word_count": 151
+    },
+    {
+      "id": "faq-016",
+      "category": "Core Concepts",
+      "question": "What does the research say about on-screen characters?",
+      "answer": "The benefits are real but modest. A 2021 meta-analysis cited in the book found a small average learning benefit from on-screen characters (*g* = 0.20), with little sign that voice or motion changed the result. A 2018 study found that agents that gesture improved near transfer (*g* = 0.39). A 2020 meta-analysis found that interesting but irrelevant details lowered learning (*g* = −0.33).\n\nAn effect size near 0.2 is usually called small, and one near 0.5 medium. These are averages across many studies, and few tested a cartoon mascot in a full textbook.\n\nSo do not promise large gains from animation. Use the findings to guide a first design, then test with your own readers. [Chapter 2](chapters/02-learning-research/index.md) explains how to read this evidence, and the [meta-analysis chart](sims/mascot-evidence-chart/index.md) compares the results side by side.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Gestures",
+        "Effect Size",
+        "Meta-Analysis"
+      ],
+      "keywords": [
+        "research",
+        "say",
+        "about",
+        "screen",
+        "characters"
+      ],
+      "source_links": [
+        "docs/chapters/02-learning-research/index.md",
+        "docs/sims/mascot-evidence-chart/index.md"
+      ],
+      "has_example": false,
+      "word_count": 133
+    },
+    {
+      "id": "faq-017",
+      "category": "Core Concepts",
+      "question": "What are Mayer's multimedia principles, and how do they apply to a mascot?",
+      "answer": "Multimedia learning principles are research-based guidelines for lessons that combine words and pictures. They rest on the idea that each channel of the mind has limited room. Several apply directly:\n\n- **Modality:** words that accompany a picture often teach better spoken than printed\n- **Redundancy:** identical words in speech and print beside a picture usually help less than either alone\n- **Personalization:** conversational wording tends to help\n- **Coherence:** leave out material that does not serve the goal\n- **Signaling:** show where to look\n- **Image:** merely showing the speaker does not by itself help\n- **Embodiment:** a character that behaves in humanlike ways, such as gesturing and looking, helps more\n\n**Example:** A mascot that reads a paragraph aloud beside that same paragraph strains redundancy. One that says two key words while pointing at a diagram uses signaling and embodiment. Captions remain available for reader access. See [Chapter 2](chapters/02-learning-research/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Multimedia Learning Principles",
+        "Captions"
+      ],
+      "keywords": [
+        "mayer",
+        "multimedia",
+        "principles",
+        "they",
+        "apply"
+      ],
+      "source_links": [
+        "docs/chapters/02-learning-research/index.md"
+      ],
+      "has_example": true,
+      "word_count": 149
+    },
+    {
+      "id": "faq-018",
+      "category": "Core Concepts",
+      "question": "What is the difference between keyframes, in-betweens, and easing?",
+      "answer": "**Keyframes** record the important positions of a movement, each pairing a time with the character's values at that moment. **In-betweens** are the frames that fill the gaps. In a traditional studio an assistant draws them; in a browser, software computes them. **Easing** decides how fast the movement runs at each point, typically starting gently, ending gently, or both.\n\nPlan the keyframes first. If the story is not clear when you flip between them with no smoothing, smooth motion will not rescue it.\n\n**Example:** An arm raise might have one keyframe with the arm down at 0 seconds and one with it up at 0.5 seconds. The code computes every in-between. With no easing the arm moves like a garage door; with ease-out it answers the cue at once and lands softly. See [Chapter 3](chapters/03-principles-of-animation/index.md) and try the [Easing Curve Race](sims/easing-curve-race/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Keyframes",
+        "In-Betweens",
+        "Easing",
+        "Frames",
+        "Easing Curves"
+      ],
+      "keywords": [
+        "difference",
+        "between",
+        "keyframes",
+        "betweens",
+        "easing",
+        "in-betweens"
+      ],
+      "source_links": [
+        "docs/chapters/03-principles-of-animation/index.md",
+        "docs/sims/easing-curve-race/index.md"
+      ],
+      "has_example": true,
+      "word_count": 140
+    },
+    {
+      "id": "faq-019",
+      "category": "Core Concepts",
+      "question": "What is the difference between frame rate, timing, and spacing?",
+      "answer": "**Frame rate** is the number of still images shown each second. It sets how finely time is sliced. **Timing** is how long an action takes and when it starts, including the pauses around it. **Spacing** is how far something moves from one frame to the next, which determines how the trip's distance is shared out over its duration.\n\nThe three are often confused. Raising the frame rate does not make a sluggish movement faster. It shows the same slow movement in finer slices.\n\n**Example:** A half-second wave is a timing decision. Drawing it at 30 or 60 frames a second is a frame rate decision. Clustering the positions near the start and end, so the hand speeds up through the middle, is a spacing decision. [Chapter 3](chapters/03-principles-of-animation/index.md) covers all three, and the [Frame Rate and Jump Size Lab](sims/frame-rate-jump-lab/index.md) shows how they interact.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Frames",
+        "Frame Rate",
+        "Timing",
+        "Spacing"
+      ],
+      "keywords": [
+        "difference",
+        "between",
+        "frame",
+        "rate",
+        "timing",
+        "spacing",
+        "frames",
+        "frame rate"
+      ],
+      "source_links": [
+        "docs/chapters/03-principles-of-animation/index.md",
+        "docs/sims/frame-rate-jump-lab/index.md"
+      ],
+      "has_example": true,
+      "word_count": 142
+    },
+    {
+      "id": "faq-020",
+      "category": "Core Concepts",
+      "question": "Which animation principles matter most for a mascot?",
+      "answer": "The classic principles all appear in [Chapter 3](chapters/03-principles-of-animation/index.md): squash and stretch, anticipation, follow-through, overlapping action, motion arcs, secondary action, staging, exaggeration, and character appeal. For a small textbook mascot, a few do most of the work:\n\n- **Staging** makes the idea unmistakable, including keeping everything else still\n- **Anticipation** readies the viewer's eye for the main movement\n- **Motion arcs** make limbs look jointed rather than sliding\n- **Exaggeration** helps a gesture read on a small screen\n- **Held poses** give the viewer time to read what a pose means\n\n**Example:** Before a point to the right, the hand dips slightly left, then swings out along a curve and holds. The reader's eye follows the arc to the diagram and stays there. Test yourself with the [Name That Principle poster](sims/animation-principles-poster/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Textbook Mascots",
+        "Gestures",
+        "Staging",
+        "Follow-Through",
+        "Overlapping Action"
+      ],
+      "keywords": [
+        "animation",
+        "principles",
+        "matter",
+        "most"
+      ],
+      "source_links": [
+        "docs/chapters/03-principles-of-animation/index.md",
+        "docs/sims/animation-principles-poster/index.md"
+      ],
+      "has_example": true,
+      "word_count": 130
+    },
+    {
+      "id": "faq-021",
+      "category": "Core Concepts",
+      "question": "What are the three levels of mascot animation?",
+      "answer": "They are three ways to build a talking mascot, ranked by effort:\n\n| Level | How it works | Good for |\n|---|---|---|\n| Pose swap | Switch between still pictures, with small bobs, tilts, and fades | Quick promos and short tips |\n| Hybrid | Keep the original picture, cover the painted mouth and eyes, and draw moving ones on top | Characters with fur, shading, or texture that is hard to trace |\n| Full vector rig | Every part is an SVG shape that can move or change form | Characters used often, with many gestures |\n\nStart low. A pose swap version of a clip takes minutes and shows whether the script and timing work before you spend a weekend on elbows.\n\n**Example:** A furry otter with soft shading is a natural hybrid: keep the painted otter and animate only the mouth and eyelids. A flat-color robot that points and shrugs in every chapter earns a full rig. Try the [level picker](sims/animation-level-picker/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Animation",
+        "Timing",
+        "Gestures"
+      ],
+      "keywords": [
+        "three",
+        "levels",
+        "animation"
+      ],
+      "source_links": [
+        "docs/sims/animation-level-picker/index.md"
+      ],
+      "has_example": true,
+      "word_count": 167
+    },
+    {
+      "id": "faq-022",
+      "category": "Core Concepts",
+      "question": "What is SVG, and why is it used for mascots?",
+      "answer": "SVG is the web's standard plain-text format for vector graphics. A vector image describes shapes, so the browser draws it crisply at any size. A raster image, such as a PNG, is a fixed grid of colored pixels.\n\nSVG suits a mascot because every part can stay a separate, named element. Code can rotate an arm, swap a mouth, or move a pupil without touching anything else. The files are also readable text that you can keep under version control. An HTML canvas, by comparison, remembers only painted pixels.\n\n**Example:** A group with the id `left-arm` can be turned with a single `rotate` transform around the shoulder. The same arm inside a flattened PNG cannot be moved at all without cutting it out and repairing what was behind it. [Chapter 4](chapters/04-svg-graphics-for-characters/index.md) teaches the format, and the [viewBox explorer](sims/svg-viewbox-explorer/index.md) shows its coordinates.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Raster Images",
+        "Vector Images",
+        "ViewBox",
+        "HTML Canvas"
+      ],
+      "keywords": [
+        "svg",
+        "used"
+      ],
+      "source_links": [
+        "docs/chapters/04-svg-graphics-for-characters/index.md",
+        "docs/sims/svg-viewbox-explorer/index.md"
+      ],
+      "has_example": true,
+      "word_count": 141
+    },
+    {
+      "id": "faq-023",
+      "category": "Core Concepts",
+      "question": "What is a character rig?",
+      "answer": "A character rig is a drawing organized so that its parts move independently and predictably. It combines separate body pieces, a **part hierarchy** that records which piece carries which, **pivot points** that pieces turn around, and pose rules. All positions are measured from the **rest pose**, the home position with nothing transformed.\n\nIn a hierarchy, children ride with parents. Turn the upper arm and the forearm and hand come with it, while the forearm can still bend at its own joint.\n\n**Example:** To wave, rotate the upper arm at the shoulder, then rotate the forearm back and forth at the elbow. The hand needs no instructions about where to be, because its parents take it there. Once poses are stored as differences from the rest pose, one player can run many mascots. See [Chapter 7](chapters/07-rigging-a-character/index.md) and the [rig workbench](sims/rig-hierarchy-workbench/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Character Rig",
+        "Rest Pose",
+        "Pivot Points",
+        "Joints",
+        "Part Hierarchy"
+      ],
+      "keywords": [
+        "character",
+        "rig",
+        "character rig"
+      ],
+      "source_links": [
+        "docs/chapters/07-rigging-a-character/index.md",
+        "docs/sims/rig-hierarchy-workbench/index.md"
+      ],
+      "has_example": true,
+      "word_count": 139
+    },
+    {
+      "id": "faq-024",
+      "category": "Core Concepts",
+      "question": "What is an animation loop?",
+      "answer": "An animation loop is code that runs repeatedly. Each pass works out what the character should look like now and draws one frame, usually once per screen refresh. In a browser you drive it with `requestAnimationFrame`, which calls your function just before the next repaint.\n\nThe important habit is to compute the pose from **time**, not from the previous frame. That gives frame independence, so movement takes the same real time on every device, and it lets you draw any moment directly.\n\n**Example:** Adding 3 degrees per frame raises an arm 90 degrees in half a second at 60 frames a second, a quarter second at 120, and a full second on a struggling machine at 30. Computing the angle from elapsed time gives every reader the same half second. See [Chapter 8](chapters/08-browser-animation-javascript/index.md) and the [Great Beaver Race](sims/frame-independence-race/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Animation Loop",
+        "Frames",
+        "RequestAnimationFrame",
+        "Elapsed Time",
+        "Frame Independence"
+      ],
+      "keywords": [
+        "animation",
+        "loop",
+        "animation loop"
+      ],
+      "source_links": [
+        "docs/chapters/08-browser-animation-javascript/index.md",
+        "docs/sims/frame-independence-race/index.md"
+      ],
+      "has_example": true,
+      "word_count": 138
+    },
+    {
+      "id": "faq-025",
+      "category": "Core Concepts",
+      "question": "What are phonemes and visemes?",
+      "answer": "A **phoneme** is one of the smallest units of sound that can change a word into another, such as /b/ and /m/ in *bat* and *mat*. A **viseme** is a visually distinct mouth position that stands for one or more sounds that look alike. Phonemes are what you hear; visemes are what you see.\n\nThe relationship is many-to-one. English has many more phonemes than the mouth has clearly different appearances, so a small set of drawings can serve them all.\n\n**Example:** /p/, /b/, and /m/ sound different, but all three close both lips completely, so they share one closed-mouth viseme. Say \"pat,\" \"bat,\" and \"mat\" in a mirror and the opening move looks the same. [Chapter 10](chapters/10-sounds-of-speech/index.md) covers the sounds, and [Chapter 15](chapters/15-lip-syncing/index.md) maps them to mouth shapes.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Phonemes",
+        "Visemes",
+        "Mouth Shapes"
+      ],
+      "keywords": [
+        "phonemes",
+        "visemes"
+      ],
+      "source_links": [
+        "docs/chapters/10-sounds-of-speech/index.md",
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 128
+    },
+    {
+      "id": "faq-026",
+      "category": "Core Concepts",
+      "question": "What is the nine-shape mouth chart?",
+      "answer": "It is a standard set of mouth drawings used by many two-dimensional animators, labeled A to H plus X:\n\n| Shape | Mouth | Main sounds |\n|---|---|---|\n| A | Closed, lips pressed | M, B, P |\n| B | Slightly open, teeth together | Most consonants; EE |\n| C | Open | EH, AE |\n| D | Wide open | AA |\n| E | Slightly rounded | AO, ER |\n| F | Puckered | UW, W |\n| G | Upper teeth on lower lip | F, V |\n| H | Open, tongue raised | L |\n| X | Closed and relaxed | Silence |\n\nThe letters are only labels. Shape A has nothing to do with the letter A.\n\n**Example:** With only six shapes, you can use B in place of G, C in place of H, and A in place of X. Add G first when you have time, since teeth on the lip is the most noticeable. See [Chapter 15](chapters/15-lip-syncing/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Nine-Shape Mouth Chart",
+        "Consonants"
+      ],
+      "keywords": [
+        "nine",
+        "shape",
+        "mouth",
+        "chart",
+        "nine-shape mouth chart"
+      ],
+      "source_links": [
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 172
+    },
+    {
+      "id": "faq-027",
+      "category": "Core Concepts",
+      "question": "How does a mascot know when to move its mouth?",
+      "answer": "It follows a timing file made before publication. First you produce the voice recording. Next you find the start and end of each speech sound, either from the speech model itself or with a forced aligner. Each phoneme is then mapped to a mouth shape, and rules tidy the result into a **mouth timeline**: a list of drawings and the times by which each must arrive.\n\nWhile the clip plays, the player reads the audio's current position and draws the matching shape. It does no listening and no guessing.\n\n**Example:** For the word *map*, the timeline calls for a closed mouth slightly before the /m/ is heard, then an open shape for the vowel, then closed again for the /p/. [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) covers timing, and [Chapter 15](chapters/15-lip-syncing/index.md) builds the timeline.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Timing",
+        "Mouth Shapes",
+        "Vowels",
+        "Mouth Timeline"
+      ],
+      "keywords": [
+        "know",
+        "move",
+        "mouth"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md",
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 130
+    },
+    {
+      "id": "faq-028",
+      "category": "Core Concepts",
+      "question": "What is text-to-speech?",
+      "answer": "Text-to-speech is software that turns written words into spoken audio. A modern system cleans the text, finds its sounds, plans the delivery, and produces a waveform. Neural speech models learn this from many hours of recorded talking, so they generate audio from learned patterns instead of gluing recorded fragments together.\n\nEach step can fail in its own way: a number read oddly, a name pronounced from its spelling, or a flat delivery of an excited line. In this book, speech is generated once, when the book is built, and saved as a file. Readers never download the model.\n\n**Example:** A local model such as Kokoro turns \"Welcome to chapter one!\" into an audio file on your own computer. A commercial service does the same on its servers for a fee. [Chapter 12](chapters/12-generating-speech-with-ai/index.md) compares the two approaches.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Text-to-Speech",
+        "Waveforms",
+        "Neural Speech Models"
+      ],
+      "keywords": [
+        "text",
+        "speech",
+        "text-to-speech"
+      ],
+      "source_links": [
+        "docs/chapters/12-generating-speech-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 136
+    },
+    {
+      "id": "faq-029",
+      "category": "Core Concepts",
+      "question": "What is forced alignment?",
+      "answer": "Forced alignment finds when each word and sound occurs in a recording when you already know what was said. It stretches the known text's phonemes along the audio, keeping them in order. An **acoustic model** estimates how likely each slice of audio is to be each sound.\n\nIt differs from speech recognition, which has to work out the words itself. Because the aligner is told the words, it never doubts your script.\n\n**Example:** You generate \"Check the hinge\" with a cloned voice that reports no timing. You give PocketSphinx or the Montreal Forced Aligner the audio and that exact text, and it returns start and end times for each word and phoneme. If your script has a sentence the recording lacks, it will stretch the rest to cover the gap with complete confidence. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Forced Alignment",
+        "Phonemes",
+        "Timing",
+        "Acoustic Models",
+        "Montreal Forced Aligner"
+      ],
+      "keywords": [
+        "forced",
+        "alignment",
+        "forced alignment"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md"
+      ],
+      "has_example": true,
+      "word_count": 136
+    },
+    {
+      "id": "faq-030",
+      "category": "Core Concepts",
+      "question": "What is a gesture map?",
+      "answer": "A gesture map is a data list connecting words in a script to named movements, so an author can change the acting without editing code. The words that start a movement are called **gesture trigger words**, and they are chosen because their meaning can be shown, such as a greeting or a word about place or size.\n\nKeep the map separate from the player, and be restrained. Most words should have no movement at all, because motion draws the eye whether or not it helps.\n\n**Example:** A map might connect \"hello\" to a wave and \"here\" to a point. The player looks up when \"here\" is spoken in the timing file and starts the point early enough that the arm arrives on the word. [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) explains the method, and the [Gesture Cue Timeline](sims/gesture-cue-timeline/index.md) lets you place one.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Gestures",
+        "Gesture Map",
+        "Timing",
+        "Gesture Trigger Words"
+      ],
+      "keywords": [
+        "gesture",
+        "map",
+        "gestures",
+        "gesture map"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md",
+        "docs/sims/gesture-cue-timeline/index.md"
+      ],
+      "has_example": true,
+      "word_count": 138
+    },
+    {
+      "id": "faq-031",
+      "category": "Core Concepts",
+      "question": "What is a clip player?",
+      "answer": "A clip player is a reusable component that loads a clip, runs the clock, shows captions, and tells a character what moment to draw. It provides buttons to play, pause, stop, and mute. It knows about sound and time, while the rig knows about drawing, and messages connect them.\n\nThat separation means one player can run many mascots. In this design the character usually lives in a sandboxed iframe, and the textbook page talks to it with `postMessage` using a small, versioned set of messages.\n\n**Example:** The page sends the framed mascot the current time of the audio; the mascot computes its mouth, eyes, and arms for that time and draws them. Swap in a different rig that follows the same rules and the player does not change. [Chapter 16](chapters/16-building-the-clip-player/index.md) builds it step by step.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Clip Player",
+        "Captions"
+      ],
+      "keywords": [
+        "clip",
+        "player",
+        "clip player"
+      ],
+      "source_links": [
+        "docs/chapters/16-building-the-clip-player/index.md"
+      ],
+      "has_example": true,
+      "word_count": 135
+    },
+    {
+      "id": "faq-032",
+      "category": "Core Concepts",
+      "question": "What is the opt-in playback rule?",
+      "answer": "No clip plays and no sound starts unless the reader clicks a control that plays it or has turned on auto-play in the book's preferences. Opening a page, scrolling, hovering, and moving keyboard focus do not count as asking.\n\nEvery new reader starts with auto-play off for both motion and sound. A mascot stays a still picture until played, with no blinking or waving for attention. Pause, stop, and mute stay visible during playback, captions are on by default, and only one clip plays at a time. If a preference is missing or unreadable, the book behaves as if auto-play is off.\n\n**Example:** A student opens Chapter 3 in a silent classroom. The mascot waits, showing a Play button that says the clip has sound and how long it lasts. Nothing else happens. See [Chapter 17](chapters/17-reader-choice-accessibility/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Opt-In Playback Rule",
+        "Captions",
+        "Blinking"
+      ],
+      "keywords": [
+        "opt",
+        "playback",
+        "rule",
+        "opt-in playback rule"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": true,
+      "word_count": 136
+    },
+    {
+      "id": "faq-033",
+      "category": "Core Concepts",
+      "question": "How does the same mascot become a promotional video?",
+      "answer": "The character, voice, and timing data are reused, and only the delivery changes. A **headless browser**, which runs without a window, draws the animation one frame at a time. A clock is stepped forward a fixed amount for each frame and a picture is saved, so even a slow computer produces a smooth film. FFmpeg then turns the pictures into a video and adds voice and music.\n\nThis works only with deterministic rendering: a given time always produces the same picture.\n\n**Example:** At 30 frames a second, a 30-second promo is 900 saved pictures. The same scene can be laid out in portrait at 1080 × 1920 and in landscape at 1920 × 1080, with burned-in captions for viewers watching muted. See [Chapter 18](chapters/18-rendering-promotional-videos/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Promotional Videos",
+        "Animation",
+        "Frames",
+        "Timing",
+        "Captions",
+        "Headless Browser"
+      ],
+      "keywords": [
+        "same",
+        "become",
+        "promotional",
+        "video",
+        "promotional videos"
+      ],
+      "source_links": [
+        "docs/chapters/18-rendering-promotional-videos/index.md"
+      ],
+      "has_example": true,
+      "word_count": 124
+    },
+    {
+      "id": "faq-034",
+      "category": "Core Concepts",
+      "question": "What does the complete mascot workflow look like?",
+      "answer": "The workflow runs as twelve steps:\n\n1. Prepare the seven poses and choose a master drawing\n2. Generate a reference clip (optional)\n3. Separate the character into parts\n4. Vectorize the parts into named SVG layers\n5. Rig the parts around pivot points\n6. Draw mouth shapes and gesture poses\n7. Write a short script\n8. Synthesize the voice\n9. Align the recording to get word and sound times\n10. Animate from that timeline\n11. Embed the clip in a page or render a video\n12. Check quality, accessibility, file size, and learning value\n\nSteps 1 to 6 happen mostly once per character, and steps 7 to 12 repeat for each clip.\n\n**Example:** Adding a new warning clip to a finished mascot means writing a line, generating and aligning it, and testing it. No redrawing is needed. [Chapter 20](chapters/20-automation-rights-capstone/index.md) connects the steps into a repeatable build.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Complete Mascot Workflow",
+        "Named SVG Layers",
+        "Gestures",
+        "Mouth Shapes",
+        "Master Drawing",
+        "Pivot Points"
+      ],
+      "keywords": [
+        "complete",
+        "workflow",
+        "look",
+        "like",
+        "complete mascot workflow"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 146
+    },
+    {
+      "id": "faq-035",
+      "category": "Core Concepts",
+      "question": "What are the basic building blocks of an SVG drawing?",
+      "answer": "The SVG coordinate system starts at the top left, with x growing to the right and y growing downward. On that grid you place SVG basic shapes, such as `<rect>`, `<circle>`, `<ellipse>`, and `<polygon>`, or draw any outline with SVG paths. A path follows path commands, single letters with numbers that move the pen, draw lines or Bezier curves, and close the shape. Control points pull a curve toward themselves without necessarily lying on it.\n\nAppearance comes from fills and strokes, with gradients for smooth color blends. SVG groups bundle shapes so they move together, layer order decides what covers what, and clip paths or SVG masks limit what shows.\n\n**Example:** A pupil is a circle, clipped to the eye white so it never escapes. Move it earlier in the file than the white and it disappears, because later shapes paint over earlier ones. See [Chapter 4](chapters/04-svg-graphics-for-characters/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "SVG Paths",
+        "SVG Groups",
+        "Clip Paths",
+        "SVG Coordinate System",
+        "SVG Basic Shapes",
+        "Path Commands"
+      ],
+      "keywords": [
+        "basic",
+        "building",
+        "blocks",
+        "svg",
+        "drawing"
+      ],
+      "source_links": [
+        "docs/chapters/04-svg-graphics-for-characters/index.md"
+      ],
+      "has_example": true,
+      "word_count": 147
+    },
+    {
+      "id": "faq-036",
+      "category": "Core Concepts",
+      "question": "How does a still picture become a moving character?",
+      "answer": "Animation is a series of still pictures shown quickly enough that the viewer perceives motion. Persistence of motion is the experience of seeing one continuous movement from those separate frames. Nothing on the screen actually travels.\n\nA mascot can be animated with very few drawings. Limited animation holds poses, reuses parts, and moves only what must move. Pose-to-pose animation plans the important positions first and fills in the movement afterward. Pose swap animation goes further still and replaces one whole picture with another, with no computed movement between them.\n\n**Example:** A tip clip can hold the neutral pose, swap to the tip pose on the key word, add a small bob, and swap back. Pose registration keeps the two pictures at the same scale and anchor, so your mascot does not leap sideways when it gets an idea. See [Chapter 3](chapters/03-principles-of-animation/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Frames",
+        "Limited Animation",
+        "Persistence of Motion",
+        "Pose-to-Pose Animation",
+        "Pose Swap Animation"
+      ],
+      "keywords": [
+        "still",
+        "picture",
+        "become",
+        "moving",
+        "character"
+      ],
+      "source_links": [
+        "docs/chapters/03-principles-of-animation/index.md"
+      ],
+      "has_example": true,
+      "word_count": 141
+    },
+    {
+      "id": "faq-037",
+      "category": "Core Concepts",
+      "question": "How do AI image tools help create mascot art?",
+      "answer": "Text-to-image generation creates a picture from a written description, so the same request can give different results. Image-to-image generation starts from a picture you supply, which is far better for keeping a character consistent. Good prompt writing states what to make and within what limits, and reviewing AI output means checking the result against that request.\n\nAfter generating, you use background removal to get a transparent background, image trimming to crop empty borders, segmentation masks to mark parts, and inpainting to fill what a moving part uncovers. The Segment Anything Model can propose those masks from a few clicks.\n\n**Example:** To free Slate's arm, click it to get a mask, save the arm as its own piece, then inpaint the board behind it. Otherwise the first wave reveals a hole. See [Chapter 5](chapters/05-character-art-with-ai/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Prompt Writing",
+        "Reviewing AI Output",
+        "Text-to-Image Generation",
+        "Image-to-Image Generation",
+        "Segmentation Masks",
+        "Transparent Backgrounds"
+      ],
+      "keywords": [
+        "ai",
+        "image",
+        "tools",
+        "help",
+        "create",
+        "art"
+      ],
+      "source_links": [
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 133
+    },
+    {
+      "id": "faq-038",
+      "category": "Core Concepts",
+      "question": "What is a reference clip, and what is it used for?",
+      "answer": "A mascot reference clip is a short video of the master drawing speaking, made once per character with image-to-video generation. It is study material only, and the finished character contains no video.\n\nIt serves three purposes. A short piece of the soundtrack can become the reference voice sample. Video frame extraction gives still images for mouth frame selection, so each mouth drawing is traced from a moment where the character really makes that sound. Gesture frame tracing uses other frames to set arm angles and hand shapes.\n\n**Example:** A reference clip prompt might name the character and scene, give one exact line full of M, F, and vowel sounds, ask for no music, and ask that the character stay in one place. That makes frames easy to compare. The step is optional. See [Chapter 5](chapters/05-character-art-with-ai/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Frames",
+        "Gestures",
+        "Master Drawing",
+        "Vowels",
+        "Mascot Reference Clip",
+        "Reference Clip Prompt"
+      ],
+      "keywords": [
+        "reference",
+        "clip",
+        "used"
+      ],
+      "source_links": [
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 135
+    },
+    {
+      "id": "faq-039",
+      "category": "Core Concepts",
+      "question": "How do a mascot's eyes and hands show attention and feeling?",
+      "answer": "Blinking is a quick closing and reopening of the eyelids, and blink timing should be irregular. Gaze direction moves both pupils together, and gaze as an attention cue uses that look to guide the reader to something. An eye rig, eyelid shapes, and eyebrow expression let a few small parts suggest surprise, doubt, or concern. A head tilt suggests curiosity, and breathing motion keeps a still body from looking frozen.\n\nHands switch between a few hand shapes. Arm movement, pointing gestures, and a gesture library of named performances do the rest. Stress nods dip the head on emphasized syllables.\n\n**Example:** Slate glances at a diagram, lifts one brow, then points. Gesture restraint means the next sentence gets no gesture at all. See [Chapter 9](chapters/09-eyes-hands-body-language/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Timing",
+        "Gestures",
+        "Eye Rig",
+        "Gesture Library",
+        "Eyelid Shapes",
+        "Blinking"
+      ],
+      "keywords": [
+        "eyes",
+        "hands",
+        "show",
+        "attention",
+        "feeling"
+      ],
+      "source_links": [
+        "docs/chapters/09-eyes-hands-body-language/index.md"
+      ],
+      "has_example": true,
+      "word_count": 124
+    },
+    {
+      "id": "faq-040",
+      "category": "Core Concepts",
+      "question": "Which speech sounds matter for lip sync?",
+      "answer": "Spoken language sounds are not the same as letters, so graphemes can mislead you. Vowels are made with air flowing freely and shape the open mouth. Consonants block or narrow the air, and bilabial consonants close both lips. Diphthongs glide from one position to another within one syllable.\n\nSyllables and word stress give speech its beat, prosody supplies the melody and pauses, and coarticulation means neighboring sounds overlap, so the mouth starts preparing the next one early.\n\n**Example:** The word *boy* begins with closed lips and then glides through a diphthong, so the mouth moves from shut to rounded to slightly spread. Spelling gives little hint of that glide. You do not need a linguistics degree, only a mirror and some patience. See [Chapter 10](chapters/10-sounds-of-speech/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Lip Sync",
+        "Vowels",
+        "Consonants",
+        "Word Stress",
+        "Spoken Language Sounds",
+        "Graphemes"
+      ],
+      "keywords": [
+        "speech",
+        "sounds",
+        "matter",
+        "lip",
+        "sync",
+        "lip sync"
+      ],
+      "source_links": [
+        "docs/chapters/10-sounds-of-speech/index.md"
+      ],
+      "has_example": true,
+      "word_count": 125
+    },
+    {
+      "id": "faq-041",
+      "category": "Core Concepts",
+      "question": "How does a textbook page play a mascot clip?",
+      "answer": "An HTML audio element or the Web Audio API plays the voice and holds the time. Playback controls let the reader play, pause, stop, and mute, and captions show the words. Textbook page embedding usually uses iframe embedding, so the character lives in its own document. Window messaging carries a small mascot message protocol between them.\n\nPlayer and rig separation keeps sound and timing apart from drawing. Lazy loading delays downloads until needed, and browser caching avoids fetching the same file twice. A self-contained clip file can instead pack character, script, timing, and audio into one HTML file.\n\n**Example:** A chapter shows the still mascot with a Play button. The character's files are fetched once and reused by later clips on static website hosting. See [Chapter 16](chapters/16-building-the-clip-player/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Iframe Embedding",
+        "Timing",
+        "HTML Audio Element",
+        "Playback Controls",
+        "Static Website Hosting",
+        "Captions"
+      ],
+      "keywords": [
+        "textbook",
+        "page",
+        "play",
+        "clip"
+      ],
+      "source_links": [
+        "docs/chapters/16-building-the-clip-player/index.md"
+      ],
+      "has_example": true,
+      "word_count": 127
+    },
+    {
+      "id": "faq-042",
+      "category": "Core Concepts",
+      "question": "What web skills does the book build on?",
+      "answer": "It assumes HTML page structure for the content, CSS styling for appearance, and JavaScript programming for behavior. You also meet the Document Object Model, DOM events, JavaScript promises, the JSON data format, browser developer tools, command line basics, and static website hosting.\n\nA useful distinction is build time and run time. Build time happens on the author's computer, where voices are generated and files prepared. Run time happens in the reader's browser, which only plays what was built.\n\n**Example:** A secret API key for a speech service belongs at build time, on your computer. If it appears in page JavaScript, anyone can read it with developer tools, and soon you may be reading a bill. These topics are reviewed, not taught from zero, in [Chapter 1](chapters/01-meet-the-talking-mascot/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "HTML Page Structure",
+        "JavaScript Programming",
+        "Command Line Basics",
+        "JSON Data Format",
+        "CSS Styling",
+        "DOM Events"
+      ],
+      "keywords": [
+        "web",
+        "skills",
+        "build"
+      ],
+      "source_links": [
+        "docs/chapters/01-meet-the-talking-mascot/index.md"
+      ],
+      "has_example": true,
+      "word_count": 126
+    },
+    {
+      "id": "faq-043",
+      "category": "Technical Detail Questions",
+      "question": "What is the difference between a pivot point and a transform origin?",
+      "answer": "A **pivot point** is a rigging idea: the position a moving piece turns around, placed where a real joint or hinge would be and recorded as a pair of drawing coordinates. A **transform origin** is the mechanism: the fixed point around which SVG or CSS applies a rotation or scale, which stays put while everything else moves.\n\nIn practice, you set the transform origin, or write the rotation center into the SVG transform, so that it matches the pivot recorded in your rig data.\n\n**Example:** `rotate(30, 140, 90)` turns an element 30 degrees around the point (140, 90). If that is the shoulder, the arm swings. If it is left out, SVG turns the element around the origin of its coordinate system, and the arm orbits off toward somewhere else entirely. Test with a large angle, because a wrong pivot looks fine at 0 degrees. See [Chapter 4](chapters/04-svg-graphics-for-characters/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Pivot Points",
+        "Transform Origin",
+        "SVG Transforms",
+        "Joints"
+      ],
+      "keywords": [
+        "difference",
+        "between",
+        "pivot",
+        "point",
+        "transform",
+        "origin",
+        "transform origin",
+        "pivot points"
+      ],
+      "source_links": [
+        "docs/chapters/04-svg-graphics-for-characters/index.md"
+      ],
+      "has_example": true,
+      "word_count": 148
+    },
+    {
+      "id": "faq-044",
+      "category": "Technical Detail Questions",
+      "question": "What is the difference between forward and inverse kinematics?",
+      "answer": "**Forward kinematics** computes where the end of a chain of parts lands from the angles chosen at its joints, working outward from the first joint. **Inverse kinematics** works backward: you choose where the end should be, and solve for the joint angles that get it there.\n\nForward kinematics is simpler and always gives one answer. Inverse kinematics is handy when the target matters more than the angles, although a target may be out of reach or reachable in more than one way.\n\n**Example:** \"Rotate the shoulder 40 degrees and the elbow 20 degrees, and see where the hand ends up\" is forward. \"Put the fingertip on that label\" is inverse, and the code must find angles that manage it, perhaps choosing between elbow up and elbow down. [Chapter 7](chapters/07-rigging-a-character/index.md) explains both.",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Inverse Kinematics",
+        "Joints",
+        "Forward Kinematics"
+      ],
+      "keywords": [
+        "difference",
+        "between",
+        "forward",
+        "inverse",
+        "kinematics",
+        "inverse kinematics"
+      ],
+      "source_links": [
+        "docs/chapters/07-rigging-a-character/index.md"
+      ],
+      "has_example": true,
+      "word_count": 131
+    },
+    {
+      "id": "faq-045",
+      "category": "Technical Detail Questions",
+      "question": "What is path morphing, and when does it work?",
+      "answer": "Path morphing changes one outline gradually into another by blending the corresponding numbers in two sets of SVG drawing commands. It works smoothly only when the paths match: the same commands, in the same number and order, the same winding direction, and the same starting point.\n\nThis is why tracing seven poses separately does not give you a morphable character. Each trace has different shapes with different numbers of points.\n\n**Example:** Make each new mouth shape by duplicating the previous one and moving its points, without adding or deleting any. Then \"closed\" can flow into \"wide open.\" If a morph twists through itself instead, the two paths probably run in opposite directions or start in different places. See [Chapter 7](chapters/07-rigging-a-character/index.md) and try [Morph or Muddle](sims/path-point-matcher/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Path Morphing",
+        "Mouth Shapes"
+      ],
+      "keywords": [
+        "path",
+        "morphing",
+        "work",
+        "path morphing"
+      ],
+      "source_links": [
+        "docs/chapters/07-rigging-a-character/index.md",
+        "docs/sims/path-point-matcher/index.md"
+      ],
+      "has_example": true,
+      "word_count": 125
+    },
+    {
+      "id": "faq-046",
+      "category": "Technical Detail Questions",
+      "question": "What do image tracing tools actually do?",
+      "answer": "Image tracing converts a pixel picture into vector shapes that paint roughly the same image, without knowing what the image depicts. A tracer typically reduces the colors, finds edges between regions, fits lines and curves to them, and stacks the resulting shapes.\n\nBecause it has no idea that one blob is an arm, the output is unnamed and often has too many points, small specks, and hairline seams. Treat it as a guide, then group, name, simplify, and repair.\n\n**Example:** VTracer handles full-color artwork, while Potrace works on black-and-white images and produces very smooth curves. A small source picture should be enlarged first so the tracer has more pixels to judge edges by. [Chapter 6](chapters/06-tracing-pictures-to-paths/index.md) compares the tools and methods, and the [Method picker](sims/tracing-method-picker/index.md) helps you choose.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Image Tracing"
+      ],
+      "keywords": [
+        "image",
+        "tracing",
+        "tools",
+        "actually",
+        "image tracing"
+      ],
+      "source_links": [
+        "docs/chapters/06-tracing-pictures-to-paths/index.md",
+        "docs/sims/tracing-method-picker/index.md"
+      ],
+      "has_example": true,
+      "word_count": 127
+    },
+    {
+      "id": "faq-047",
+      "category": "Technical Detail Questions",
+      "question": "What is the difference between sample rate, bit depth, and bit rate?",
+      "answer": "**Sample rate** is how many measurements of the sound are taken each second. It limits the highest frequency a recording can hold to just under half that number. **Bit depth** is the number of bits in each measurement, which sets how quiet the added hiss is. **Bit rate** is how many bits each second of *compressed* audio uses, which directly determines file size.\n\nThe first two describe the uncompressed recording. The third describes what you ship.\n\n**Example:** For speech, the book works with 24 kHz, 16-bit, mono WAV files, then compresses once at the end to Opus at about 24 kbps. At that bit rate, 30 seconds of speech is about 90 KB. [Chapter 11](chapters/11-digital-audio-basics/index.md) explains each setting, and the [Glossary](glossary.md) gives short definitions.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Bit Depth",
+        "Sample Rate"
+      ],
+      "keywords": [
+        "difference",
+        "between",
+        "sample",
+        "rate",
+        "bit",
+        "depth",
+        "sample rate",
+        "bit depth"
+      ],
+      "source_links": [
+        "docs/chapters/11-digital-audio-basics/index.md",
+        "docs/glossary.md"
+      ],
+      "has_example": true,
+      "word_count": 124
+    },
+    {
+      "id": "faq-048",
+      "category": "Technical Detail Questions",
+      "question": "Which audio format should I use for mascot speech?",
+      "answer": "Work in uncompressed WAV while you edit, and compress once at the end. Opus is a modern, royalty-free format that keeps speech clear at very low data rates, and about 24 kbps is the book's starting point. MP3 and AAC are widely supported alternatives; AAC usually sounds better at the same rate and is the usual choice inside MP4 video.\n\nDo not trust the number alone. Listen to your own voice at several bit rates, without knowing which is which.\n\n**Example:** \"Hello, moon\" sounds fine at almost any setting. Hissing consonants fall apart first, so audition a line such as \"Six frogs sit still\" and let the frogs decide. Also finish all trimming *before* you measure word times, because cutting the file later shifts every one. See [Chapter 11](chapters/11-digital-audio-basics/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Consonants"
+      ],
+      "keywords": [
+        "audio",
+        "format",
+        "use",
+        "speech"
+      ],
+      "source_links": [
+        "docs/chapters/11-digital-audio-basics/index.md"
+      ],
+      "has_example": true,
+      "word_count": 129
+    },
+    {
+      "id": "faq-049",
+      "category": "Technical Detail Questions",
+      "question": "What is loudness, and why measure it in LUFS?",
+      "answer": "Loudness is how strong a sound seems to a listener. It depends on average energy over time and on the ear's sensitivity more than on the highest instant. A **peak** is that highest instant, and exceeding the digital ceiling causes clipping, a harsh crackle.\n\nLUFS is the scale for perceived level relative to the digital maximum, where one unit of difference equals one decibel. Matching clips by LUFS keeps one greeting from whispering while the next one shouts.\n\n**Example:** Video sites commonly adjust uploads toward −14 LUFS with true peaks no higher than about −1.5 dBTP, so a promo mixed to those targets arrives close to how you intended. Within a book, choose one level and apply it to every clip. [Chapter 11](chapters/11-digital-audio-basics/index.md) shows how to do it with FFmpeg.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Loudness"
+      ],
+      "keywords": [
+        "loudness",
+        "measure",
+        "lufs"
+      ],
+      "source_links": [
+        "docs/chapters/11-digital-audio-basics/index.md"
+      ],
+      "has_example": true,
+      "word_count": 130
+    },
+    {
+      "id": "faq-050",
+      "category": "Technical Detail Questions",
+      "question": "What are ARPAbet and IPA?",
+      "answer": "Both are ways of writing down speech sounds, because spelling is a poor guide to them. The **International Phonetic Alphabet (IPA)** has one symbol for each speech sound across all languages, and dictionaries often use it. **ARPAbet** writes English sounds with one or two ordinary capital letters each, and adds a digit to every vowel to mark stress, which makes it easy to type and to process in code.\n\n**Example:** The word *hello* can be written in ARPAbet as `HH AH0 L OW1`. The 1 shows that the second syllable carries the main stress, and the 0 shows that the first is unstressed. A pronunciation dictionary lists words with sounds like these, and grapheme-to-phoneme conversion predicts them for words that are not listed. See [Chapter 10](chapters/10-sounds-of-speech/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Vowels",
+        "Graphemes",
+        "Grapheme-to-Phoneme Conversion",
+        "Syllables",
+        "International Phonetic Alphabet"
+      ],
+      "keywords": [
+        "arpabet",
+        "ipa"
+      ],
+      "source_links": [
+        "docs/chapters/10-sounds-of-speech/index.md"
+      ],
+      "has_example": true,
+      "word_count": 126
+    },
+    {
+      "id": "faq-051",
+      "category": "Technical Detail Questions",
+      "question": "What is the difference between a preset voice, a cloned voice, and an original voice?",
+      "answer": "A **preset voice** ships with a speech system and is chosen by name. It needs no recording and no setup, but other projects may sound the same. A **cloned voice** makes a model speak like the voice in a supplied sample, now possible from a few seconds of audio. An **original voice** is designed from a description, so that no real person is imitated.\n\nCloning is a technique and originality is about whose voice it is, so the two can combine: design an original voice once, save a sample, and clone that sample for every later line.\n\n**Example:** Kokoro's presets are a quick way to test a script. For a mascot that must sound like nobody else, describe its age, pitch, pace, and energy, create a sample, and reuse it. See [Chapter 13](chapters/13-a-voice-for-each-mascot/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Preset Voices"
+      ],
+      "keywords": [
+        "difference",
+        "between",
+        "preset",
+        "voice",
+        "cloned",
+        "original",
+        "preset voices"
+      ],
+      "source_links": [
+        "docs/chapters/13-a-voice-for-each-mascot/index.md"
+      ],
+      "has_example": true,
+      "word_count": 133
+    },
+    {
+      "id": "faq-052",
+      "category": "Technical Detail Questions",
+      "question": "How are Kokoro, Piper, and Chatterbox Turbo different?",
+      "answer": "All three generate speech on your own computer.\n\n| Model | Strength | Keep in mind |\n|---|---|---|\n| Kokoro | Small (about 82 million parameters), Apache-2.0, preset voices, reports its own word timing | You choose a preset rather than supplying a voice |\n| Piper | Very light, runs offline on modest hardware | Engine is GPL-3.0; voices are licensed separately |\n| Chatterbox Turbo | Speaks in the voice of a sample, MIT, supports sound tags such as `[laugh]` | English only, gives no timing, watermarks output |\n\n**Example:** Choose Kokoro when a preset voice is good enough, since it also saves you the alignment step. Choose Chatterbox Turbo when the mascot needs its own voice, then run a forced aligner on the saved recording. Check licenses again before you publish. See [Chapter 12](chapters/12-generating-speech-with-ai/index.md) and [Chapter 13](chapters/13-a-voice-for-each-mascot/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Timing",
+        "Preset Voices"
+      ],
+      "keywords": [
+        "kokoro",
+        "piper",
+        "chatterbox",
+        "turbo",
+        "different"
+      ],
+      "source_links": [
+        "docs/chapters/12-generating-speech-with-ai/index.md",
+        "docs/chapters/13-a-voice-for-each-mascot/index.md"
+      ],
+      "has_example": true,
+      "word_count": 140
+    },
+    {
+      "id": "faq-053",
+      "category": "Technical Detail Questions",
+      "question": "What is in a clip timing file?",
+      "answer": "A clip timing file is a structured record, in JSON, of everything the player needs to know about one line of speech: the caption text, the words, the speech sounds, and the start and end time of each, usually in milliseconds from the start of the audio.\n\nIt describes the speech, not the character. That means any mascot can perform it, and any tool that writes the agreed structure can feed the same player.\n\n**Example:** For the line \"Look here,\" the file holds the caption, a start and end time for *Look* and for *here*, and a list of phonemes with their own times. The player uses words to start gestures and phonemes to choose mouth shapes. If you trim the audio afterward, regenerate the file, because every time in it is measured from the original start. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Timing",
+        "Phonemes",
+        "Gestures",
+        "Mouth Shapes",
+        "Captions"
+      ],
+      "keywords": [
+        "clip",
+        "timing",
+        "file"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md"
+      ],
+      "has_example": true,
+      "word_count": 140
+    },
+    {
+      "id": "faq-054",
+      "category": "Technical Detail Questions",
+      "question": "What are the ways to get word and sound times?",
+      "answer": "The book compares four:\n\n| Method | Needs the script? | Gives phonemes? | Typical use |\n|---|---|---|---|\n| Model-reported times | Yes | Some models | Kokoro clips |\n| Forced alignment | Yes, exact | Yes | Cloned voices and human recordings |\n| Speech recognition | No | Usually not | Interviews and checking takes |\n| Spelling-based estimate | Yes | No | Drafts and emergencies |\n\nWords are enough for triggering gestures. Phonemes are needed for mouth shapes.\n\n**Example:** If your speech model already planned how long each sound lasts, use its times. If you generated the line with a model that returns only audio, align it. Sharing the duration among words by letter count is a last resort: *queue* has five letters and very little to say for itself. [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) explains how to check accuracy, and the [timing method chooser](sims/timing-method-chooser/index.md) helps you pick.",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Timing",
+        "Gestures",
+        "Mouth Shapes",
+        "Forced Alignment",
+        "Model-Reported Times"
+      ],
+      "keywords": [
+        "ways",
+        "get",
+        "word",
+        "sound",
+        "times"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md",
+        "docs/sims/timing-method-chooser/index.md"
+      ],
+      "has_example": true,
+      "word_count": 150
+    },
+    {
+      "id": "faq-055",
+      "category": "Technical Detail Questions",
+      "question": "Why does the player read time from the audio?",
+      "answer": "Because the sound is what the reader hears, so it is the only clock that matters. Audio clock synchronization means every animation time comes from the playing audio's own position, never from a frame count or a separate timer.\n\nA separate timer drifts. It keeps running while the audio stalls, and it does not know that the reader pressed pause or that a slow laptop skipped frames. Reading the audio's position fixes all of these at once.\n\n**Example:** On each animation frame, the player reads `audio.currentTime` and asks the rig to draw that moment. If the network stalls for a second, the time stops advancing and the mouth waits politely. A player that counted frames would keep chatting in silence, then finish early or late. [Chapter 16](chapters/16-building-the-clip-player/index.md) shows the code.",
+      "bloom_level": "Understand",
+      "difficulty": "hard",
+      "concepts": [
+        "Animation",
+        "Frames",
+        "Audio Clock Synchronization"
+      ],
+      "keywords": [
+        "player",
+        "read",
+        "time",
+        "audio"
+      ],
+      "source_links": [
+        "docs/chapters/16-building-the-clip-player/index.md"
+      ],
+      "has_example": true,
+      "word_count": 130
+    },
+    {
+      "id": "faq-056",
+      "category": "Technical Detail Questions",
+      "question": "What is a sandboxed iframe, and why put a mascot in one?",
+      "answer": "An iframe shows one web page inside another. The mascot then lives in its own document, safe from the textbook page's styles and identifiers. The `sandbox` attribute removes nearly all of the framed page's powers and grants back only those you list.\n\nThe two sides communicate with `postMessage`. Each should check who sent every message.\n\nBe careful with permissions: for a page served from your own site, do not combine `allow-scripts` with `allow-same-origin`, because together they let the framed page remove its own sandbox. Use `allow-scripts` alone and send the mascot what it needs.\n\n**Example:** A sandboxed mascot cannot use the site's cookies, so the textbook page reads the reader's preferences and passes them in by message. See [Chapter 16](chapters/16-building-the-clip-player/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "hard",
+      "concepts": [],
+      "keywords": [
+        "sandboxed",
+        "iframe",
+        "put",
+        "one"
+      ],
+      "source_links": [
+        "docs/chapters/16-building-the-clip-player/index.md"
+      ],
+      "has_example": true,
+      "word_count": 120
+    },
+    {
+      "id": "faq-057",
+      "category": "Technical Detail Questions",
+      "question": "How are reader preferences stored?",
+      "answer": "The book-wide preferences panel saves four settings in first-party cookies: mascot animation, mascot sound, captions, and how long to remember the choices. Motion and sound are separate. The cookies hold only the settings, with no name, identifier, or reading history.\n\nSession cookies are the default, so one student's auto-play choice is less likely to surprise the next person on a shared computer. The reader can choose to remember choices on the device, and a Reset button is provided. The cookie path is limited to the folder where that copy of the book is deployed, and its name includes a short book ID.\n\n**Example:** A biology book at `/biology/` and a physics book at `/physics/` on one server keep separate settings, so turning sound on in one leaves the other quiet. See [Chapter 17](chapters/17-reader-choice-accessibility/index.md) and the [Glossary](glossary.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Captions",
+        "Book-Wide Preferences Panel",
+        "Session Cookies"
+      ],
+      "keywords": [
+        "reader",
+        "preferences",
+        "stored"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md",
+        "docs/glossary.md"
+      ],
+      "has_example": true,
+      "word_count": 136
+    },
+    {
+      "id": "faq-058",
+      "category": "Technical Detail Questions",
+      "question": "What are the WCAG rules for audio and movement?",
+      "answer": "Two success criteria matter especially. **1.4.2 Audio Control** requires a way to pause, stop, or separately adjust the volume of any sound that plays automatically for more than 3 seconds. **2.2.2 Pause, Stop, Hide** requires a way to pause, stop, or hide movement that starts automatically, lasts more than 5 seconds, and sits beside other content.\n\nThis book's opt-in rule is stricter: nothing starts unless the reader asks. You should also respect the reduced motion preference, support the keyboard and screen readers, and provide captions and transcripts.\n\n**Example:** A device set to reduce motion keeps automatic animation off even for a reader who has opted in, while the Play button still works. [Chapter 17](chapters/17-reader-choice-accessibility/index.md) walks through the checks, and these two criteria are only part of full accessibility conformance.",
+      "bloom_level": "Remember",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Captions",
+        "Reduced Motion Preference"
+      ],
+      "keywords": [
+        "wcag",
+        "rules",
+        "audio",
+        "movement"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": true,
+      "word_count": 129
+    },
+    {
+      "id": "faq-059",
+      "category": "Technical Detail Questions",
+      "question": "How do I compare the automatic tracing tools and methods?",
+      "answer": "The VTracer tool is open source and handles full-color artwork. The Potrace tool traces black-and-white images into very smooth curves. The Trazor tool traces color in a cutout mode that fits each shared edge once. Commercial vectorizers can give smoother results for a fee. AI-generated SVG has named groups, but its coordinates are chosen without seeing the rendered picture.\n\nThe alternatives are guided hand tracing in the Inkscape editor and agent-drawn vector shapes checked by camera lucida tracing, which keeps the original in view. A tracing method comparison weighs likeness, file size, ease of rigging, and effort.\n\n**Example:** For flat art, run VTracer to get measurements, then redraw each part by name. Image upscaling first gives the tracer more pixels to work with. See [Chapter 6](chapters/06-tracing-pictures-to-paths/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Camera Lucida Tracing",
+        "Inkscape Editor",
+        "Guided Hand Tracing",
+        "Image Upscaling",
+        "VTracer Tool",
+        "Agent-Drawn Vector Shapes"
+      ],
+      "keywords": [
+        "compare",
+        "automatic",
+        "tracing",
+        "tools",
+        "methods"
+      ],
+      "source_links": [
+        "docs/chapters/06-tracing-pictures-to-paths/index.md"
+      ],
+      "has_example": true,
+      "word_count": 126
+    },
+    {
+      "id": "faq-060",
+      "category": "Technical Detail Questions",
+      "question": "What happens inside a tracer?",
+      "answer": "Color quantization reduces the picture to a few flat colors. Edge detection finds where one region ends and another begins. Corner detection decides which bends are sharp on purpose, and curve fitting replaces jagged pixel boundaries with lines and curves. Some code uses Catmull-Rom splines, which pass through every supplied point and are converted to cubic curves.\n\nThe shapes are then arranged as stacked and cutout layers. Speckle removal drops tiny patches, path simplification reduces the path point count, and SVG optimization trims decimals and editor notes. Path winding direction records which way an outline travels.\n\n**Example:** A tracer given a slightly blurry orange shoe may find three oranges and draw three shapes. An exact palette turns them back into one shoe. See [Chapter 6](chapters/06-tracing-pictures-to-paths/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Path Point Count",
+        "Curve Fitting",
+        "Stacked and Cutout Layers",
+        "Color Quantization",
+        "Path Winding Direction",
+        "SVG Optimization"
+      ],
+      "keywords": [
+        "happens",
+        "inside",
+        "tracer"
+      ],
+      "source_links": [
+        "docs/chapters/06-tracing-pictures-to-paths/index.md"
+      ],
+      "has_example": true,
+      "word_count": 125
+    },
+    {
+      "id": "faq-061",
+      "category": "Technical Detail Questions",
+      "question": "How are poses and shape changes stored in a rig?",
+      "answer": "A rig data format describes parts, parents, pivot points, limits, and poses, while the shapes stay in the drawing. The rest pose is the home position. Pose deltas record only what differs from it, and a pose library collects them under names. Rig naming conventions let code guess an identifier correctly.\n\nMost parts move by parent-child transforms and joints, with hidden joint overlap covering gaps and rig draw order deciding what is in front. When a shape must bend, you can use shape-based deformation between stored drawings, bone-based deformation with weighted segments, or matching path points for morphing.\n\n**Example:** A \"tip\" pose might list only a raised arm and a tilted head. Everything unlisted stays at rest. See [Chapter 7](chapters/07-rigging-a-character/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Matching Path Points",
+        "Rest Pose",
+        "Pivot Points",
+        "Joints",
+        "Pose Library",
+        "Rig Data Format"
+      ],
+      "keywords": [
+        "poses",
+        "shape",
+        "changes",
+        "stored",
+        "rig"
+      ],
+      "source_links": [
+        "docs/chapters/07-rigging-a-character/index.md"
+      ],
+      "has_example": true,
+      "word_count": 120
+    },
+    {
+      "id": "faq-062",
+      "category": "Technical Detail Questions",
+      "question": "Which browser animation technique should I use?",
+      "answer": "Use CSS keyframe animation or CSS transitions for simple declared motion. The Web Animations API runs keyframes from JavaScript and returns an object you can pause and seek. For a rig driven by speech, time-based drawing is the strongest fit: one function takes a time and returns the whole pose, using linear interpolation and easing functions.\n\nSpring motion overshoots and settles naturally, path morphing changes outlines, and state machines keep track of conditions such as idle and speaking. Animation libraries, including the Anime.js library, GSAP library, and Rive editor runtimes, save effort but add download size.\n\n**Example:** A button that fades when pressed is a CSS transition. A mouth locked to audio is time-based drawing. Check animation performance on a modest laptop either way. See [Chapter 8](chapters/08-browser-animation-javascript/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Keyframes",
+        "Easing Functions",
+        "Linear Interpolation",
+        "Path Morphing",
+        "Time-Based Drawing"
+      ],
+      "keywords": [
+        "browser",
+        "animation",
+        "technique",
+        "use"
+      ],
+      "source_links": [
+        "docs/chapters/08-browser-animation-javascript/index.md"
+      ],
+      "has_example": true,
+      "word_count": 127
+    },
+    {
+      "id": "faq-063",
+      "category": "Technical Detail Questions",
+      "question": "How do I direct the delivery of a synthetic voice?",
+      "answer": "Start with the words and punctuation, then adjust settings. Speaking rate sets how fast the voice talks and helps you predict a clip's length. Voice emotion comes from pitch, pace, loudness, and pauses together. Pronunciation control covers rewording, respelling, phonemes, and lexicons, and Speech Markup Language adds instructions such as pauses in engines that support it.\n\nSome models accept vocal sound tags such as `[laugh]`. Because results vary, make multiple voice takes and save the best one. Writing for the ear does more than any slider.\n\n**Example:** \"Wait. Look at the hinge.\" sounds far more deliberate than one long sentence with the same words. Remove sound tags from the text you give an aligner, or it will hunt for someone saying \"chuckle.\" See [Chapter 12](chapters/12-generating-speech-with-ai/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Loudness",
+        "Voice Emotion",
+        "Speaking Rate",
+        "Writing for the Ear",
+        "Pronunciation Control"
+      ],
+      "keywords": [
+        "direct",
+        "delivery",
+        "synthetic",
+        "voice"
+      ],
+      "source_links": [
+        "docs/chapters/12-generating-speech-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 125
+    },
+    {
+      "id": "faq-064",
+      "category": "Technical Detail Questions",
+      "question": "How do I clean up and convert a voice recording?",
+      "answer": "A waveform shows sound over time, which makes problems easy to spot. Remove steady background noise where you can, use silence trimming at the start and end, and check audio peaks and clipping. Set loudness in loudness units (LUFS). Keep speech in mono, because audio channels double the data in stereo.\n\nWork in uncompressed audio and apply lossy audio compression only once, at the end. The audio bit rate sets the file size. FFmpeg audio conversion can inspect, trim, level, and re-encode from the command line, producing the Opus audio format or MP3 and AAC formats.\n\n**Example:** Speech bit rate selection means listening blind to one demanding line at several rates and keeping the smallest that still sounds clear. See [Chapter 11](chapters/11-digital-audio-basics/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Waveforms",
+        "MP3 and AAC Formats",
+        "Loudness",
+        "Loudness Units",
+        "Uncompressed Audio",
+        "Audio Bit Rate"
+      ],
+      "keywords": [
+        "clean",
+        "up",
+        "convert",
+        "voice",
+        "recording"
+      ],
+      "source_links": [
+        "docs/chapters/11-digital-audio-basics/index.md"
+      ],
+      "has_example": true,
+      "word_count": 122
+    },
+    {
+      "id": "faq-065",
+      "category": "Technical Detail Questions",
+      "question": "What rules turn phonemes into a believable mouth?",
+      "answer": "Phoneme-to-viseme mapping picks a mouth category for each sound, and mouth shapes are your character's drawings of those categories. Mouth layers stack the dark interior, tongue and teeth layers, and lips. Jaw movement follows how open each sound is.\n\nThen timing rules apply. Minimum shape duration stops flicker, mouth lead time starts the movement slightly before the sound (the example characters lead by 45 to 80 milliseconds), silence mouth closing returns to the rest mouth in real pauses, and mouth shape blending smooths changes between two drawings. The lip closure rule outranks blending.\n\n**Example:** If a phoneme starts at 500 ms and the lead is 60 ms, its shape arrives by 440 ms. The finished list is the mouth timeline. See [Chapter 15](chapters/15-lip-syncing/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Timing",
+        "Visemes",
+        "Mouth Shapes",
+        "Mouth Layers",
+        "Mouth Timeline"
+      ],
+      "keywords": [
+        "rules",
+        "turn",
+        "phonemes",
+        "believable",
+        "mouth"
+      ],
+      "source_links": [
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 123
+    },
+    {
+      "id": "faq-066",
+      "category": "Technical Detail Questions",
+      "question": "What are video codecs and containers?",
+      "answer": "Video codecs are methods for compressing moving pictures, mostly by storing full images occasionally and the changes in between. Video containers are file formats, such as `.mp4` and `.webm`, that hold picture, sound, and caption streams and keep them aligned. The codec is how the content is squeezed; the container is the box it travels in.\n\nFor broad playback, the book uses H.264 video with AAC audio in an MP4 file. FFmpeg video encoding builds it from frame-by-frame capture output.\n\n**Example:** You render numbered PNG files, encode them into a silent video, then join voice and ducked music in a second step. Changing the music then does not require rendering the pictures again. A contact sheet lets you check many frames at a glance. See [Chapter 18](chapters/18-rendering-promotional-videos/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Video Codecs",
+        "Frames",
+        "In-Betweens",
+        "Captions",
+        "Frame-by-Frame Capture",
+        "FFmpeg Video Encoding"
+      ],
+      "keywords": [
+        "video",
+        "codecs",
+        "containers",
+        "video codecs"
+      ],
+      "source_links": [
+        "docs/chapters/18-rendering-promotional-videos/index.md"
+      ],
+      "has_example": true,
+      "word_count": 127
+    },
+    {
+      "id": "faq-067",
+      "category": "Common Challenge Questions",
+      "question": "Why does my mascot's arm fly off when I rotate it?",
+      "answer": "The pivot is almost certainly in the wrong place. A rotation turns every point around one center. If that center is at the corner of the drawing or the middle of the arm, the arm orbits or slides instead of swinging from the shoulder.\n\nFix it in this order:\n\n- Draw a small dot at the pivot while you debug, and move it onto the joint\n- Set the rotation center or transform origin to those coordinates\n- Check that the arm is in the right place in the part hierarchy, so the forearm and hand are its children\n- Remember that in SVG, y increases *downward*\n\n**Example:** Test at 90 degrees, not 5. A slightly wrong pivot hides at small angles and confesses immediately at large ones. If a gap opens at the joint instead, add rounded hidden overlap under the neighboring part. Try [Find the Pivot](sims/svg-pivot-finder/index.md) and read [Chapter 7](chapters/07-rigging-a-character/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Joints",
+        "Part Hierarchy",
+        "Transform Origin"
+      ],
+      "keywords": [
+        "arm",
+        "fly",
+        "off",
+        "rotate"
+      ],
+      "source_links": [
+        "docs/sims/svg-pivot-finder/index.md",
+        "docs/chapters/07-rigging-a-character/index.md"
+      ],
+      "has_example": true,
+      "word_count": 152
+    },
+    {
+      "id": "faq-068",
+      "category": "Common Challenge Questions",
+      "question": "Why is my mascot's mouth open on M, B, or P?",
+      "answer": "These bilabial consonants require both lips to close completely, and a gap of even a couple of pixels reads as a mistake. Three things commonly cause it:\n\n- **Blending** eats the short closed moment from both sides\n- **Loudness-driven mouths** open on any loud sound, and /m/ is loud enough to fool them\n- **The closed drawing** itself leaves a small gap\n\nThe fix is the lip closure rule: show a fully shut mouth for every *M*, *B*, and *P* for at least one displayed frame, and let nothing override it. Hold the closed shape first, then blend. Drive the mouth from phonemes rather than volume.\n\n**Example:** Step through \"Bouncing beavers blow big bubbles\" frame by frame. Every *B* should show shut lips at least once. If the frames never do, check the blend window before you redraw anything. See [Chapter 15](chapters/15-lip-syncing/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Frames",
+        "Consonants",
+        "Loudness",
+        "Bilabial Consonants",
+        "Lip Closure Rule"
+      ],
+      "keywords": [
+        "mouth",
+        "open"
+      ],
+      "source_links": [
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 142
+    },
+    {
+      "id": "faq-069",
+      "category": "Common Challenge Questions",
+      "question": "My lip sync is off. How do I find the cause?",
+      "answer": "Look at the *pattern* of the error before changing anything. Compare the first word, the last word, and one *M*, *B*, or *P*.\n\n| What you see | Likely link |\n|---|---|\n| Wrong by the same amount throughout | Offset from trimming, or a lead applied twice |\n| Fine at first, steadily worse | A frame counter, timer, or wrong sample rate |\n| Good timing, wrong shapes | Phoneme mapping, or the wrong text was aligned |\n| Right shapes, open lips on *M* | Drawing or blending |\n| Correct in one browser only | Playback or output delay |\n| Nothing moves | Messages between page and mascot |\n\n**Example:** A 10-second clip that starts well and ends 0.9 seconds late is drifting. A ratio of 10.9 to 10 is close to 48 to 44.1, which points to a file recorded at one sample rate and timed as another. Practice with [Chapter 16](chapters/16-building-the-clip-player/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Lip Sync",
+        "Phonemes",
+        "Frames",
+        "Timing",
+        "Sample Rate"
+      ],
+      "keywords": [
+        "lip",
+        "sync",
+        "off",
+        "find",
+        "cause",
+        "lip sync"
+      ],
+      "source_links": [
+        "docs/chapters/16-building-the-clip-player/index.md"
+      ],
+      "has_example": true,
+      "word_count": 158
+    },
+    {
+      "id": "faq-070",
+      "category": "Common Challenge Questions",
+      "question": "Why does my mouth animation flicker or chatter?",
+      "answer": "Usually the shapes are changing faster than anyone can read them, or the mouth is closing in every tiny gap between words. Natural speech has many very short sounds, and drawing each one faithfully produces a mouth that looks like it is shivering.\n\nThree rules calm it down:\n\n- Give each shape a minimum duration of about 70 milliseconds\n- Close the mouth only during real pauses, ignoring tiny gaps between words\n- Blend between two shapes at a time, never more\n\nThe one exception to any tidying is lip closure: *M*, *B*, and *P* must still be seen.\n\n**Example:** A burst of consonants such as the *st* in \"stop\" may not need two separate drawings. Keep the one that matters visually and drop the one that would flash by. [Chapter 15](chapters/15-lip-syncing/index.md) builds the timeline rules, and the [mouth timeline repair sim](sims/mouth-timeline-repair/index.md) lets you practice.",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Consonants",
+        "Mouth Timeline"
+      ],
+      "keywords": [
+        "mouth",
+        "animation",
+        "flicker",
+        "chatter"
+      ],
+      "source_links": [
+        "docs/chapters/15-lip-syncing/index.md",
+        "docs/sims/mouth-timeline-repair/index.md"
+      ],
+      "has_example": true,
+      "word_count": 145
+    },
+    {
+      "id": "faq-071",
+      "category": "Common Challenge Questions",
+      "question": "Why does the speech model mispronounce some words?",
+      "answer": "The model is predicting sounds from spelling, and English spelling is an unreliable witness. Common troublemakers are acronyms, names, technical terms, heteronyms (same spelling, different sound), numbers, symbols, and code.\n\nTry the simplest fix first:\n\n1. Reword the sentence\n2. Respell the word the way it should sound, in the text sent to the voice only\n3. Supply phonemes or a lexicon entry, where the model supports it\n4. Use speech markup such as SSML, where the engine supports it\n\nKeep the caption spelled correctly, whatever you feed the voice.\n\n**Example:** \"SQL\" may come out as letters or as \"sequel.\" Decide which your readers expect, write that into the script for the voice, and listen to the take. [Chapter 10](chapters/10-sounds-of-speech/index.md) explains why this happens, and the [pronunciation spotter](sims/pronunciation-trouble-spotter/index.md) helps you predict trouble.",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Phonemes",
+        "Captions"
+      ],
+      "keywords": [
+        "speech",
+        "model",
+        "mispronounce",
+        "some",
+        "words"
+      ],
+      "source_links": [
+        "docs/chapters/10-sounds-of-speech/index.md",
+        "docs/sims/pronunciation-trouble-spotter/index.md"
+      ],
+      "has_example": true,
+      "word_count": 132
+    },
+    {
+      "id": "faq-072",
+      "category": "Common Challenge Questions",
+      "question": "Why will the sound not play even though the reader turned on auto-play?",
+      "answer": "Browsers have their own autoplay policy, which restricts sound on a page before the reader has interacted with it. The details vary between browsers and change over time, and a preference stored by your book cannot override them.\n\nThe right response is **autoplay fallback**: if playback is refused, show the ordinary Play button. Do not try to work around the block.\n\nAlso check that the reader's preferences arrived at all. Cookies may be blocked when a learning management system shows the book inside a frame from another site, and then the quiet defaults apply.\n\n**Example:** In code, calling `audio.play()` returns a promise. If it rejects, catch the failure, leave the mascot still, and show Play with the clip's length. The reader clicks once and everyone is happy, including the browser. See [Chapter 17](chapters/17-reader-choice-accessibility/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Frames",
+        "Autoplay Fallback"
+      ],
+      "keywords": [
+        "sound",
+        "not",
+        "play",
+        "even",
+        "though",
+        "reader",
+        "turned",
+        "auto"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": true,
+      "word_count": 133
+    },
+    {
+      "id": "faq-073",
+      "category": "Common Challenge Questions",
+      "question": "Why does my mascot work on my computer but vanish after publishing?",
+      "answer": "The usual culprit is a path that assumed one web address. A book may be deployed on a school server, a public site, or a folder beside other books, so the player must find the book's location when the page loads and never contain a fixed address.\n\nCheck for:\n\n- Links that begin with a slash, which point to the server's root, not your book\n- A hard-coded domain or repository name in the player or stored settings\n- Differences in capital letters in file names\n- A sandboxed frame that a server refuses to give separate files to, which a self-contained clip file avoids\n\n**Example:** Before publishing, copy the built site into a folder with a strange name, such as `test-books/week 3/`, and serve it from there. If the mascot still talks, your paths are relative. See [Chapter 16](chapters/16-building-the-clip-player/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Frames",
+        "Self-Contained Clip Files"
+      ],
+      "keywords": [
+        "work",
+        "computer",
+        "but",
+        "vanish",
+        "after",
+        "publishing"
+      ],
+      "source_links": [
+        "docs/chapters/16-building-the-clip-player/index.md"
+      ],
+      "has_example": true,
+      "word_count": 140
+    },
+    {
+      "id": "faq-074",
+      "category": "Common Challenge Questions",
+      "question": "Why does the traced SVG have thousands of points and odd gaps?",
+      "answer": "The tracer followed the pixels, including their jagged edges, soft shading, and compression noise. It also fits each side of a shared border separately, which leaves hairline seams.\n\nWork through the cleanup in order:\n\n- Start from flat-color art with clear outlines, enlarged if it is small\n- Reduce colors to an exact palette and remove speckles\n- Simplify paths within a tolerance, checking the likeness\n- Stack complete shapes rather than fitting them side by side, or use a tracer that shares edges\n- Redraw the important parts over the trace\n\n**Example:** A good point sits where the outline changes character, such as a corner or the top of a curve. A point in the middle of a smooth stretch is an extra with no lines. [Chapter 6](chapters/06-tracing-pictures-to-paths/index.md) covers the repair, and [Points Versus Potato](sims/path-simplification-lab/index.md) shows how far you can simplify before your mascot becomes a vegetable.",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Clear Outlines"
+      ],
+      "keywords": [
+        "traced",
+        "svg",
+        "have",
+        "thousands",
+        "points",
+        "odd",
+        "gaps"
+      ],
+      "source_links": [
+        "docs/chapters/06-tracing-pictures-to-paths/index.md",
+        "docs/sims/path-simplification-lab/index.md"
+      ],
+      "has_example": true,
+      "word_count": 148
+    },
+    {
+      "id": "faq-075",
+      "category": "Common Challenge Questions",
+      "question": "Why does the character look different in every AI-generated pose?",
+      "answer": "Image generators start from random noise and have no memory of your character, so proportions, colors, and features drift. You keep consistency by giving the tool more to hold on to and by checking each result.\n\n- Write a character reference sheet and supply it with the request\n- Use image-to-image generation from an approved picture instead of text alone\n- State what must stay the same, not only what should change\n- Change one instruction at a time, so you know which edit helped\n- Compare against a checklist before accepting\n\n**Example:** \"The same character, now waving. Keep the body shape, colors, hinge on the left, and orange shoes exactly as shown\" gives far better results than \"a waving clapperboard.\" Do not accept the tool's claim that it complied; count the fingers yourself. See [Chapter 5](chapters/05-character-art-with-ai/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Image-to-Image Generation",
+        "Character Reference Sheets"
+      ],
+      "keywords": [
+        "character",
+        "look",
+        "different",
+        "every",
+        "ai",
+        "generated",
+        "pose"
+      ],
+      "source_links": [
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 137
+    },
+    {
+      "id": "faq-076",
+      "category": "Common Challenge Questions",
+      "question": "Why does a white halo appear around my cut-out character?",
+      "answer": "Pixels along the outline are partly transparent, and they still carry some color from the old background. On a white page the fringe is invisible. On a dark page it glows.\n\nTo fix it, apply edge color cleanup, which restores the outline's true hue in those partly transparent pixels. Better still, generate the art on a plain background that contrasts with every color in the character, so that background removal has an easier job. Keep the original picture, because a removal model can also bite chunks out of parts that resemble the background.\n\n**Example:** View every cutout on both a white and a near-black background before tracing it. Readers using dark mode will certainly do the second test for you. The [Halo Hunter](sims/edge-halo-hunter/index.md) lets you practice finding fringes, and [Chapter 5](chapters/05-character-art-with-ai/index.md) explains the cleanup.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Background Removal",
+        "Edge Color Cleanup"
+      ],
+      "keywords": [
+        "white",
+        "halo",
+        "appear",
+        "around",
+        "cut",
+        "out",
+        "character"
+      ],
+      "source_links": [
+        "docs/sims/edge-halo-hunter/index.md",
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 134
+    },
+    {
+      "id": "faq-077",
+      "category": "Common Challenge Questions",
+      "question": "Why do my gestures look late or get cut off?",
+      "answer": "A gesture has a moment that carries its meaning, such as the instant a pointing arm arrives. If you start the movement *on* the word, that moment comes after it. Subtract the time from the gesture's start to its stroke from the word's time, which gives the gesture lead time.\n\nCut-offs happen when two movements want the same arm at once. Collision rules settle it: the book's starting rule is to let the first one win, and to use fewer gestures.\n\n**Example:** If a point reaches its target 0.4 seconds after it begins and *here* is spoken at 2.0 seconds, start the point at 1.6 seconds. A point arriving after \"here\" looks as though the mascot just remembered where here was. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) and the [gesture collision lab](sims/gesture-collision-lab/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Gestures",
+        "Gesture Lead Time"
+      ],
+      "keywords": [
+        "gestures",
+        "look",
+        "late",
+        "get",
+        "cut",
+        "off"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md",
+        "docs/sims/gesture-collision-lab/index.md"
+      ],
+      "has_example": true,
+      "word_count": 129
+    },
+    {
+      "id": "faq-078",
+      "category": "Common Challenge Questions",
+      "question": "Why does my mascot look robotic or restless?",
+      "answer": "A robotic mascot usually moves at constant speed, blinks like a metronome, or freezes completely between lines. A restless one moves too much, too often.\n\nFor more life during a clip, use easing, curved arm paths, a slight breathing motion, small head tilts, and blinks at irregular gaps of roughly 2 to 6 seconds. For more calm, halve the movement of eyes and brows, and give most words no gesture. Idle motion should run only while a clip plays and stop on pause, stop, and end.\n\n**Example:** A 1 percent breath on a character 200 pixels tall changes its height by 2 pixels, enough to notice over a few seconds without pulling the eye from a sentence. Tune it in the [Idle Motion Tuning Bench](sims/idle-motion-bench/index.md) and read [Chapter 9](chapters/09-eyes-hands-body-language/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Gestures",
+        "Easing",
+        "Idle Motion",
+        "Head Tilt",
+        "Breathing Motion"
+      ],
+      "keywords": [
+        "look",
+        "robotic",
+        "restless"
+      ],
+      "source_links": [
+        "docs/sims/idle-motion-bench/index.md",
+        "docs/chapters/09-eyes-hands-body-language/index.md"
+      ],
+      "has_example": true,
+      "word_count": 129
+    },
+    {
+      "id": "faq-079",
+      "category": "Common Challenge Questions",
+      "question": "What should I do when a tool cuts away part of my character or draws it wrong?",
+      "answer": "AI drawing errors include wrong finger counts, mirrored features, merged shapes, stray text, and fake transparency. Background removal can also bite a chunk from a pale part that matches the background.\n\nCatch problems early, because each later stage makes them costlier. Regenerate on a contrasting background, fix one prompt instruction at a time, or repair from the original picture, which you should always keep. Art that merges an arm into the body lacks limb separation, so ask for visible space. Clear outlines and a flat color art style make every later step easier.\n\n**Example:** A cream hand on a white background disappears after cutting out. Ask for a plain green background that no part of the character uses, and run the removal again. See [Chapter 5](chapters/05-character-art-with-ai/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Background Removal",
+        "Flat Color Art Style",
+        "Clear Outlines",
+        "AI Drawing Errors"
+      ],
+      "keywords": [
+        "tool",
+        "cuts",
+        "away",
+        "part",
+        "character",
+        "draws",
+        "wrong"
+      ],
+      "source_links": [
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 126
+    },
+    {
+      "id": "faq-080",
+      "category": "Common Challenge Questions",
+      "question": "Why do the reader's settings disappear between visits or pages?",
+      "answer": "Several things are working as designed or as browsers dictate. Session cookies are discarded when the browsing session ends, and they are the default. Persistent cookies last longer only if the reader chooses to be remembered. Some browsers limit the life of browser cookies set by JavaScript, and embedded cookie limits can block them when the book sits in a frame from another site.\n\nIf settings vanish from page to page, check the cookie path and lifetime. Without an explicit path, a setting may apply to only one folder.\n\n**Example:** A reader turns captions off in Chapter 1 and finds them back on in Chapter 2. The path was probably left out. Whatever happens, the quiet default settings apply, which is the safe failure. See [Chapter 17](chapters/17-reader-choice-accessibility/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Frames",
+        "Browser Cookies",
+        "Captions",
+        "Cookie Path and Lifetime",
+        "Session Cookies",
+        "Persistent Cookies"
+      ],
+      "keywords": [
+        "reader",
+        "settings",
+        "disappear",
+        "between",
+        "visits",
+        "pages"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": true,
+      "word_count": 127
+    },
+    {
+      "id": "faq-081",
+      "category": "Common Challenge Questions",
+      "question": "Why are my word or sound times wrong?",
+      "answer": "The usual cause is a mismatch between the script and the recording. A forced aligner trusts your script, so a missing sentence, an unexpanded number, or a sound tag stretches everything around it. Trimming the audio after timing shifts every value.\n\nCheck alignment accuracy by marking about 20 words by hand and comparing. Errors that all lean one way can be fixed with one offset; scattered errors cannot. Speech recognition timing may transcribe the wrong words, and spelling-based timing is only an estimate.\n\n**Example:** Look for word timestamps lasting over a second or under 30 milliseconds. Those are where the script and the recording disagree, so fix the text and run the PocketSphinx aligner or Montreal Forced Aligner again. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Word Timestamps",
+        "Timing",
+        "Speech Recognition Timing",
+        "Spelling-Based Timing",
+        "Alignment Accuracy",
+        "PocketSphinx Aligner"
+      ],
+      "keywords": [
+        "word",
+        "sound",
+        "times",
+        "wrong"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md"
+      ],
+      "has_example": true,
+      "word_count": 122
+    },
+    {
+      "id": "faq-082",
+      "category": "Best Practice Questions",
+      "question": "How do I write a good script for a mascot clip?",
+      "answer": "Write for the ear. A listener hears the line once, in order, and cannot look back. Give each clip one job, use short, familiar, conversational sentences, and tell the reader where to look if there is something to see. A useful shape is a hook, a point, and a handoff back to the page.\n\nAdd something the page does not already say. A summary of key words, a pointer to a diagram, or a question is worth hearing. A reading of the paragraph above is not.\n\n**Example:** Instead of \"In the following diagram, it can be observed that the pivot is located at the shoulder,\" say \"Find the shoulder. That little dot is where the arm turns. Now drag it and watch.\" Read your draft aloud before generating it. See [Chapter 12](chapters/12-generating-speech-with-ai/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [],
+      "keywords": [
+        "write",
+        "good",
+        "script",
+        "clip"
+      ],
+      "source_links": [
+        "docs/chapters/12-generating-speech-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 132
+    },
+    {
+      "id": "faq-083",
+      "category": "Best Practice Questions",
+      "question": "How many animated clips should a chapter have?",
+      "answer": "As a starting rule, plan no more than one to three short clips per chapter, and keep every other mascot appearance still. This is a design judgment, not a research result, so adjust it after testing with readers.\n\nThe reasons are cost to attention. Novelty fades with repetition, interesting extras can distract, and each clip in a shared room may disturb someone. Choose moments where the movement or sound does real work.\n\n**Example:** A chapter might animate a welcome and one explanation that points at a diagram, while its tips and celebration stay as still poses. If a clip would not be missed, cut it. The text must always teach everything without it, so a reader who never presses Play loses nothing essential. See [Chapter 2](chapters/02-learning-research/index.md) and [Chapter 17](chapters/17-reader-choice-accessibility/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "medium",
+      "concepts": [],
+      "keywords": [
+        "many",
+        "animated",
+        "clips",
+        "chapter",
+        "have"
+      ],
+      "source_links": [
+        "docs/chapters/02-learning-research/index.md",
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": true,
+      "word_count": 129
+    },
+    {
+      "id": "faq-084",
+      "category": "Best Practice Questions",
+      "question": "Which animation level should I choose for my mascot?",
+      "answer": "Choose the lowest level that does the job your clips need, then move up only when you have a reason.\n\nAsk three questions. Does the character need gestures that bend or change shape? Can its art be traced faithfully? Will it be used often enough to repay the work?\n\n- Few short clips with no mouth detail: **pose swap**\n- Textured or shaded art that needs speech: **hybrid**\n- Flat art, frequent use, and many gestures: **full vector rig**\n\n**Example:** You have a shaded watercolor owl and three clips to make. A hybrid keeps the owl looking like itself, with a drawn beak and eyelids on top. Tracing it into a full rig would cost a great deal and might lose what readers like. Build a pose swap draft first to test the script. See [Chapter 3](chapters/03-principles-of-animation/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Gestures"
+      ],
+      "keywords": [
+        "animation",
+        "level",
+        "choose"
+      ],
+      "source_links": [
+        "docs/chapters/03-principles-of-animation/index.md"
+      ],
+      "has_example": true,
+      "word_count": 137
+    },
+    {
+      "id": "faq-085",
+      "category": "Best Practice Questions",
+      "question": "How should I prepare art so that it is easy to animate?",
+      "answer": "Ask for animation-ready art from the start. Use flat colors, clear outlines of even thickness, limbs separated from the body with visible space, an uncovered face, and a truly transparent background. Approve one **master drawing** and measure every part, pivot, and gesture against it.\n\nThen give each moving part its own meaningful name, add hidden overlap at joints, and paint in the areas that a moving part will uncover.\n\n**Example:** A mascot drawn with its hand resting on its cheek looks charming and rigs badly, because moving the hand leaves a hole in the face. A version with arms held slightly away from the body costs one extra prompt today and saves a redraw later. Build yours in the [prompt builder](sims/mascot-prompt-builder/index.md) and read [Chapter 5](chapters/05-character-art-with-ai/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Gestures",
+        "Master Drawing",
+        "Joints",
+        "Transparent Backgrounds",
+        "Clear Outlines"
+      ],
+      "keywords": [
+        "prepare",
+        "art",
+        "so",
+        "easy",
+        "animate"
+      ],
+      "source_links": [
+        "docs/sims/mascot-prompt-builder/index.md",
+        "docs/chapters/05-character-art-with-ai/index.md"
+      ],
+      "has_example": true,
+      "word_count": 125
+    },
+    {
+      "id": "faq-086",
+      "category": "Best Practice Questions",
+      "question": "How do I choose between an open-source and a commercial tool?",
+      "answer": "Ask the same five questions for each step:\n\n1. Does an open-source tool reach acceptable quality for this character?\n2. How much repair time would the paid tool save?\n3. Does its license allow use in a free textbook *and* in a promotional video?\n4. Can the result be saved so the published page does not depend on the service?\n5. Can the step be repeated next year if the price, model, or company changes?\n\nAlso remember that free is not the same as open source. Some libraries cost nothing but remain proprietary, under their maker's terms.\n\n**Example:** A paid voice service that lets you download audio you may reuse can be a sound choice. A tool whose output only plays from its own servers fails question four, however lovely it sounds. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "medium",
+      "concepts": [
+        "Promotional Videos"
+      ],
+      "keywords": [
+        "choose",
+        "between",
+        "open",
+        "source",
+        "commercial",
+        "tool"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 135
+    },
+    {
+      "id": "faq-087",
+      "category": "Best Practice Questions",
+      "question": "How do I keep file sizes small?",
+      "answer": "Set a size budget before building, and check it every time the files are produced. Then work on the largest items first:\n\n- Download the character once and reuse it for every clip\n- Keep paths simple and optimize the SVG without removing the IDs your rig uses\n- Compress speech once, to about 24 kbps Opus\n- Keep videos out of the book and its Git repository\n- Load mascot files lazily and let the browser cache them\n- Serve text files with compression\n\n**Example:** The capstone allows a character under 200 KB compressed and under 50 KB per textbook clip. If a clip is over, its audio is the first place to look: shorten the line before lowering the bit rate. Try the [speech file size budget](sims/speech-file-size-budget/index.md) and read [Chapter 19](chapters/19-testing-quality-and-learning/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "File Size Budgets"
+      ],
+      "keywords": [
+        "keep",
+        "file",
+        "sizes",
+        "small"
+      ],
+      "source_links": [
+        "docs/sims/speech-file-size-budget/index.md",
+        "docs/chapters/19-testing-quality-and-learning/index.md"
+      ],
+      "has_example": true,
+      "word_count": 133
+    },
+    {
+      "id": "faq-088",
+      "category": "Best Practice Questions",
+      "question": "How should I handle sound in a classroom?",
+      "answer": "Assume your sound is never private. Keep it off until a reader asks, caption every clip, and make each one understandable silently.\n\n| Setting | Suggested use |\n|---|---|\n| Whole class, teacher's screen | The teacher presses Play once for everyone |\n| Silent reading or individual work | Sound off with captions, or headphones if allowed |\n| Computer lab | Headphones, with sound started by a click |\n| Small groups | One device per group at low volume, or captions only |\n| Home study | The reader's choice, including auto-play |\n\nHeadphones help but do not solve the problem. Some schools forbid them, some students lack them, and a web page cannot reliably tell whether they are plugged in. Noise can be especially disruptive for some groups of children. See [Chapter 17](chapters/17-reader-choice-accessibility/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Captions"
+      ],
+      "keywords": [
+        "handle",
+        "sound",
+        "classroom"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": false,
+      "word_count": 137
+    },
+    {
+      "id": "faq-089",
+      "category": "Best Practice Questions",
+      "question": "How do I respect consent and disclosure when using AI voices?",
+      "answer": "Never clone a real person's voice without their clear permission, covering the intended use, how long it lasts, whether new lines may be made, how to withdraw, and any credit or payment. An original designed voice avoids imitating anyone.\n\nTell your audience the speech is AI-generated, in plain words where they will notice. Leave audio watermarks in place; they help software detect synthetic sound, while disclosure helps people. Check the terms of each model and service, because code, weights, and voices can be licensed differently.\n\n**Example:** A line under the Play button reading \"Voice generated with AI\" costs a few words. Borrowing a colleague's voice \"just for the demo\" needs their written agreement first, however cute the mouth is. See [Chapter 13](chapters/13-a-voice-for-each-mascot/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "hard",
+      "concepts": [
+        "Audio Watermarks"
+      ],
+      "keywords": [
+        "respect",
+        "consent",
+        "disclosure",
+        "using",
+        "ai",
+        "voices"
+      ],
+      "source_links": [
+        "docs/chapters/13-a-voice-for-each-mascot/index.md"
+      ],
+      "has_example": true,
+      "word_count": 122
+    },
+    {
+      "id": "faq-090",
+      "category": "Best Practice Questions",
+      "question": "How do I review a clip before releasing it?",
+      "answer": "Run the same short check every time, so that you catch problems rather than admiring your work.\n\n1. Watch at full speed with sound: does it feel like one act?\n2. Watch muted: does every gesture still mean something, and do captions tell the story?\n3. Step through frame by frame: do lips close on *M*, *B*, and *P*?\n4. Check size against the budget\n5. Operate it with the keyboard only and with a screen reader\n6. Confirm that nothing moves or sounds until requested\n\nLet automated tests guard the parts a machine can judge, such as silence on page load and file size.\n\n**Example:** After writing a test, break the player on purpose. A test that still passes is a cardboard cutout of a guard. See [Chapter 19](chapters/19-testing-quality-and-learning/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Frames",
+        "Gestures",
+        "Captions"
+      ],
+      "keywords": [
+        "review",
+        "clip",
+        "releasing"
+      ],
+      "source_links": [
+        "docs/chapters/19-testing-quality-and-learning/index.md"
+      ],
+      "has_example": true,
+      "word_count": 130
+    },
+    {
+      "id": "faq-091",
+      "category": "Best Practice Questions",
+      "question": "How can I test whether my mascot helps students learn?",
+      "answer": "Compare groups who differ in one planned way. A useful design has three: a still picture, a still picture with voice, and an animated character with voice, all using the same lesson. That separates the effect of the voice from the effect of the movement. Assign learners at random, write the plan first, and measure both retention and transfer.\n\nBe realistic about size. A rough rule is 16 divided by the effect size squared learners per group: about 64 for a medium effect of 0.5, and 400 for a small effect of 0.2.\n\n**Example:** With 30 students you cannot settle a small gain, but think-aloud testing can reveal that nobody noticed the Play button. Collect as little student data as possible and get the required approval and permission. See [Chapter 19](chapters/19-testing-quality-and-learning/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Retention and Transfer",
+        "Effect Size",
+        "Think-Aloud Testing"
+      ],
+      "keywords": [
+        "test",
+        "whether",
+        "helps",
+        "students",
+        "learn"
+      ],
+      "source_links": [
+        "docs/chapters/19-testing-quality-and-learning/index.md"
+      ],
+      "has_example": true,
+      "word_count": 131
+    },
+    {
+      "id": "faq-092",
+      "category": "Best Practice Questions",
+      "question": "How do I rebuild clips without redoing everything?",
+      "answer": "Keep a batch manifest, an editable list of every clip and its settings, separate from the build script. For each clip, compute a fingerprint (a hash) of everything that affects the sound: the text, voice, model, and settings. Name the saved audio after it. If a file with that name exists, reuse it; otherwise generate it.\n\nKeep the source files in Git, and keep large outputs such as videos and voice caches out, backed up elsewhere.\n\n**Example:** You fix one typo in one of 60 lines. That line gets a new fingerprint, so only it is regenerated and realigned, and the other 59 are reused. This matters because a speech model may give a slightly different performance on each run. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "hard",
+      "concepts": [
+        "Build Scripts",
+        "Batch Manifests"
+      ],
+      "keywords": [
+        "rebuild",
+        "clips",
+        "without",
+        "redoing",
+        "everything"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 123
+    },
+    {
+      "id": "faq-093",
+      "category": "Best Practice Questions",
+      "question": "How do I plan a thirty-second promo?",
+      "answer": "Give the promo one job: making the viewer want to try one thing. Write a thirty-second script of at most about 75 words, preferably 60 to 70. Put an opening hook in the first two or three seconds, then build promo storyboards, one row per scene with the line, picture, and on-screen text.\n\nDesign for a muted phone. Use burned-in captions, keep important items inside safe layout areas, and plan both portrait and landscape formats. Add background music with music ducking under speech, and mix toward online loudness targets.\n\n**Example:** A mascot-narrated promo opens with the character's arm sweeping a diagram into view, not with a title card. Finish with a clear video title and description before video publishing. See [Chapter 18](chapters/18-rendering-promotional-videos/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Loudness",
+        "Captions",
+        "Promo Storyboards",
+        "Thirty-Second Script",
+        "Opening Hook",
+        "Portrait and Landscape Formats"
+      ],
+      "keywords": [
+        "plan",
+        "thirty",
+        "second",
+        "promo"
+      ],
+      "source_links": [
+        "docs/chapters/18-rendering-promotional-videos/index.md"
+      ],
+      "has_example": true,
+      "word_count": 122
+    },
+    {
+      "id": "faq-094",
+      "category": "Best Practice Questions",
+      "question": "How can I decide whether a particular moment should be animated at all?",
+      "answer": "Start from learning goals: say what the reader should be able to do afterward. Then ask the \"when to animate\" decision questions, beginning with the still mascot and making motion and voice earn their place. Consider cognitive load, audience fit, and the book's mascot placement rules.\n\nWatch for the seductive details effect, where interesting but irrelevant material lowers learning, and the novelty effect, where early excitement fades. The coherence principle says to cut what does not serve the goal, and the segmenting principle favors short, learner-paced pieces.\n\n**Example:** \"After this clip, the reader can find the pivot on an arm\" justifies a pointing clip. \"After this clip, the reader has seen a dance\" does not. Voice-only narration may be the better middle choice. See [Chapter 2](chapters/02-learning-research/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "medium",
+      "concepts": [
+        "Learning Goals",
+        "Cognitive Load",
+        "Coherence Principle",
+        "Seductive Details Effect",
+        "Voice-Only Narration",
+        "Segmenting Principle"
+      ],
+      "keywords": [
+        "decide",
+        "whether",
+        "particular",
+        "moment",
+        "animated",
+        "all"
+      ],
+      "source_links": [
+        "docs/chapters/02-learning-research/index.md"
+      ],
+      "has_example": true,
+      "word_count": 126
+    },
+    {
+      "id": "faq-095",
+      "category": "Best Practice Questions",
+      "question": "What should I check for accessibility before publishing?",
+      "answer": "Digital accessibility means people with disabilities can use what you made. Check keyboard access with Tab and Space, and screen reader support through clearly named controls. Provide clip transcripts and captions, honor the reduced motion preference, and keep separate motion and sound settings. WCAG Audio Control and WCAG Pause Stop Hide set minimum requirements.\n\nApply the text completeness rule: the page teaches everything needed without the clip. Read-aloud support can help readers who choose it.\n\n**Example:** Make three passes over a page: one with no mouse, one with no sound, and one with a screen reader and your eyes closed. The book puts this at about fifteen minutes, and it finds most of what is wrong. See [Chapter 17](chapters/17-reader-choice-accessibility/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Digital Accessibility",
+        "Captions",
+        "Read-Aloud Support",
+        "Separate Motion and Sound",
+        "WCAG Audio Control",
+        "WCAG Pause Stop Hide"
+      ],
+      "keywords": [
+        "check",
+        "accessibility",
+        "publishing"
+      ],
+      "source_links": [
+        "docs/chapters/17-reader-choice-accessibility/index.md"
+      ],
+      "has_example": true,
+      "word_count": 119
+    },
+    {
+      "id": "faq-096",
+      "category": "Best Practice Questions",
+      "question": "What should I keep so a mascot can be rebuilt later?",
+      "answer": "Keep a mascot source package: one folder with the artwork, rig, voice sample, prompts, and credits. Put source files under Git version control, and list large files outside Git in `.gitignore` while backing them up elsewhere. Build scripts turn sources into finished files, batch manifests list what to produce, and text hashing lets you regenerate changed clips only.\n\nRecord model names, versions, and terms. A hosted service can change or close, but your book carries on.\n\n**Example:** A year later you want a new warning clip in the same voice. With the saved sample, settings, and manifest, it takes one new line. Without them, your mascot may return sounding like a different clapperboard. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Build Scripts",
+        "Git Version Control",
+        "Batch Manifests",
+        "Text Hashing",
+        "Regenerate Changed Clips",
+        "Large Files Outside Git"
+      ],
+      "keywords": [
+        "keep",
+        "so",
+        "rebuilt",
+        "later"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 116
+    },
+    {
+      "id": "faq-097",
+      "category": "Advanced Topic Questions",
+      "question": "How would I design one player that runs a whole cast of mascots?",
+      "answer": "Separate what is shared from what belongs to a character. The player handles audio, time, captions, controls, and preferences. Each mascot supplies artwork, a rig data file, poses, mouth shapes, a gesture map, and a voice sample. They agree on naming conventions, a rig data format, a clip timing format, and a small versioned message protocol.\n\nA manifest then lists every clip with its character, so one build serves the whole cast.\n\n**Example:** A new beaver mascot joins. You add its source package, including a mouth set adapted for buck teeth and a gesture library suited to its personality, and add its lines to the manifest. The player code does not change. If you find yourself writing `if (mascot === 'beaver')` in it, the difference probably belongs in the rig data. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Timing",
+        "Gestures",
+        "Mouth Shapes",
+        "Captions",
+        "Rig Data Format",
+        "Gesture Library"
+      ],
+      "keywords": [
+        "design",
+        "one",
+        "player",
+        "runs",
+        "whole",
+        "cast"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 134
+    },
+    {
+      "id": "faq-098",
+      "category": "Advanced Topic Questions",
+      "question": "How should I adapt lip sync to a beak, muzzle, or robot screen?",
+      "answer": "Keep the visual landmarks and change the anatomy. Viewers need to see closed for *M*, *B*, and *P*, open for wide vowels, rounded for sounds such as \"oo,\" and, where the face allows, teeth on lip for *F* and *V*. Decide what each landmark looks like on your character, then map phonemes to those drawings.\n\n**Example:** A beak cannot press lips together, but it can shut tightly. A robot screen can show a flat line, an oval, and a circle. A beaver's front teeth should stay attached to the upper jaw while the lower jaw moves, rather than sliding around like a loose drawer. A character with fewer possible shapes can still read well if closure and openness are clear. Film or generate a reference, and review it muted. See [Chapter 15](chapters/15-lip-syncing/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Lip Sync",
+        "Phonemes",
+        "Vowels"
+      ],
+      "keywords": [
+        "adapt",
+        "lip",
+        "sync",
+        "beak",
+        "muzzle",
+        "robot",
+        "screen",
+        "lip sync"
+      ],
+      "source_links": [
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 132
+    },
+    {
+      "id": "faq-099",
+      "category": "Advanced Topic Questions",
+      "question": "How do I blend several movements without them fighting each other?",
+      "answer": "Treat each source of movement as an animation layer that proposes values only for the parts it cares about: breathing for the body, blinking for the lids, speech for the mouth, gestures for the arms. Then decide conflicts by rule. **Priority** lets one source win a part outright. **Weighted blending** averages proposals in proportion to their importance, with crossfades to avoid jumps.\n\nAveraging suits bodies and arms. It is dangerous for mouths, because mixing shapes can leave the lips slightly open.\n\n**Example:** During a sentence, idle sway and a point both want the arm. The point gets higher priority and fades in over a short crossfade, while breathing continues underneath. When an *M* arrives, lip closure overrides any expression affecting the mouth for that moment. Explore the [Layer Referee](sims/layer-priority-mixer/index.md) and [Chapter 9](chapters/09-eyes-hands-body-language/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "medium",
+      "concepts": [
+        "Animation",
+        "Gestures",
+        "Weighted Blending",
+        "Animation Layers",
+        "Blinking"
+      ],
+      "keywords": [
+        "blend",
+        "several",
+        "movements",
+        "without",
+        "them",
+        "fighting",
+        "each",
+        "other"
+      ],
+      "source_links": [
+        "docs/sims/layer-priority-mixer/index.md",
+        "docs/chapters/09-eyes-hands-body-language/index.md"
+      ],
+      "has_example": true,
+      "word_count": 132
+    },
+    {
+      "id": "faq-100",
+      "category": "Advanced Topic Questions",
+      "question": "Which parts of the workflow should I hand to an AI agent, and where should a person check?",
+      "answer": "Let machines measure, convert, name, and repeat. Keep people for truth, taste, rights, and kindness. A coding agent can write rigs, players, build scripts, and tests, and can redraw parts as SVG under direction. An **agent skill** records how your project does a job so it is done the same way each time.\n\nPlace human review points where mistakes are costly or judgment is needed: after the master drawing, the traced art, the script, the chosen voice take, and before publication.\n\n**Example:** An agent that reports \"All images trimmed successfully\" has made a claim, not a demonstration. Ask for rendered output, and look at it, since an agent reading only code cannot see that an ear is missing. If you are approving without looking, the checkpoint is in the wrong place. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Master Drawing",
+        "Build Scripts",
+        "Coding Agents",
+        "Agent Skills",
+        "Human Review Points"
+      ],
+      "keywords": [
+        "parts",
+        "workflow",
+        "hand",
+        "ai",
+        "agent",
+        "person",
+        "check"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 134
+    },
+    {
+      "id": "faq-101",
+      "category": "Advanced Topic Questions",
+      "question": "How would I evaluate whether my rights cover a mascot project?",
+      "answer": "List every ingredient and check each one's terms separately: the original artwork, the traced rig, the speech model's code and weights, the voice, any hosted service, software libraries, music, and fonts.\n\nA rig is an adaptation of the artwork, so it follows the artwork's license. Give code a software license and art a creative one. Watch for noncommercial and no-derivatives conditions, copyleft obligations on distributed software, and service terms about ownership, voice reuse, and rights after cancellation.\n\n**Example:** Artwork under CC BY-NC-SA can be rigged for a free textbook with credit and shared alike, but using it to promote a paid product is a different question. Attribution names the title, author, source, and license, and says what changed. When terms are unclear, ask the owner before you build. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [],
+      "keywords": [
+        "evaluate",
+        "whether",
+        "rights",
+        "cover",
+        "project"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 131
+    },
+    {
+      "id": "faq-102",
+      "category": "Advanced Topic Questions",
+      "question": "How could I adapt this workflow to another language?",
+      "answer": "The structure carries over, but each language-dependent piece must be checked. You need a speech model and voice that support the language, an aligner or model timing with the right sounds, a pronunciation dictionary, and a phoneme-to-mouth-shape mapping that covers sounds English lacks. Fonts, caption line breaks, and script direction need attention too. Gestures and idioms may mean something different to a new audience.\n\nNote that Chatterbox Turbo speaks only English. A related multilingual Chatterbox model covers more than 20 languages, and the Montreal Forced Aligner offers models for many.\n\n**Example:** To create one clip in two languages, keep the same rig and gesture library, then generate a separate script, recording, and timing file for each. Do not reuse the English times. Ask a fluent speaker to review pronunciation and mouth shapes before release. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Phonemes",
+        "Timing",
+        "Gestures",
+        "Mouth Shapes",
+        "Captions",
+        "Gesture Library"
+      ],
+      "keywords": [
+        "could",
+        "adapt",
+        "workflow",
+        "another",
+        "language"
+      ],
+      "source_links": [
+        "docs/chapters/14-timing-speech-and-gestures/index.md"
+      ],
+      "has_example": true,
+      "word_count": 137
+    },
+    {
+      "id": "faq-103",
+      "category": "Advanced Topic Questions",
+      "question": "How do the common software and content licenses differ for a mascot package?",
+      "answer": "Artwork and code licensing usually needs two kinds of terms. Open-source licenses let others use, change, and share software. Permissive licenses ask little beyond keeping the notice, while copyleft licenses require distributed derived versions to stay under the same terms. Creative Commons licenses suit artwork, with artist attribution and optional conditions such as noncommercial or share-alike.\n\nSome tools are free but proprietary software, and AI model licenses may treat code, weights, and voices differently. AI service terms govern hosted tools.\n\n**Example:** An engine under GPL-3.0 can be fine for generating audio on your computer, but distributing the engine itself brings obligations. Read each license for your actual use, and get advice when money or doubt is involved. See [Chapter 20](chapters/20-automation-rights-capstone/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Open-Source Licenses",
+        "Free but Proprietary Software",
+        "Creative Commons Licenses",
+        "Permissive Licenses",
+        "Copyleft Licenses",
+        "Artwork and Code Licensing"
+      ],
+      "keywords": [
+        "common",
+        "software",
+        "content",
+        "licenses",
+        "differ",
+        "package"
+      ],
+      "source_links": [
+        "docs/chapters/20-automation-rights-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 120
+    },
+    {
+      "id": "faq-104",
+      "category": "Advanced Topic Questions",
+      "question": "How would I design a study of my mascot's effect on learning?",
+      "answer": "Write a mascot learning study plan before collecting anything: question, groups, measures, sample, protections, and the decision you will make from the result. Learning experiments change one thing and hold the rest equal. A three-group comparison covers still picture, still picture with voice, and animated character with voice. Use sample size planning, and measure retention and transfer.\n\nAdd mute and replay measures for what readers actually do, and think-aloud testing to learn why. Observing classroom distraction catches costs to students who are not using the clip. Protect student data privacy throughout.\n\n**Example:** If animation beats the still picture but not the voice group, the voice did the work and you can save the effort of rigging. See [Chapter 19](chapters/19-testing-quality-and-learning/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Animation",
+        "Learning Experiments",
+        "Retention and Transfer",
+        "Three-Group Comparison",
+        "Sample Size Planning",
+        "Mute and Replay Measures"
+      ],
+      "keywords": [
+        "design",
+        "study",
+        "effect",
+        "learning"
+      ],
+      "source_links": [
+        "docs/chapters/19-testing-quality-and-learning/index.md"
+      ],
+      "has_example": true,
+      "word_count": 119
+    },
+    {
+      "id": "faq-105",
+      "category": "Advanced Topic Questions",
+      "question": "How do I choose a voice model for an unusual requirement?",
+      "answer": "Work through voice model selection in order. Does a preset suffice? Is a unique voice needed? Does the language differ? Is the hardware old? Is payment justified? Weigh local and hosted models, and CPU and GPU processing, which affects speed rather than quality.\n\nFor voice and character matching, write a voice description covering pitch, pace, energy, texture, accent, and attitude. Original voice design or Seedance voice creation can produce a reference voice sample. Voice cloning then reuses it with the Chatterbox Turbo model. Commercial voice services and viseme speech services are alternatives.\n\n**Example:** An old lab computer and a simple narrator role point to the Piper speech engine. A distinctive cast points to designed voices. See [Chapter 13](chapters/13-a-voice-for-each-mascot/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Visemes",
+        "Local and Hosted Models",
+        "Voice Cloning",
+        "Chatterbox Turbo Model",
+        "CPU and GPU Processing",
+        "Voice Description"
+      ],
+      "keywords": [
+        "choose",
+        "voice",
+        "model",
+        "unusual",
+        "requirement"
+      ],
+      "source_links": [
+        "docs/chapters/13-a-voice-for-each-mascot/index.md"
+      ],
+      "has_example": true,
+      "word_count": 118
+    },
+    {
+      "id": "faq-106",
+      "category": "Advanced Topic Questions",
+      "question": "What ready-made lip sync tools could replace parts of this pipeline?",
+      "answer": "The Rhubarb Lip Sync tool turns a recording directly into timed mouth shapes A to H and X, with no separate aligner. Viseme speech services return mouth-position codes with the audio, which you then map to your drawings. Adobe Character Animator animates a layered puppet live from a microphone and webcam, but its output suits video rather than clips inside a book.\n\nFor characters you cannot trace, mouth overlay on pictures draws a moving mouth over a patch on a hybrid picture plate. Mouths for unusual faces need their own landmark drawings.\n\n**Example:** Prototype with Rhubarb in an afternoon, then review the lips on M, B, and P. If they are not reliably closed, apply your own rules or move to phoneme alignment. See [Chapter 15](chapters/15-lip-syncing/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Lip Sync",
+        "Phonemes",
+        "Visemes",
+        "Mouth Shapes",
+        "Hybrid Picture Plate",
+        "Adobe Character Animator"
+      ],
+      "keywords": [
+        "ready",
+        "made",
+        "lip",
+        "sync",
+        "tools",
+        "could",
+        "replace",
+        "parts",
+        "pipeline",
+        "lip sync"
+      ],
+      "source_links": [
+        "docs/chapters/15-lip-syncing/index.md"
+      ],
+      "has_example": true,
+      "word_count": 126
+    }
+  ]
+}

@@ -60,6 +60,9 @@ nav:
       - Course Description Assessment: learning-graph/course-description-assessment.md
       - Concept List: learning-graph/concept-list.md
       - Graph Quality Analysis: learning-graph/quality-metrics.md
+      - Glossary Quality Report: learning-graph/glossary-quality-report.md
+      - FAQ Quality Report: learning-graph/faq-quality-report.md
+      - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
       - Mascot Gallery: img/mascot/index.md
@@ -121,6 +124,8 @@ nav:
       - Which Tracing Method: sims/tracing-method-picker/index.md
       - Which Word Will Trip the Voice: sims/pronunciation-trouble-spotter/index.md
 
+  - Glossary: glossary.md
+  - FAQ: faq.md
   - References: references.md
   - License: license.md
   - Contact: contact.md
