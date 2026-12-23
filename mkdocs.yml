@@ -290,6 +290,7 @@ extra_css:
 #   - js/extra.js
 
 extra_javascript:
+  - javascripts/microsim-resize.js
   - javascripts/katex-config.js
   - https://unpkg.com/katex@0.16/dist/katex.min.js
   - https://unpkg.com/katex@0.16/dist/contrib/auto-render.min.js

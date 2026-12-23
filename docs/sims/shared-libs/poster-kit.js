@@ -25,7 +25,27 @@ function buildPoster(data) {
       <div class="nav"><span class="score"></span></div>
       <div class="note">${data.note || ''}</div>
     </div>`;
+  reportHeight();
   return $('.art');
+}
+
+// When this activity sits in an iframe, tell the page around it how tall the content is, so that nothing is cut
+// off on a narrow screen. docs/javascripts/microsim-resize.js listens and sets the height. On its own page this
+// does nothing. The page can also ask, in case its script started after the first message was sent.
+function reportHeight() {
+  if (window.parent === window) return;
+  const main = document.querySelector('main');
+  let sent = 0;
+  const send = again => {
+    const height = Math.ceil(main.getBoundingClientRect().bottom + window.scrollY);
+    if (height === sent && !again) return;
+    sent = height;
+    window.parent.postMessage({ type: 'microsim-height', height }, '*');
+  };
+  new ResizeObserver(() => send(false)).observe(main);
+  window.addEventListener('message', e => {
+    if (e.source === window.parent && e.data && e.data.type === 'microsim-height-request') send(true);
+  });
 }
 
 function setPrompt(html, eyebrow) {
