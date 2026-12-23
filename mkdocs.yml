@@ -34,26 +34,66 @@ nav:
 
   - Chapters:
       - List of Chapters: chapters/index.md
-      - 1. Meet the Talking Mascot: chapters/01-meet-the-talking-mascot/index.md
-      - "2. Learning Research: When Animation Helps": chapters/02-learning-research/index.md
-      - 3. Principles of Animation: chapters/03-principles-of-animation/index.md
-      - 4. SVG Graphics for Characters: chapters/04-svg-graphics-for-characters/index.md
-      - 5. Creating Character Art with AI: chapters/05-character-art-with-ai/index.md
-      - 6. Tracing Pictures into Vector Paths: chapters/06-tracing-pictures-to-paths/index.md
-      - 7. Rigging a Two-Dimensional Character: chapters/07-rigging-a-character/index.md
-      - 8. Browser Animation with JavaScript: chapters/08-browser-animation-javascript/index.md
-      - 9. Eyes, Hands, and Body Language: chapters/09-eyes-hands-body-language/index.md
-      - 10. The Sounds of Speech: chapters/10-sounds-of-speech/index.md
-      - 11. Digital Audio Basics: chapters/11-digital-audio-basics/index.md
-      - 12. Generating Speech with AI: chapters/12-generating-speech-with-ai/index.md
-      - 13. Giving Each Mascot Its Own Voice: chapters/13-a-voice-for-each-mascot/index.md
-      - 14. Timing Speech and Gestures: chapters/14-timing-speech-and-gestures/index.md
-      - 15. Lip Syncing: chapters/15-lip-syncing/index.md
-      - 16. Building the Clip Player: chapters/16-building-the-clip-player/index.md
-      - 17. Reader Choice and Accessibility: chapters/17-reader-choice-accessibility/index.md
-      - 18. Rendering Promotional Videos: chapters/18-rendering-promotional-videos/index.md
-      - 19. Testing Quality and Measuring Learning: chapters/19-testing-quality-and-learning/index.md
-      - 20. Automation, Rights, and the Capstone Project: chapters/20-automation-rights-capstone/index.md
+      - 1. Meet the Talking Mascot:
+          - Content: chapters/01-meet-the-talking-mascot/index.md
+          - Quiz: chapters/01-meet-the-talking-mascot/quiz.md
+      - "2. Learning Research: When Animation Helps":
+          - Content: chapters/02-learning-research/index.md
+          - Quiz: chapters/02-learning-research/quiz.md
+      - 3. Principles of Animation:
+          - Content: chapters/03-principles-of-animation/index.md
+          - Quiz: chapters/03-principles-of-animation/quiz.md
+      - 4. SVG Graphics for Characters:
+          - Content: chapters/04-svg-graphics-for-characters/index.md
+          - Quiz: chapters/04-svg-graphics-for-characters/quiz.md
+      - 5. Creating Character Art with AI:
+          - Content: chapters/05-character-art-with-ai/index.md
+          - Quiz: chapters/05-character-art-with-ai/quiz.md
+      - 6. Tracing Pictures into Vector Paths:
+          - Content: chapters/06-tracing-pictures-to-paths/index.md
+          - Quiz: chapters/06-tracing-pictures-to-paths/quiz.md
+      - 7. Rigging a Two-Dimensional Character:
+          - Content: chapters/07-rigging-a-character/index.md
+          - Quiz: chapters/07-rigging-a-character/quiz.md
+      - 8. Browser Animation with JavaScript:
+          - Content: chapters/08-browser-animation-javascript/index.md
+          - Quiz: chapters/08-browser-animation-javascript/quiz.md
+      - 9. Eyes, Hands, and Body Language:
+          - Content: chapters/09-eyes-hands-body-language/index.md
+          - Quiz: chapters/09-eyes-hands-body-language/quiz.md
+      - 10. The Sounds of Speech:
+          - Content: chapters/10-sounds-of-speech/index.md
+          - Quiz: chapters/10-sounds-of-speech/quiz.md
+      - 11. Digital Audio Basics:
+          - Content: chapters/11-digital-audio-basics/index.md
+          - Quiz: chapters/11-digital-audio-basics/quiz.md
+      - 12. Generating Speech with AI:
+          - Content: chapters/12-generating-speech-with-ai/index.md
+          - Quiz: chapters/12-generating-speech-with-ai/quiz.md
+      - 13. Giving Each Mascot Its Own Voice:
+          - Content: chapters/13-a-voice-for-each-mascot/index.md
+          - Quiz: chapters/13-a-voice-for-each-mascot/quiz.md
+      - 14. Timing Speech and Gestures:
+          - Content: chapters/14-timing-speech-and-gestures/index.md
+          - Quiz: chapters/14-timing-speech-and-gestures/quiz.md
+      - 15. Lip Syncing:
+          - Content: chapters/15-lip-syncing/index.md
+          - Quiz: chapters/15-lip-syncing/quiz.md
+      - 16. Building the Clip Player:
+          - Content: chapters/16-building-the-clip-player/index.md
+          - Quiz: chapters/16-building-the-clip-player/quiz.md
+      - 17. Reader Choice and Accessibility:
+          - Content: chapters/17-reader-choice-accessibility/index.md
+          - Quiz: chapters/17-reader-choice-accessibility/quiz.md
+      - 18. Rendering Promotional Videos:
+          - Content: chapters/18-rendering-promotional-videos/index.md
+          - Quiz: chapters/18-rendering-promotional-videos/quiz.md
+      - 19. Testing Quality and Measuring Learning:
+          - Content: chapters/19-testing-quality-and-learning/index.md
+          - Quiz: chapters/19-testing-quality-and-learning/quiz.md
+      - 20. Automation, Rights, and the Capstone Project:
+          - Content: chapters/20-automation-rights-capstone/index.md
+          - Quiz: chapters/20-automation-rights-capstone/quiz.md
 
   - Learning Graph:
       - Introduction: learning-graph/index.md
@@ -63,6 +103,7 @@ nav:
       - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - FAQ Quality Report: learning-graph/faq-quality-report.md
       - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
+      - Quiz Generation Report: learning-graph/quiz-generation-report.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
       - Mascot Gallery: img/mascot/index.md
