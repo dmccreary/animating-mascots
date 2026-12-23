@@ -149,6 +149,7 @@ extra_css:
 exclude_docs: |
   **/image-prompt*.md
   **/image-prompts*.md
+  **/character-sheet.md
   **/cover-prompt.md
   **/cover-image-prompt.md
   **/TODO.md
