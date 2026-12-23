@@ -33,7 +33,7 @@ The course description uses the 2001 Bloom taxonomy to order learning objectives
 
 ## List of Concepts
 
-We use generative AI to convert the course description into a [Concept List](./concept-list.md) of 387 concepts.
+We use generative AI to convert the course description into a [Concept List](./concept-list.md) of 396 concepts.
 Each concept is in the form of a short Title Case label with most labels under 32 characters long.
 
 ## Concept Dependency List

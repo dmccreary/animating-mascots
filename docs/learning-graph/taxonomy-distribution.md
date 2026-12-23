@@ -2,48 +2,48 @@
 
 ## Overview
 
-- **Total Concepts**: 387
+- **Total Concepts**: 396
 - **Number of Taxonomies**: 15
-- **Average Concepts per Taxonomy**: 25.8
+- **Average Concepts per Taxonomy**: 26.4
 
 ## Distribution Summary
 
 | Category | TaxonomyID | Count | Percentage | Status |
 |----------|-----------|-------|------------|--------|
-| Character Art and Tracing | ART | 34 | 8.8% | ✅ |
-| Speech Sounds and Audio | SOUND | 33 | 8.5% | ✅ |
-| Timing and Lip Sync | SYNC | 31 | 8.0% | ✅ |
-| Clip Player and Preferences | PLAY | 29 | 7.5% | ✅ |
-| Speech Generation | TTS | 28 | 7.2% | ✅ |
-| Mascots and Learning Research | TEACH | 27 | 7.0% | ✅ |
-| Animation Principles | ANIM | 27 | 7.0% | ✅ |
-| Vector Graphics | SVG | 27 | 7.0% | ✅ |
-| Browser Animation | MOVE | 24 | 6.2% | ✅ |
-| Foundation Concepts | FOUND | 22 | 5.7% | ✅ |
-| Character Rigging | RIG | 22 | 5.7% | ✅ |
-| Expression and Gesture | PERF | 22 | 5.7% | ✅ |
-| Automation and Rights | AUTO | 22 | 5.7% | ✅ |
-| Accessibility and Evaluation | QUAL | 20 | 5.2% | ✅ |
-| Promotional Video | VID | 19 | 4.9% | ✅ |
+| Character Art and Tracing | ART | 42 | 10.6% | ✅ |
+| Speech Sounds and Audio | SOUND | 33 | 8.3% | ✅ |
+| Timing and Lip Sync | SYNC | 32 | 8.1% | ✅ |
+| Clip Player and Preferences | PLAY | 29 | 7.3% | ✅ |
+| Mascots and Learning Research | TEACH | 27 | 6.8% | ✅ |
+| Animation Principles | ANIM | 27 | 6.8% | ✅ |
+| Vector Graphics | SVG | 27 | 6.8% | ✅ |
+| Speech Generation | TTS | 27 | 6.8% | ✅ |
+| Browser Animation | MOVE | 24 | 6.1% | ✅ |
+| Expression and Gesture | PERF | 23 | 5.8% | ✅ |
+| Foundation Concepts | FOUND | 22 | 5.6% | ✅ |
+| Character Rigging | RIG | 22 | 5.6% | ✅ |
+| Automation and Rights | AUTO | 22 | 5.6% | ✅ |
+| Accessibility and Evaluation | QUAL | 20 | 5.1% | ✅ |
+| Promotional Video | VID | 19 | 4.8% | ✅ |
 
 ## Visual Distribution
 
 ```
-Character Art and Tracing ████  34 (  8.8%)
-Speech Sounds and Audio   ████  33 (  8.5%)
-Timing and Lip Sync       ████  31 (  8.0%)
-Clip Player and Preferenc ███  29 (  7.5%)
-Speech Generation         ███  28 (  7.2%)
-Mascots and Learning Rese ███  27 (  7.0%)
-Animation Principles      ███  27 (  7.0%)
-Vector Graphics           ███  27 (  7.0%)
-Browser Animation         ███  24 (  6.2%)
-Foundation Concepts       ██  22 (  5.7%)
-Character Rigging         ██  22 (  5.7%)
-Expression and Gesture    ██  22 (  5.7%)
-Automation and Rights     ██  22 (  5.7%)
-Accessibility and Evaluat ██  20 (  5.2%)
-Promotional Video         ██  19 (  4.9%)
+Character Art and Tracing █████  42 ( 10.6%)
+Speech Sounds and Audio   ████  33 (  8.3%)
+Timing and Lip Sync       ████  32 (  8.1%)
+Clip Player and Preferenc ███  29 (  7.3%)
+Mascots and Learning Rese ███  27 (  6.8%)
+Animation Principles      ███  27 (  6.8%)
+Vector Graphics           ███  27 (  6.8%)
+Speech Generation         ███  27 (  6.8%)
+Browser Animation         ███  24 (  6.1%)
+Expression and Gesture    ██  23 (  5.8%)
+Foundation Concepts       ██  22 (  5.6%)
+Character Rigging         ██  22 (  5.6%)
+Automation and Rights     ██  22 (  5.6%)
+Accessibility and Evaluat ██  20 (  5.1%)
+Promotional Video         ██  19 (  4.8%)
 ```
 
 ## Balance Analysis
@@ -56,7 +56,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Character Art and Tracing (ART)
 
-**Count**: 34 concepts (8.8%)
+**Count**: 42 concepts (10.6%)
 
 **Concepts**:
 
@@ -75,103 +75,80 @@ All categories are under the 30% threshold. Good balance!
 - 116. Pose Registration
 - 117. Segmentation Masks
 - 118. Segment Anything Model
-- *...and 19 more*
+- *...and 27 more*
 
 ### Speech Sounds and Audio (SOUND)
 
-**Count**: 33 concepts (8.5%)
+**Count**: 33 concepts (8.3%)
 
 **Concepts**:
 
-- 206. Spoken Language Sounds
-- 207. Graphemes
-- 208. Phonemes
-- 209. Vowels
-- 210. Consonants
-- 211. Bilabial Consonants
-- 212. Diphthongs
-- 213. Syllables
-- 214. Word Stress
-- 215. Coarticulation
-- 216. International Phonetic Alphabet
-- 217. ARPAbet Labels
-- 218. Pronunciation Dictionaries
-- 219. Grapheme-to-Phoneme Conversion
-- 220. Difficult Pronunciations
+- 215. Spoken Language Sounds
+- 216. Graphemes
+- 217. Phonemes
+- 218. Vowels
+- 219. Consonants
+- 220. Bilabial Consonants
+- 221. Diphthongs
+- 222. Syllables
+- 223. Word Stress
+- 224. Coarticulation
+- 225. International Phonetic Alphabet
+- 226. ARPAbet Labels
+- 227. Pronunciation Dictionaries
+- 228. Grapheme-to-Phoneme Conversion
+- 229. Difficult Pronunciations
 - *...and 18 more*
 
 ### Timing and Lip Sync (SYNC)
 
-**Count**: 31 concepts (8.0%)
+**Count**: 32 concepts (8.1%)
 
 **Concepts**:
 
-- 267. Word Timestamps
-- 268. Phoneme Timestamps
-- 269. Model-Reported Times
-- 270. Acoustic Models
-- 271. Forced Alignment
-- 272. PocketSphinx Aligner
-- 273. Montreal Forced Aligner
-- 274. Speech Recognition Timing
-- 275. Spelling-Based Timing
-- 276. Alignment Accuracy
-- 277. Clip Timing Format
-- 278. Lip Sync
-- 279. Visemes
-- 280. Phoneme-to-Viseme Mapping
-- 281. Mouth Shapes
-- *...and 16 more*
+- 275. Word Timestamps
+- 276. Phoneme Timestamps
+- 277. Model-Reported Times
+- 278. Acoustic Models
+- 279. Forced Alignment
+- 280. PocketSphinx Aligner
+- 281. Montreal Forced Aligner
+- 282. Speech Recognition Timing
+- 283. Spelling-Based Timing
+- 284. Alignment Accuracy
+- 285. Clip Timing Format
+- 286. Lip Sync
+- 287. Visemes
+- 288. Phoneme-to-Viseme Mapping
+- 289. Mouth Shapes
+- *...and 17 more*
 
 ### Clip Player and Preferences (PLAY)
 
-**Count**: 29 concepts (7.5%)
+**Count**: 29 concepts (7.3%)
 
 **Concepts**:
 
-- 298. HTML Audio Element
-- 299. Web Audio API
-- 300. Audio Clock Synchronization
-- 301. Clip Player
-- 302. Playback Controls
-- 303. Captions
-- 304. Iframe Embedding
-- 305. Iframe Sandboxing
-- 306. Window Messaging
-- 307. Mascot Message Protocol
-- 308. Player and Rig Separation
-- 309. Self-Contained Clip Files
-- 310. Lazy Loading
-- 311. Browser Caching
-- 312. Textbook Page Embedding
+- 307. HTML Audio Element
+- 308. Web Audio API
+- 309. Audio Clock Synchronization
+- 310. Clip Player
+- 311. Playback Controls
+- 312. Captions
+- 313. Iframe Embedding
+- 314. Iframe Sandboxing
+- 315. Window Messaging
+- 316. Mascot Message Protocol
+- 317. Player and Rig Separation
+- 318. Self-Contained Clip Files
+- 319. Lazy Loading
+- 320. Browser Caching
+- 321. Textbook Page Embedding
 - *...and 14 more*
-
-### Speech Generation (TTS)
-
-**Count**: 28 concepts (7.2%)
-
-**Concepts**:
-
-- 239. Text-to-Speech
-- 240. Neural Speech Models
-- 241. Local and Hosted Models
-- 242. CPU and GPU Processing
-- 243. Preset Voices
-- 244. Speaking Rate
-- 245. Voice Emotion
-- 246. Pronunciation Control
-- 247. Speech Markup Language
-- 248. Writing for the Ear
-- 249. Mascot Clip Scripts
-- 250. Voice and Character Matching
-- 251. Voice Description
-- 252. Voice Cloning
-- 253. Reference Voice Sample
-- *...and 13 more*
 
 ### Mascots and Learning Research (TEACH)
 
-**Count**: 27 concepts (7.0%)
+**Count**: 27 concepts (6.8%)
 
 **Concepts**:
 
@@ -194,7 +171,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Animation Principles (ANIM)
 
-**Count**: 27 concepts (7.0%)
+**Count**: 27 concepts (6.8%)
 
 **Concepts**:
 
@@ -217,7 +194,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Vector Graphics (SVG)
 
-**Count**: 27 concepts (7.0%)
+**Count**: 27 concepts (6.8%)
 
 **Concepts**:
 
@@ -238,32 +215,78 @@ All categories are under the 30% threshold. Good balance!
 - 91. Gradients
 - *...and 12 more*
 
-### Browser Animation (MOVE)
+### Speech Generation (TTS)
 
-**Count**: 24 concepts (6.2%)
+**Count**: 27 concepts (6.8%)
 
 **Concepts**:
 
-- 160. Animation Loop
-- 161. RequestAnimationFrame
-- 162. Elapsed Time
-- 163. Frame Independence
-- 164. Linear Interpolation
-- 165. Easing Functions
-- 166. CSS Keyframe Animation
-- 167. CSS Transitions
-- 168. Web Animations API
-- 169. Spring Motion
-- 170. Path Morphing
-- 171. Transform Animation
-- 172. Time-Based Drawing
-- 173. Animation Timeline
-- 174. Motion Blending
+- 248. Text-to-Speech
+- 249. Neural Speech Models
+- 250. Local and Hosted Models
+- 251. CPU and GPU Processing
+- 252. Preset Voices
+- 253. Speaking Rate
+- 254. Voice Emotion
+- 255. Pronunciation Control
+- 256. Speech Markup Language
+- 257. Writing for the Ear
+- 258. Mascot Clip Scripts
+- 259. Voice and Character Matching
+- 260. Voice Description
+- 261. Voice Cloning
+- 262. Reference Voice Sample
+- *...and 12 more*
+
+### Browser Animation (MOVE)
+
+**Count**: 24 concepts (6.1%)
+
+**Concepts**:
+
+- 168. Animation Loop
+- 169. RequestAnimationFrame
+- 170. Elapsed Time
+- 171. Frame Independence
+- 172. Linear Interpolation
+- 173. Easing Functions
+- 174. CSS Keyframe Animation
+- 175. CSS Transitions
+- 176. Web Animations API
+- 177. Spring Motion
+- 178. Path Morphing
+- 179. Transform Animation
+- 180. Time-Based Drawing
+- 181. Animation Timeline
+- 182. Motion Blending
 - *...and 9 more*
+
+### Expression and Gesture (PERF)
+
+**Count**: 23 concepts (5.8%)
+
+**Concepts**:
+
+- 192. Eye Rig
+- 193. Eyelid Shapes
+- 194. Blinking
+- 195. Blink Timing
+- 196. Gaze Direction
+- 197. Gaze as Attention Cue
+- 198. Eyebrow Expression
+- 199. Breathing Motion
+- 200. Head Tilt
+- 201. Stress Nods
+- 202. Hand Shapes
+- 203. Arm Movement
+- 204. Gestures
+- 205. Gesture Frame Tracing
+- 206. Pointing Gestures
+- *...and 8 more*
 
 ### Foundation Concepts (FOUND)
 
-**Count**: 22 concepts (5.7%)
+**Count**: 22 concepts (5.6%)
 
 **Concepts**:
 
@@ -286,122 +309,99 @@ All categories are under the 30% threshold. Good balance!
 
 ### Character Rigging (RIG)
 
-**Count**: 22 concepts (5.7%)
+**Count**: 22 concepts (5.6%)
 
 **Concepts**:
 
-- 138. Character Rig
-- 139. Rest Pose
-- 140. Body Part Separation
-- 141. Part Hierarchy
-- 142. Parent-Child Transforms
-- 143. Pivot Points
-- 144. Joints
-- 145. Hidden Joint Overlap
-- 146. Rig Draw Order
-- 147. Forward Kinematics
-- 148. Inverse Kinematics
-- 149. Shape-Based Deformation
-- 150. Bone-Based Deformation
-- 151. Matching Path Points
-- 152. Pose Deltas
-- *...and 7 more*
-
-### Expression and Gesture (PERF)
-
-**Count**: 22 concepts (5.7%)
-
-**Concepts**:
-
-- 184. Eye Rig
-- 185. Eyelid Shapes
-- 186. Blinking
-- 187. Blink Timing
-- 188. Gaze Direction
-- 189. Gaze as Attention Cue
-- 190. Eyebrow Expression
-- 191. Breathing Motion
-- 192. Head Tilt
-- 193. Stress Nods
-- 194. Hand Shapes
-- 195. Arm Movement
-- 196. Gestures
-- 197. Pointing Gestures
-- 198. Gesture Library
+- 146. Character Rig
+- 147. Rest Pose
+- 148. Body Part Separation
+- 149. Part Hierarchy
+- 150. Parent-Child Transforms
+- 151. Pivot Points
+- 152. Joints
+- 153. Hidden Joint Overlap
+- 154. Rig Draw Order
+- 155. Forward Kinematics
+- 156. Inverse Kinematics
+- 157. Shape-Based Deformation
+- 158. Bone-Based Deformation
+- 159. Matching Path Points
+- 160. Pose Deltas
 - *...and 7 more*
 
 ### Automation and Rights (AUTO)
 
-**Count**: 22 concepts (5.7%)
+**Count**: 22 concepts (5.6%)
 
 **Concepts**:
 
-- 366. Open-Source Licenses
-- 367. Permissive Licenses
-- 368. Copyleft Licenses
-- 369. Free but Proprietary Software
-- 370. Creative Commons Licenses
-- 371. Artwork and Code Licensing
-- 372. AI Model Licenses
-- 373. AI Service Terms
-- 374. Artist Attribution
-- 375. Tool Selection Questions
-- 376. Coding Agents
-- 377. Agent Skills
-- 378. Human Review Points
-- 379. Build Scripts
-- 380. Batch Manifests
+- 375. Open-Source Licenses
+- 376. Permissive Licenses
+- 377. Copyleft Licenses
+- 378. Free but Proprietary Software
+- 379. Creative Commons Licenses
+- 380. Artwork and Code Licensing
+- 381. AI Model Licenses
+- 382. AI Service Terms
+- 383. Artist Attribution
+- 384. Tool Selection Questions
+- 385. Coding Agents
+- 386. Agent Skills
+- 387. Human Review Points
+- 388. Build Scripts
+- 389. Batch Manifests
 - *...and 7 more*
 
 ### Accessibility and Evaluation (QUAL)
 
-**Count**: 20 concepts (5.2%)
+**Count**: 20 concepts (5.1%)
 
 **Concepts**:
 
-- 346. Digital Accessibility
-- 347. WCAG Audio Control
-- 348. WCAG Pause Stop Hide
-- 349. Reduced Motion Preference
-- 350. Keyboard Access
-- 351. Screen Reader Support
-- 352. Clip Transcripts
-- 353. Text Completeness Rule
-- 354. Lip Sync Review
-- 355. Contact Sheets
-- 356. File Size Budgets
-- 357. Automated Player Tests
-- 358. Learning Experiments
-- 359. Three-Group Comparison
-- 360. Sample Size Planning
+- 355. Digital Accessibility
+- 356. WCAG Audio Control
+- 357. WCAG Pause Stop Hide
+- 358. Reduced Motion Preference
+- 359. Keyboard Access
+- 360. Screen Reader Support
+- 361. Clip Transcripts
+- 362. Text Completeness Rule
+- 363. Lip Sync Review
+- 364. Contact Sheets
+- 365. File Size Budgets
+- 366. Automated Player Tests
+- 367. Learning Experiments
+- 368. Three-Group Comparison
+- 369. Sample Size Planning
 - *...and 5 more*
 
 ### Promotional Video (VID)
 
-**Count**: 19 concepts (4.9%)
+**Count**: 19 concepts (4.8%)
 
 **Concepts**:
 
-- 327. Promotional Videos
-- 328. Promo Storyboards
-- 329. Thirty-Second Script
-- 330. Opening Hook
-- 331. Portrait and Landscape Formats
-- 332. Safe Layout Areas
-- 333. Headless Browser
-- 334. Deterministic Rendering
-- 335. Frame-by-Frame Capture
-- 336. Burned-In Captions
-- 337. Background Music
-- 338. Music Ducking
-- 339. Online Loudness Targets
-- 340. Video Codecs
-- 341. Video Containers
+- 336. Promotional Videos
+- 337. Promo Storyboards
+- 338. Thirty-Second Script
+- 339. Opening Hook
+- 340. Portrait and Landscape Formats
+- 341. Safe Layout Areas
+- 342. Headless Browser
+- 343. Deterministic Rendering
+- 344. Frame-by-Frame Capture
+- 345. Burned-In Captions
+- 346. Background Music
+- 347. Music Ducking
+- 348. Online Loudness Targets
+- 349. Video Codecs
+- 350. Video Containers
 - *...and 4 more*
 
 ## Recommendations
 
-- ✅ **Excellent balance**: Categories are evenly distributed (spread: 3.9%)
+- ✅ **Excellent balance**: Categories are evenly distributed (spread: 5.8%)
 - ✅ **MISC category minimal**: Good categorization specificity
 
 ### Educational Use Recommendations

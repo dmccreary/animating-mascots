@@ -34,8 +34,26 @@ nav:
 
   - Chapters:
       - List of Chapters: chapters/index.md
-      # Add chapter entries here as content is generated, e.g.:
-      # - 1. Introduction: chapters/01-introduction/index.md
+      - 1. Meet the Talking Mascot: chapters/01-meet-the-talking-mascot/index.md
+      - "2. Learning Research: When Animation Helps": chapters/02-learning-research/index.md
+      - 3. Principles of Animation: chapters/03-principles-of-animation/index.md
+      - 4. SVG Graphics for Characters: chapters/04-svg-graphics-for-characters/index.md
+      - 5. Creating Character Art with AI: chapters/05-character-art-with-ai/index.md
+      - 6. Tracing Pictures into Vector Paths: chapters/06-tracing-pictures-to-paths/index.md
+      - 7. Rigging a Two-Dimensional Character: chapters/07-rigging-a-character/index.md
+      - 8. Browser Animation with JavaScript: chapters/08-browser-animation-javascript/index.md
+      - 9. Eyes, Hands, and Body Language: chapters/09-eyes-hands-body-language/index.md
+      - 10. The Sounds of Speech: chapters/10-sounds-of-speech/index.md
+      - 11. Digital Audio Basics: chapters/11-digital-audio-basics/index.md
+      - 12. Generating Speech with AI: chapters/12-generating-speech-with-ai/index.md
+      - 13. Giving Each Mascot Its Own Voice: chapters/13-a-voice-for-each-mascot/index.md
+      - 14. Timing Speech and Gestures: chapters/14-timing-speech-and-gestures/index.md
+      - 15. Lip Syncing: chapters/15-lip-syncing/index.md
+      - 16. Building the Clip Player: chapters/16-building-the-clip-player/index.md
+      - 17. Reader Choice and Accessibility: chapters/17-reader-choice-accessibility/index.md
+      - 18. Rendering Promotional Videos: chapters/18-rendering-promotional-videos/index.md
+      - 19. Testing Quality and Measuring Learning: chapters/19-testing-quality-and-learning/index.md
+      - 20. Automation, Rights, and the Capstone Project: chapters/20-automation-rights-capstone/index.md
 
   - Learning Graph:
       - Introduction: learning-graph/index.md

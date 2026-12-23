@@ -25,7 +25,7 @@ rather than an independent review.
 | Learning outcomes header | 5 | 5 | Present |
 | Remember | 10 | 10 | 9 outcomes |
 | Understand | 10 | 10 | 11 outcomes |
-| Apply | 10 | 10 | 12 outcomes |
+| Apply | 10 | 10 | 15 outcomes |
 | Analyze | 10 | 10 | 7 outcomes |
 | Evaluate | 10 | 10 | 9 outcomes |
 | Create | 10 | 10 | 9 outcomes, plus a capstone with alternatives |

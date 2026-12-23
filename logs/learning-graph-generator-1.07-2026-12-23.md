@@ -36,3 +36,12 @@
 
 - The author has not yet reviewed the concept list. The skill normally pauses for this review before
   dependencies are written; the author asked to go straight to the learning graph.
+
+## Update later the same day
+
+- Added the steps in Yaniv Ben-Ami's guide "How Bounce and Bailey were made" that the first graph missed:
+  Mascot Reference Clip, Reference Clip Prompt, Video Frame Extraction, Image Upscaling, Trazor Tool,
+  Camera Lucida Tracing, Agent-Drawn Vector Shapes, Gesture Frame Tracing, and Mouth Frame Selection.
+- Moved Image-to-Video Generation from Speech Generation to Character Art and Tracing.
+- The graph now has 396 concepts and 733 dependencies. The longest path is 25 concepts. ConceptIDs above
+  121 changed, because the new concepts were added next to related ones.

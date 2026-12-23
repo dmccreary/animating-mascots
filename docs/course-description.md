@@ -238,21 +238,52 @@ therefore never assume that its sound is private, and every clip must make sense
 The course follows one pipeline from start to finish:
 
 1. **Prepare** the seven mascot poses and choose the best one as the master drawing.
-2. **Separate** the character into parts: body, eyes, eyelids, mouth, arms, and hands.
-3. **Vectorize** the parts into clean, named SVG layers.
-4. **Rig** the parts so that each one can move around the right pivot point.
-5. **Draw** a small set of mouth shapes and gesture poses.
-6. **Write** a short script for the mascot to say.
-7. **Synthesize** the voice with a text-to-speech model, such as Chatterbox Turbo for a cloned
+2. **Generate** one short reference clip of the master drawing speaking. It supplies the voice, the
+   mouth shapes, and the gestures.
+3. **Separate** the character into parts: body, eyes, eyelids, mouth, arms, and hands.
+4. **Vectorize** the parts into clean, named SVG layers. Enlarge a small drawing, trace a rough
+   outline, then redraw each part over the original.
+5. **Rig** the parts so that each one can move around the right pivot point.
+6. **Draw** a small set of mouth shapes and gesture poses, each traced from a chosen frame of the
+   reference clip.
+7. **Write** a short script for the mascot to say.
+8. **Synthesize** the voice with a text-to-speech model, such as Chatterbox Turbo for a cloned
    character voice or Kokoro for a preset voice.
-8. **Align** the recording to get the start and end time of each word and sound.
-9. **Animate** the mouth, eyes, and hands in the browser from that timeline.
-10. **Embed** the clip in a textbook page, or **render** it to video for promotion.
-11. **Check** quality, accessibility, file size, and whether it helps learners.
+9. **Align** the recording to get the start and end time of each word and sound.
+10. **Animate** the mouth, eyes, and hands in the browser from that timeline.
+11. **Embed** the clip in a textbook page, or **render** it to video for promotion.
+12. **Check** quality, accessibility, file size, and whether it helps learners.
+
+Step 2 uses a paid service once per mascot, and it is optional. Without it, choose a preset voice and
+draw the mouth shapes from a standard mouth chart.
 
 The voice and its times are produced once, when the book is built. The published page needs no
 application server, no API key, and no paid service. It is a set of ordinary static files, so it can
 be hosted on a school or district web server, GitHub Pages, or any other static web host.
+
+### One Reference Clip, Three Uses
+
+The reference clip is made **before** any tracing, because later steps draw on it. Yaniv Ben-Ami made one
+10-second clip each for Bounce and Bailey, and used it for three things:
+
+| Use | What is taken from the clip | Where it goes |
+|---|---|---|
+| **Voice** | A short sample of the soundtrack | The reference sample for Chatterbox Turbo |
+| **Mouth shapes** | One frame for each mouth shape | Traced to make the mouth drawings |
+| **Gestures** | Key frames of a hand moving, a jump, or a smile | Traced to make the gesture poses |
+
+The clip is study material only. The finished character contains no video.
+
+**Writing the prompt.** Start from the master drawing, and describe the character, the scene, the mood,
+and the exact line to say. Yaniv's prompts also include instructions that make the clip easier to use:
+
+- "He speaks the whole time" gives more speech for the voice sample and more mouth shapes to choose from.
+- "No music" keeps the voice sample clean.
+- "Exactly the drawing's style" keeps the frames close to the original art.
+- "His hands are empty" and "He stays in the same place" keep the frames easy to compare and trace.
+
+Choose a line that includes many different sounds, with *M*, *B*, or *P* for closed lips and *F* or *V* for
+teeth on the lip, so that every mouth shape appears in the clip.
 
 ### Three Levels of Animation
 
@@ -307,15 +338,31 @@ How to get art that can be animated. Topics include text-to-image and image-to-i
 character reference sheets, keeping a character consistent across poses, writing prompts for flat
 color and clear outlines, separated limbs, transparent backgrounds, removing leftover edge color,
 trimming, registration (lining up poses), segmentation masks, and inpainting the area behind a moved
-part. It also covers common AI drawing errors and a checklist for "animation-ready" art.
+part. It also covers common AI drawing errors and a checklist for "animation-ready" art. Students then
+turn the master drawing into one short reference clip with an image-to-video model, write its prompt,
+and pull out the still frames that later chapters trace.
 
 ### 5. Converting Raster Poses to SVG
 
 How automatic tracing works and why its output usually needs repair. Topics include color
 quantization, edge detection, curve fitting, corner detection, stacked and cutout layering, seams,
-speckle removal, path simplification, decimal precision, and SVG optimization. We compare three
-methods (automatic tracing, AI-generated SVG, and guided hand tracing) on accuracy, file size, and
-how easily the result can be rigged.
+speckle removal, path simplification, decimal precision, and SVG optimization. We compare four
+methods (automatic tracing, AI-generated SVG, guided hand tracing, and shapes drawn by a coding agent)
+on accuracy, file size, and how easily the result can be rigged.
+
+The main method follows the one used for Bounce:
+
+1. **Enlarge** the drawing if it is small. Bounce's picture was only 416 by 336 pixels, so it was
+   enlarged eight times.
+2. **Trace** it automatically to get a rough outline.
+3. **Redraw** each part over the outline as a separate named shape. A person can do this in Inkscape, or
+   direct an AI coding agent that writes each shape point by point.
+4. **Compare** the new drawing with the original, fix each mismatch, and check again.
+
+The comparison is called the **camera lucida** method, after a device that lets an artist see a subject
+and the paper at the same time. It uses four views: the two pictures side by side, the two blended half
+and half, a split view, and the new drawing alone on a dark page. The new drawing must never hide the
+original. Every drawing uses the same named parts, so the player can move smoothly from one to another.
 
 ### 6. Rigging a Two-Dimensional Character
 
@@ -338,7 +385,8 @@ How a character shows attention and feeling. Topics include blink timing, gaze a
 movements, clipping a pupil inside an eye, eyelids and eyebrows, breathing, head tilts, nods on
 stressed words, hand shapes, pointing, and a standard gesture vocabulary. Gestures can be triggered
 by words in the script through a **gesture map**. We cover how to start a gesture slightly before
-its word, avoid overlapping gestures, and keep a character from flailing.
+its word, avoid overlapping gestures, and keep a character from flailing. Key frames from the reference
+clip show how the character moves, and each gesture pose is traced from one of them.
 
 ### 9. The Sounds of Speech
 
@@ -376,6 +424,10 @@ blending between shapes, coarticulation, and closing the mouth in silence. Two d
 First, the lips must visibly close on *M*, *B*, and *P*, even when the sound is very short. Second,
 the mouth should move slightly **before** the sound. The example characters lead by 45 to 80
 milliseconds. We also adapt mouth shapes to beaks, muzzles, and buck teeth.
+
+To draw the shapes for a new mascot, students line up the frames of the reference clip in which it makes
+each sound, choose the frame that looks best, and trace it. A person makes this choice, because the
+clearest frame is not always the one in the middle of the sound.
 
 ### 14. Building the Clip Player and Reader Preferences
 
@@ -426,6 +478,7 @@ readers should check them again before publishing.
 | Separate parts | [SAM 2](https://github.com/facebookresearch/sam2) | Makes masks for parts such as an arm or an eye | Apache-2.0 |
 | Trace | [VTracer](https://github.com/visioncortex/vtracer) | Traces full-color pictures to SVG | MIT |
 | Trace | [Potrace](https://potrace.sourceforge.net/) | Traces black-and-white shapes with smooth curves | GPL |
+| Trace | [Trazor](https://github.com/PhenX/Trazor) | Traces color pictures in the browser or on your own computer; can trace shared edges with no gaps | FSL-1.1-ALv2 (source available) |
 | Edit | [Inkscape](https://inkscape.org/) | Visual SVG editor for cleanup, layers, and mouth shapes | GPL |
 | Optimize | [SVGO](https://github.com/svg/svgo) | Shrinks SVG files; must be set to keep IDs | MIT |
 | Animate | Browser APIs | `requestAnimationFrame`, CSS, and Web Animations, with no download | Built in |
@@ -446,7 +499,9 @@ readers should check them again before publishing.
 popular animation library that is now free for commercial websites, including its shape-morphing
 plugin. It remains proprietary, and its license forbids some uses, such as building it into a
 competing no-code animation tool. Similarly, SAM 3 has downloadable weights but uses Meta's own
-license, while SAM 2 uses a standard open-source license.
+license, while SAM 2 uses a standard open-source license. Trazor publishes its source code, and its
+license allows internal use and non-commercial teaching, but not offering it to others as a competing
+commercial product. Each version changes to the open-source Apache 2.0 license after two years.
 
 ### Speaking in a Character's Own Voice: Chatterbox Turbo
 
@@ -495,32 +550,34 @@ ordinary file, and the published textbook never depends on a paid service.
 | Consistent character art | Image models from OpenAI, Google, and others | Follow a reference drawing and hold a character across poses | Extra fingers, changed details, unclear outlines |
 | Cleaner tracing | [Vectorizer.AI](https://www.vectorizer.ai/), [Recraft](https://www.recraft.ai/), Adobe Illustrator Image Trace | Smoother curves and fewer stray shapes than basic tracing | Parts are still unnamed and need rigging |
 | Natural, expressive voices | [ElevenLabs](https://elevenlabs.io/) | High-quality voices, emotion, and cloning; can return a time for each character | Gives letter times rather than sound times, so alignment is still needed; the commercial license starts with a paid plan |
-| A unique voice matched to each character | [Seedance](https://seed.bytedance.com/en/seedance2_5) (ByteDance) | Creates a short clip of your mascot speaking, with a high-quality voice that suits the drawing; the sound becomes the reference sample for voice cloning | It is a video model, so a separate speech tool must speak new lines in that voice; a one-time cost of a few dollars per mascot; check that its terms allow cloning and reuse of the voice |
+| A unique voice matched to each character | [Seedance](https://seed.bytedance.com/en/seedance2_5) (ByteDance) | Creates a short clip of your mascot speaking, with a high-quality voice that suits the drawing; the sound becomes the reference sample for voice cloning, and the frames become guides for mouth shapes and gestures | It is a video model, so a separate speech tool must speak new lines in that voice; a one-time cost of a few dollars per mascot; check that its terms allow cloning and reuse of the voice |
 | Voice with mouth shapes included | [Azure AI Speech](https://learn.microsoft.com/azure/ai-services/speech-service/how-to-speech-synthesis-viseme) | Returns 22 numbered visemes with times | Must be mapped to your own mouth drawings |
 | Voice with mouth shapes included | [Amazon Polly](https://docs.aws.amazon.com/polly/latest/dg/speechmarks.html) | Returns viseme "speech marks" as JSON | Not available for its newest generative voices |
 | Visual rigging | [Rive](https://rive.app/) | Editor with bones and state machines; small files and MIT-licensed players | Exporting without a splash screen needs a paid plan; adds a runtime download |
 | Puppet performance | Adobe Character Animator | Fast lip sync and webcam-driven motion | Produces video, so it suits promos only |
 | Motion reference | Image-to-video models such as Seedance and Veo | Shows how *your* character might gesture or talk; frames become guides for drawing poses | Large files, changing details, cost per second; use as a reference, not as the product |
-| Coding and automation | Claude Code and similar coding agents | Writes rigs, players, build scripts, and tests | Must look at rendered frames, not only at code |
+| Coding and automation | Claude Code and similar coding agents | Writes rigs, players, build scripts, and tests; can also redraw a character as named SVG shapes | Must look at rendered frames, not only at code |
 
-The example mascots show this mixed approach. Bounce's mouth shapes and Bailey's reference voice
-both came from short AI-generated video clips. Those clips were used as study material. The browser
-characters contain no video.
+The example mascots show this mixed approach. For both Bounce and Bailey, one short AI-generated clip
+supplied the voice and the mouth shapes. The clips were used as study material. The browser characters
+contain no video.
 
 **Giving each character its own voice.** Preset voices are quick, but two mascots may end up sounding
-alike. Bailey's voice shows another way:
+alike. Bounce and Bailey show another way:
 
 1. Give Seedance a written description of the mascot, including personality, age, energy, pace, and
    accent. Add the mascot's drawing so that the voice suits the character.
-2. Generate a few short clips and choose the voice that best fits the character.
+2. Generate one short clip, and listen to it. Yaniv needed only one for each mascot. Try again only if the
+   voice does not suit the character.
 3. Extract about 10 seconds of clean speech, with no music or background noise.
 4. Use that recording as the reference sample for Chatterbox Turbo.
 5. Generate every later line with Chatterbox Turbo, on your own computer.
 
 Yaniv Ben-Ami reports using Seedance **only once per mascot, at a cost of a few dollars**, to create
 an authentic voice from the mascot's description. After that, new lines cost nothing to generate, and
-the mascot keeps the same voice in every clip. Save the reference recording and the description with
-the mascot's source files, because together they define the character's voice. The prompt should describe an original voice and never imitate a real person.
+the mascot keeps the same voice in every clip. Save the reference clip, the voice sample, and the prompt
+with the mascot's source files, because together they define the character. The clip is an adaptation of the
+mascot's artwork, so it must follow the artwork's license. The prompt should describe an original voice and never imitate a real person.
 
 ### Choosing a Tool
 
@@ -592,7 +649,10 @@ After completing this course, students will be able to:
 *Carrying out or using a procedure in a given situation.*
 
 - Prepare a mascot pose by removing its background, trimming it, and separating its parts
+- Write a prompt for a reference clip, and extract its voice sample and key frames
 - Convert a raster pose to a clean SVG with named layers
+- Check a traced drawing against the original with the camera lucida method
+- Choose and trace one frame of a reference clip for each mouth shape
 - Set pivot points and rotate an arm around its shoulder and elbow
 - Animate blinks, gaze, breathing, and head tilts with JavaScript
 - Generate a voice clip with an open-source speech model on an ordinary computer
@@ -704,6 +764,8 @@ and standard web formats, the characters can be shared, repaired, and reused for
 - [book-mascot-avatars](https://github.com/yaniv256/book-mascot-avatars) by Yaniv Ben-Ami: the
   research and working code behind Bounce and Bailey, with a
   [live demo](https://realtimevoice.dev/bounce/). Code is Apache-2.0, and artwork is CC BY-NC-SA 4.0.
+- [How Bounce and Bailey were made](https://github.com/yaniv256/book-mascot-avatars/blob/main/docs/HOW-THEY-WERE-MADE.md)
+  by Yaniv Ben-Ami: a step-by-step guide with the reference clips and the full prompts.
 - [Book Mascots](https://dmccreary.github.io/book-mascots/) by Dan McCreary: a gallery of mascots
   with their standard poses.
 - [How effective are pedagogical agents for learning?](https://rex.libraries.wsu.edu/esploro/outputs/journalArticle/How-Effective-are-Pedagogical-Agents-for/99900601056901842)

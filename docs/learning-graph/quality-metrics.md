@@ -2,12 +2,12 @@
 
 ## Overview
 
-- **Total Concepts**: 387
+- **Total Concepts**: 396
 - **Foundational Concepts** (no prerequisites, other concepts depend on them): 12
 - **Terminal Nodes** (nothing depends on them, but have prerequisites): 46
 - **Orphaned Nodes** (completely disconnected, no edges): 0
-- **Concepts with Dependencies**: 375
-- **Average Dependencies per Concept**: 1.88
+- **Concepts with Dependencies**: 384
+- **Average Dependencies per Concept**: 1.91
 
 ## Graph Structure Validation
 
@@ -28,13 +28,13 @@ These concepts have no prerequisites:
 - **28**: Learning Goals
 - **50**: Animation
 - **77**: Raster Images
-- **206**: Spoken Language Sounds
-- **222**: Sound Waves
-- **366**: Open-Source Licenses
+- **215**: Spoken Language Sounds
+- **231**: Sound Waves
+- **375**: Open-Source Licenses
 
 ## Dependency Chain Analysis
 
-- **Maximum Dependency Chain Length**: 24
+- **Maximum Dependency Chain Length**: 25
 
 ### Longest Learning Path:
 
@@ -44,30 +44,31 @@ These concepts have no prerequisites:
 4. **SVG Coordinate System** (ID: 80)
 5. **SVG Basic Shapes** (ID: 82)
 6. **SVG Paths** (ID: 83)
-7. **Image Tracing** (ID: 122)
-8. **Color Quantization** (ID: 123)
-9. **Stacked and Cutout Layers** (ID: 127)
-10. **Tracing Seams** (ID: 128)
-11. **Traced SVG Cleanup** (ID: 137)
-12. **Character Rig** (ID: 138)
-13. **Body Part Separation** (ID: 140)
-14. **Part Hierarchy** (ID: 141)
-15. **Parent-Child Transforms** (ID: 142)
-16. **Pivot Points** (ID: 143)
-17. **Joints** (ID: 144)
-18. **Forward Kinematics** (ID: 147)
-19. **Arm Movement** (ID: 195)
-20. **Gestures** (ID: 196)
-21. **Gesture Library** (ID: 198)
-22. **Gesture Map** (ID: 201)
-23. **Gesture Collision Rules** (ID: 203)
-24. **Gesture Restraint** (ID: 204)
+7. **Image Tracing** (ID: 127)
+8. **Color Quantization** (ID: 128)
+9. **Stacked and Cutout Layers** (ID: 132)
+10. **Tracing Seams** (ID: 133)
+11. **Traced SVG Cleanup** (ID: 145)
+12. **Character Rig** (ID: 146)
+13. **Body Part Separation** (ID: 148)
+14. **Part Hierarchy** (ID: 149)
+15. **Parent-Child Transforms** (ID: 150)
+16. **Pivot Points** (ID: 151)
+17. **Joints** (ID: 152)
+18. **Forward Kinematics** (ID: 155)
+19. **Arm Movement** (ID: 203)
+20. **Gestures** (ID: 204)
+21. **Gesture Frame Tracing** (ID: 205)
+22. **Gesture Library** (ID: 207)
+23. **Gesture Map** (ID: 210)
+24. **Gesture Collision Rules** (ID: 212)
+25. **Gesture Restraint** (ID: 213)
 
 ## Terminal Nodes Analysis
 
 Terminal nodes are concepts that nothing else depends on but have prerequisites. They represent natural endpoints of learning paths — culminating or specialized concepts.
 
-- **Total Terminal Nodes**: 46 (11.9% of all concepts)
+- **Total Terminal Nodes**: 46 (11.6% of all concepts)
 - **Healthy Range**: 5-40% of total concepts
 
 Concepts at the end of learning paths:
@@ -78,20 +79,20 @@ Concepts at the end of learning paths:
 - **95**: SVG Symbols and Reuse
 - **99**: SVG Masks
 - **102**: SVG and Canvas Comparison
-- **126**: Corner Detection
-- **132**: Potrace Tool
-- **148**: Inverse Kinematics
-- **158**: Rive Editor
-- **159**: Adobe Character Animator
-- **167**: CSS Transitions
-- **169**: Spring Motion
-- **181**: Anime.js Library
-- **182**: GSAP Library
-- **183**: Animation Performance
-- **187**: Blink Timing
-- **189**: Gaze as Attention Cue
-- **191**: Breathing Motion
-- **193**: Stress Nods
+- **131**: Corner Detection
+- **137**: Potrace Tool
+- **156**: Inverse Kinematics
+- **166**: Rive Editor
+- **167**: Adobe Character Animator
+- **175**: CSS Transitions
+- **177**: Spring Motion
+- **189**: Anime.js Library
+- **190**: GSAP Library
+- **191**: Animation Performance
+- **195**: Blink Timing
+- **197**: Gaze as Attention Cue
+- **199**: Breathing Motion
+- **201**: Stress Nods
 
 *...and 26 more*
 
@@ -118,32 +119,32 @@ Top 10 concepts that are prerequisites for the most other concepts:
 | 1 | 1 | HTML Page Structure | 10 |
 | 2 | 3 | JavaScript Programming | 10 |
 | 3 | 9 | Command Line Basics | 10 |
-| 4 | 208 | Phonemes | 9 |
-| 5 | 223 | Waveforms | 8 |
+| 4 | 217 | Phonemes | 9 |
+| 5 | 232 | Waveforms | 8 |
 | 6 | 30 | Multimedia Learning Principles | 7 |
-| 7 | 18 | Network Bandwidth | 6 |
-| 8 | 25 | Seven Standard Poses | 6 |
-| 9 | 50 | Animation | 6 |
-| 10 | 83 | SVG Paths | 6 |
+| 7 | 290 | Nine-Shape Mouth Chart | 7 |
+| 8 | 18 | Network Bandwidth | 6 |
+| 9 | 25 | Seven Standard Poses | 6 |
+| 10 | 50 | Animation | 6 |
 
 ## Outdegree Distribution
 
 | Dependencies | Number of Concepts |
 |--------------|--------------------|
 | 0 | 12 |
-| 1 | 149 |
-| 2 | 163 |
-| 3 | 42 |
-| 4 | 10 |
-| 5 | 4 |
+| 1 | 150 |
+| 2 | 166 |
+| 3 | 46 |
+| 4 | 9 |
+| 5 | 5 |
 | 6 | 4 |
-| 7 | 3 |
+| 7 | 4 |
 
 ## Recommendations
 
-- ✅ **Terminal node percentage** (11.9%): Within healthy range (5-40%)
+- ✅ **Terminal node percentage** (11.6%): Within healthy range (5-40%)
 - ✅ **DAG structure verified**: Graph supports valid learning progressions
-- ℹ️ **Long dependency chains** (24): Ensure students can follow extended learning paths
+- ℹ️ **Long dependency chains** (25): Ensure students can follow extended learning paths
 
 ---
 
