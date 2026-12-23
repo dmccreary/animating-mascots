@@ -1,14 +1,14 @@
 ---
 name: promo-video-generator
-description: Creates a 30-second promo video for an intelligent textbook, narrated by the book's mascot, in two formats - portrait 1080x1920 (YouTube Shorts, the default) and landscape 1920x1080. Writes a promo.json recipe (script, scenes, theme) in animating-mascots/media/promos/{book}/, voices the script offline with Kokoro, renders one shared Web-Animations page frame by frame with headless Chromium, synthesizes a chiptune bed that ducks under the voice, and writes the two MP4s to ~/Movies/{book}-promo-30s/. Only the recipe goes in git. Use when asked for a book promo, a 30-second textbook video, a mascot-narrated teaser, promos for the top books by traffic, or to refresh an existing promo.
+description: Creates a 30-second promo video for an intelligent textbook, narrated by the book's mascot, in two formats - portrait 1080x1920 (YouTube Shorts, the default) and landscape 1920x1080. Writes a promo.json recipe (script, scenes, theme) in animating-mascots/media/promos/{book}/, voices the script offline with Kokoro, renders one shared Web-Animations page frame by frame with headless Chromium, synthesizes a chiptune bed that ducks under the voice, and writes the two MP4s to ~/Movies/{book}-promo-30s/, with a ready-to-paste YouTube title, description and tags beside them, then lists the finished promo in TODO.md as ready to publish. Only the recipe goes in git. Use when asked for a book promo, a 30-second textbook video, a mascot-narrated teaser, promos for the top books by traffic, a YouTube title or description for a promo, or to refresh an existing promo.
 license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 metadata:
-  ibook.version: "1.0"
+  ibook.version: "1.1"
 ---
 
 # Promo Video Generator
 
-**Version:** 1.0
+**Version:** 1.1
 
 Turns one intelligent textbook into a 30-second, 30 fps promo narrated by its mascot, built
 from one recipe in two versions:
@@ -38,7 +38,7 @@ one page.
 ## Rules (not negotiable)
 
 1. **No media in git.** The videos go to `~/Movies/{book}-promo-30s/`, one folder per book,
-   holding only the portrait and landscape MP4s. Silent (picture-only) videos are made only as
+   holding only the portrait and landscape MP4s and `youtube-description.txt`. Silent (picture-only) videos are made only as
    inputs to the mix, and `build.sh` deletes them. Frames, WAVs and voice clips live in temp
    folders or `~/Library/Caches/book-promo-voices/`. `media/.gitignore` blocks media files.
 2. **No copied pictures.** Reference screenshots, poses and covers in the book's own repo with
@@ -102,7 +102,7 @@ For each book collect, from the repo only:
 - the cover (`docs/img/cover.png`) and its size
 
 **No mascot?** Use Bounce as a guest narrator (`"rig": "bounce"`). He is the only mascot with a
-lip-sync rig. Tell the user the book has no mascot of its own.
+traced lip-sync rig. Tell the user the book has no mascot of its own.
 
 ### 3. Write the script and storyboard
 
@@ -152,17 +152,43 @@ Chromium workers. Add new books to `RANKED` in `build-all.sh`.
 | Frame | portrait 1080x1920, landscape 1920x1080 |
 | Final loudness (after the voice mix) | -14 LUFS, +/- 1 |
 | True peak | at or below -1 dBFS |
-| `~/Movies/{book}-promo-30s/` | exactly two MP4s, no `-silent` |
-| Repo | `OK: no rendered media inside`; `git status` shows only `media/promos/{book}/` |
+| `~/Movies/{book}-promo-30s/` | exactly two MP4s, no `-silent`; plus `youtube-description.txt` after step 8 |
+| Repo | `OK: no rendered media inside`; `git status` shows only `media/promos/{book}/` (and `TODO.md` after step 9) |
 
 You cannot listen to the result. Say so, and give the user the `open` command for each file.
 To spot-check the finished picture, extract frames:
 `ffmpeg -ss 12 -i FILE -frames:v 1 /tmp/f.png`.
 
-### 8. Report and commit
+### 8. Write the YouTube title and description
+
+Read `references/youtube-guide.md`. Write the title, description and tags to
+`~/Movies/{book}-promo-30s/youtube-description.txt`, then run the guide's checks. You can do this
+while the build runs: it needs only `promo.json` and the book's repo. If the user asks only for
+a title or description for an existing promo, do just this step.
+
+Never upload or post to YouTube. The user does that.
+
+### 9. Add the promo to TODO.md
+
+Always do this, without asking, as soon as steps 7 and 8 pass for a book:
+
+```bash
+skills/promo-video-generator/scripts/add_publish_todo.py {book}
+```
+
+It adds both videos to "Ready to publish" in the repo's `TODO.md`, and removes the book's old
+"Not ready yet" lines. It refuses, and lists the reasons, if a video is missing, older than
+`promo.json` or not 30 s long, if a `-silent` file is left, or if `youtube-description.txt` is
+not written. Fix the cause; do not add the lines by hand.
+
+When the user gives a YouTube link for a promo, tick that video's line (`- [x]`), put the link at
+the end, and move it to "Published". Drop tracking tags such as `?feature=share`.
+
+### 10. Report and commit
 
 Report each book's two paths, its narrator and voice, the script, and any fact you rounded or
-could not verify. Commit `media/promos/{book}/` (promo.json, animation.html, and the
+could not verify. Show the YouTube title, description and tags in separate code blocks, so each
+can be copied on its own. Commit `media/promos/{book}/` (promo.json, animation.html, and the
 generated narration.js and video.json) only when the user asks.
 
 ## Files in this skill
@@ -172,13 +198,16 @@ generated narration.js and video.json) only when the user asks.
 | `references/script-guide.md` | the 30-second structure, word budget, voices, timing rules |
 | `references/visuals-guide.md` | choosing and cropping screenshots and photos |
 | `references/recipe-reference.md` | every `promo.json` field and scene kind |
+| `references/youtube-guide.md` | the YouTube title, description and tags: layout, limits and checks |
 | `references/quality-checklist.md` | what to look for in contact sheets and finished videos |
+| `scripts/add_publish_todo.py` | checks that a promo is ready, then adds it to `TODO.md` |
 | `assets/promo-template.json` | a complete recipe to copy (Ecology) |
 
 ## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
+| `NOT READY: ...` from `add_publish_todo.py` | do what each listed reason says, then run it again |
 | `missing picture: ...` | wrong `ws:` path; `ls` the repo; Circuits keeps poses in `docs/img/mascots/` (plural) |
 | `scene N: word 'x' is not in line M` | the anchor word must be spoken in that beat; hyphens and apostrophes are ignored |
 | `WARNING: scene N is only ... ms long` | two anchors are adjacent words: anchor to words at least 1 s apart, or merge into a `grid` |

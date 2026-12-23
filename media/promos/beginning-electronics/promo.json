@@ -10,6 +10,7 @@
   "mascot": {
     "name": "Volt the Robot",
     "rig": "png",
+    "lipsync": true,
     "poses": {
       "welcome": "ws:beginning-electronics/docs/img/mascot/welcome.png",
       "tip": "ws:beginning-electronics/docs/img/mascot/tip.png",

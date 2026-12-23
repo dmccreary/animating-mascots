@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Volt's mouth chart</title>
+<style>body{margin:0;background:#e2efff;font:700 22px Rubik,sans-serif;color:#1f2a44;width:1280px;height:720px;overflow:hidden}
+.mascot{position:absolute;inset:0}.cell{position:absolute;width:256px;height:340px;overflow:hidden}
+.cell img,.cell svg{position:absolute;left:-368px;top:-345px;width:811px;height:1176px;zoom:1}
+.cell b{position:absolute;left:0;right:0;bottom:6px;text-align:center}</style>
+<script src="../beginning-electronics/narration.js"></script><script src="../beginning-electronics/mouth.js"></script></head>
+<body><div class="mascot"><img class="pose"></div><script>
+/* one still per shape: lipsync.js draws it, and the drawing is copied into a grid */
+(function(){var im=document.querySelector('img.pose');im.setAttribute('src',PROMO.mascot.poses.welcome);im.animate([{opacity:1},{opacity:1}],{duration:30000})})();
+</script><script src="../_shared/lipsync.js"></script><script>
+(function(){var box=document.querySelector('.mascot'),im=box.querySelector('img'),v=box.querySelector('svg');window.__seek(0);
+'0XABCDEFGH'.split('').forEach(function(s,i){var c=document.createElement('div');c.className='cell';c.style.left=(i%5)*256+'px';c.style.top=(i<5?0:350)+'px';
+ c.appendChild(im.cloneNode());if(s!=='0'){window.__mouthShape(s);var q=v.cloneNode(true),id='k'+i;q.querySelector('clipPath').id=id;q.querySelector('[clip-path]').setAttribute('clip-path','url(#'+id+')');c.appendChild(q)}
+ var b=document.createElement('b');b.textContent=s==='0'?'original':s;c.appendChild(b);document.body.appendChild(c)});box.remove();window.__seek=null})();
+</script></body></html>

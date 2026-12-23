@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Volt lip-sync test: close-up</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../_shared/promo.css">
+<script src="../beginning-electronics/narration.js"></script>
+<script src="../beginning-electronics/mouth.js"></script>
+<style>
+/* the same page, with the camera on Volt's head and the speech bubble as a caption */
+.card,.cap,.prog-track,.prog-fill,.m-shadow{display:none!important}
+.stage .mascot{left:215px;top:24px;width:850px;height:1230px}
+.stage .bubble{left:340px;top:612px;width:600px;min-height:72px;text-align:center;z-index:9}
+.stage .bubble::after{display:none}
+</style>
+</head>
+<body>
+<div class="root"><div class="stage"></div></div>
+<script>PROMO.mascot.lipsync=false</script>  <!-- this page loads the mouth itself: its mouth.js is in another folder -->
+<script src="../_shared/promo.js"></script>
+<script src="../_shared/lipsync.js"></script>
+</body>
+</html>

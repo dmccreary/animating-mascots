@@ -43,6 +43,10 @@ trap cleanup EXIT
 echo "== $BOOK 1. voice, narration.js and video.json"
 "$TTS_PY" "$SHARED/prepare.py" "$RECIPE" "$WORK" 2> >(grep -v -i warn >&2)
 
+if grep -Eq '"lipsync": *true' "$RECIPE/promo.json"; then   # the mouth: places and times (mouth.js)
+  "$RENDER_BIN/python3" "$SHARED/make_mouth.py" "$RECIPE"
+fi
+
 NAME="$(python3 -I -c 'import json,sys;print(json.load(open(sys.argv[1]))["output"]["name"])' "$RECIPE/video.json")"
 OUT_DIR="$MOVIES/$NAME"
 mkdir -p "$OUT_DIR"

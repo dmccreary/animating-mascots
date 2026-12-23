@@ -29,6 +29,9 @@ Pick times that land inside every scene: the first second, mid-hook, each visual
 - [ ] `build.sh` printed `quality : OK` for both formats
 - [ ] The final mix is about -14 LUFS, with true peak at or below -1 dBFS
 - [ ] `~/Movies/{book}-promo-30s/` holds exactly two MP4s, with no `-silent` or `-preview`
+- [ ] `youtube-description.txt` is in the same folder, matches the video, and passes the checks in
+      `youtube-guide.md` (no `<` or `>`, no leftover `{...}`, every link returns 200)
+- [ ] `add_publish_todo.py {book}` added both videos to "Ready to publish" in `TODO.md`
 - [ ] `OK: no rendered media inside` the repo
 - [ ] Spot-check frames from the MP4 (`ffmpeg -ss T -i FILE -frames:v 1 f.png`) at 1, 12 and 28 s
 - [ ] Tell the user you cannot listen to the audio, and give them the `open` commands

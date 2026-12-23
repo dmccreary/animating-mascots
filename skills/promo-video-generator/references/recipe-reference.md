@@ -17,6 +17,7 @@ scenes) and `video.json` (formats, storyboard and music), both generated. The pa
 | `mascot.name` | yes | used in titles and credits |
 | `mascot.rig` | yes | `"png"` (pose pictures) or `"bounce"` (the traced, lip-synced Bounce) |
 | `mascot.poses` | png | `{welcome, tip, thinking, encouraging, celebration}` -> `ws:` paths |
+| `mascot.lipsync` | no | `true` gives the pose pictures a moving mouth. Only for a dark smile line on a pale face, like Volt's; see "Lip-sync for a drawn mascot" in `media/promos/README.md` |
 | `mascot.frame`, `mascot.seed` | bounce | `"ws:bounce-avatar/frame.html"`, `7` |
 | `theme` | no | CSS colors: `accent` (kicker, numbers, URL), `accent2` (`<em>`, pills), `word` (the spoken-word highlight), `bg1`/`bg2`/`bg3` (background gradient), `glow` |
 | `voice`, `speed` | yes | a Kokoro voice (`am_*`/`af_*`), and 1.05-1.15 |

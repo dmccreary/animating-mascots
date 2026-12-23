@@ -172,6 +172,12 @@
       var a=i===0?0:r.a, b=i===runs.length-1?LOOP+1000:r.b;
       track(pe,[[a,{opacity:i===0?1:0}],[a+(i===0?0:180),{opacity:1}],[b,{opacity:1}],[b+180,{opacity:0}]],'linear');
     });
+    /* "lipsync": true: a moving mouth over the pictures. Written here so that every book's
+       animation.html stays the same; both files load right after this script. */
+    if(P.mascot.lipsync){
+      var sh=document.currentScript.getAttribute('src').replace(/[^\/]*$/,'');
+      document.write('<script src="mouth.js"><\/script><script src="'+sh+'lipsync.js"><\/script>');
+    }
     /* talk: a small stretch-and-tilt on each word */
     var tk=[[0,{transform:'none'}]];
     ALL.forEach(function(w,j){

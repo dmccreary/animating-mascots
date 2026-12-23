@@ -10,6 +10,7 @@ window.PROMO = {
  "mascot": {
   "name": "Volt the Robot",
   "rig": "png",
+  "lipsync": true,
   "poses": {
    "welcome": "../../../../beginning-electronics/docs/img/mascot/welcome.png",
    "tip": "../../../../beginning-electronics/docs/img/mascot/tip.png",
