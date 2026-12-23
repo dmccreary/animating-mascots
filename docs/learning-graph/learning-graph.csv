@@ -1,0 +1,388 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,HTML Page Structure,,FOUND
+2,CSS Styling,1,FOUND
+3,JavaScript Programming,,FOUND
+4,Document Object Model,1|3,FOUND
+5,DOM Events,4,FOUND
+6,JavaScript Promises,3,FOUND
+7,JSON Data Format,3,FOUND
+8,Browser Developer Tools,1,FOUND
+9,Command Line Basics,,FOUND
+10,Git Version Control,9,FOUND
+11,Python Script Basics,9,FOUND
+12,AI Assistants,,FOUND
+13,Prompt Writing,12,FOUND
+14,Reviewing AI Output,13,FOUND
+15,Intelligent Textbooks,,FOUND
+16,MicroSims,3|15,FOUND
+17,Static Website Hosting,1,FOUND
+18,Network Bandwidth,,FOUND
+19,Text Compression,18,FOUND
+20,Lightweight Animation,18|50,FOUND
+21,Video Delivery Costs,18,FOUND
+22,Build Time and Run Time,17,FOUND
+23,Textbook Mascots,15,TEACH
+24,Pedagogical Agents,23,TEACH
+25,Seven Standard Poses,23,TEACH
+26,Character Identity,23,TEACH
+27,Character Tone of Voice,26,TEACH
+28,Learning Goals,,TEACH
+29,Cognitive Load,28,TEACH
+30,Multimedia Learning Principles,29,TEACH
+31,Modality Principle,30,TEACH
+32,Redundancy Principle,30,TEACH
+33,Coherence Principle,30,TEACH
+34,Signaling Principle,30,TEACH
+35,Personalization Principle,30,TEACH
+36,Image Principle,24|30,TEACH
+37,Embodiment Principle,36,TEACH
+38,Segmenting Principle,30,TEACH
+39,Seductive Details Effect,33,TEACH
+40,Retention and Transfer,28,TEACH
+41,Effect Size,40,TEACH
+42,Meta-Analysis,41,TEACH
+43,Novelty Effect,24,TEACH
+44,Classroom Noise Effects,29,TEACH
+45,Read-Aloud Support,32,TEACH
+46,Audience Fit,26|28,TEACH
+47,Voice-Only Narration,31,TEACH
+48,Mascot Placement Rules,25|33|34,TEACH
+49,When to Animate Decision,39|42|43|46|47|48,TEACH
+50,Animation,,ANIM
+51,Persistence of Motion,50,ANIM
+52,Frames,50,ANIM
+53,Frame Rate,51|52,ANIM
+54,Keyframes,52,ANIM
+55,In-Betweens,54,ANIM
+56,Timing,53,ANIM
+57,Spacing,55|56,ANIM
+58,Easing,57,ANIM
+59,Easing Curves,58,ANIM
+60,Squash and Stretch,56,ANIM
+61,Anticipation,54|56,ANIM
+62,Follow-Through,57,ANIM
+63,Overlapping Action,62,ANIM
+64,Motion Arcs,57,ANIM
+65,Secondary Action,63,ANIM
+66,Staging,50,ANIM
+67,Exaggeration,60,ANIM
+68,Character Appeal,26|66,ANIM
+69,Held Poses,54,ANIM
+70,Limited Animation,69,ANIM
+71,Idle Motion,65|70,ANIM
+72,Pose-to-Pose Animation,55|69,ANIM
+73,Three Animation Levels,20|70,ANIM
+74,Pose Swap Animation,25|73,ANIM
+75,Hybrid Animation,73|77,ANIM
+76,Full Vector Animation,73|78,ANIM
+77,Raster Images,,SVG
+78,Vector Images,77,SVG
+79,SVG Format,1|78,SVG
+80,SVG Coordinate System,79,SVG
+81,ViewBox,80,SVG
+82,SVG Basic Shapes,80,SVG
+83,SVG Paths,82,SVG
+84,Path Commands,83,SVG
+85,Bezier Curves,84,SVG
+86,Control Points,85,SVG
+87,Catmull-Rom Splines,86,SVG
+88,Path Winding Direction,84,SVG
+89,Path Point Count,84,SVG
+90,Fills and Strokes,2|82,SVG
+91,Gradients,90,SVG
+92,SVG Groups,82,SVG
+93,Layer Order,92,SVG
+94,Named SVG Layers,92,SVG
+95,SVG Symbols and Reuse,92,SVG
+96,SVG Transforms,80|92,SVG
+97,Transform Origin,96,SVG
+98,Clip Paths,83|92,SVG
+99,SVG Masks,98,SVG
+100,SVG Optimization,19|89|94,SVG
+101,HTML Canvas,3|77,SVG
+102,SVG and Canvas Comparison,79|101,SVG
+103,Inkscape Editor,83|94,SVG
+104,Text-to-Image Generation,13|77,ART
+105,Image-to-Image Generation,104,ART
+106,Character Reference Sheets,26|104,ART
+107,Character Consistency,25|105|106,ART
+108,Flat Color Art Style,104,ART
+109,Clear Outlines,108,ART
+110,Limb Separation in Art,106,ART
+111,AI Drawing Errors,14|104,ART
+112,Transparent Backgrounds,77,ART
+113,Background Removal,112,ART
+114,Edge Color Cleanup,113,ART
+115,Image Trimming,112,ART
+116,Pose Registration,25|115,ART
+117,Segmentation Masks,113,ART
+118,Segment Anything Model,117,ART
+119,Inpainting,105|117,ART
+120,Master Drawing,25|107,ART
+121,Animation-Ready Art,109|110|111|114|120,ART
+122,Image Tracing,78|83,ART
+123,Color Quantization,122,ART
+124,Edge Detection,122,ART
+125,Curve Fitting,85|124,ART
+126,Corner Detection,125,ART
+127,Stacked and Cutout Layers,93|123,ART
+128,Tracing Seams,127,ART
+129,Speckle Removal,123,ART
+130,Path Simplification,89|125,ART
+131,VTracer Tool,9|127|129,ART
+132,Potrace Tool,9|125,ART
+133,Guided Hand Tracing,103|122,ART
+134,AI-Generated SVG,13|83,ART
+135,Commercial Vectorizers,122,ART
+136,Tracing Method Comparison,131|133|134|135,ART
+137,Traced SVG Cleanup,103|128|130,ART
+138,Character Rig,94|121|137,RIG
+139,Rest Pose,120|138,RIG
+140,Body Part Separation,117|118|138,RIG
+141,Part Hierarchy,92|140,RIG
+142,Parent-Child Transforms,96|141,RIG
+143,Pivot Points,97|142,RIG
+144,Joints,143,RIG
+145,Hidden Joint Overlap,119|144,RIG
+146,Rig Draw Order,93|140,RIG
+147,Forward Kinematics,144,RIG
+148,Inverse Kinematics,147,RIG
+149,Shape-Based Deformation,139|151,RIG
+150,Bone-Based Deformation,144,RIG
+151,Matching Path Points,88|89,RIG
+152,Pose Deltas,139|151,RIG
+153,Pose Library,25|72|116|152,RIG
+154,Rig Naming Conventions,94|141,RIG
+155,Rig Data Format,7|153|154,RIG
+156,Reusable Mascot Rig,76|139|145|146|155,RIG
+157,Hybrid Picture Plate,75|81|98|119,RIG
+158,Rive Editor,150|178,RIG
+159,Adobe Character Animator,138|279,RIG
+160,Animation Loop,3|53,MOVE
+161,RequestAnimationFrame,4|160,MOVE
+162,Elapsed Time,161,MOVE
+163,Frame Independence,162,MOVE
+164,Linear Interpolation,3|55,MOVE
+165,Easing Functions,59|164,MOVE
+166,CSS Keyframe Animation,2|54,MOVE
+167,CSS Transitions,2|58,MOVE
+168,Web Animations API,6|166,MOVE
+169,Spring Motion,62|165,MOVE
+170,Path Morphing,83|151|164,MOVE
+171,Transform Animation,96|143|165,MOVE
+172,Time-Based Drawing,163|165,MOVE
+173,Animation Timeline,54|172,MOVE
+174,Motion Blending,164|172,MOVE
+175,Weighted Blending,174,MOVE
+176,Animation Layers,63|174,MOVE
+177,Animation Priority,176,MOVE
+178,State Machines,3|173,MOVE
+179,Seeded Random Numbers,3,MOVE
+180,Animation Libraries,165|168,MOVE
+181,Anime.js Library,170|180,MOVE
+182,GSAP Library,180|369,MOVE
+183,Animation Performance,8|89|161,MOVE
+184,Eye Rig,98|138,PERF
+185,Eyelid Shapes,170|184,PERF
+186,Blinking,173|185,PERF
+187,Blink Timing,179|186,PERF
+188,Gaze Direction,171|184,PERF
+189,Gaze as Attention Cue,34|188,PERF
+190,Eyebrow Expression,171|184,PERF
+191,Breathing Motion,71|171,PERF
+192,Head Tilt,143|171,PERF
+193,Stress Nods,192|214|267,PERF
+194,Hand Shapes,138|153,PERF
+195,Arm Movement,64|147|171,PERF
+196,Gestures,37|194|195,PERF
+197,Pointing Gestures,34|196,PERF
+198,Gesture Library,153|196,PERF
+199,Emotional Expression,68|190|281,PERF
+200,Gesture Trigger Words,196|267,PERF
+201,Gesture Map,7|198|200,PERF
+202,Gesture Lead Time,61|200,PERF
+203,Gesture Collision Rules,177|201,PERF
+204,Gesture Restraint,39|202|203,PERF
+205,Mascot Personality in Motion,56|67|198|199,PERF
+206,Spoken Language Sounds,,SOUND
+207,Graphemes,206,SOUND
+208,Phonemes,206|207,SOUND
+209,Vowels,208,SOUND
+210,Consonants,208,SOUND
+211,Bilabial Consonants,210,SOUND
+212,Diphthongs,209,SOUND
+213,Syllables,209|210,SOUND
+214,Word Stress,213,SOUND
+215,Coarticulation,208,SOUND
+216,International Phonetic Alphabet,208,SOUND
+217,ARPAbet Labels,208|214,SOUND
+218,Pronunciation Dictionaries,217,SOUND
+219,Grapheme-to-Phoneme Conversion,207|218,SOUND
+220,Difficult Pronunciations,219,SOUND
+221,Prosody,214,SOUND
+222,Sound Waves,,SOUND
+223,Waveforms,222,SOUND
+224,Sample Rate,223,SOUND
+225,Bit Depth,223,SOUND
+226,Audio Channels,223,SOUND
+227,Audio Peaks and Clipping,225,SOUND
+228,Loudness,223,SOUND
+229,Loudness Units,227|228,SOUND
+230,Background Noise,223,SOUND
+231,Silence Trimming,223|228,SOUND
+232,Uncompressed Audio,224|225,SOUND
+233,Lossy Audio Compression,232,SOUND
+234,Audio Bit Rate,18|233,SOUND
+235,Opus Audio Format,234,SOUND
+236,MP3 and AAC Formats,234,SOUND
+237,Speech Bit Rate Selection,226|235|236,SOUND
+238,FFmpeg Audio Conversion,9|236,SOUND
+239,Text-to-Speech,208|223,TTS
+240,Neural Speech Models,239,TTS
+241,Local and Hosted Models,240,TTS
+242,CPU and GPU Processing,241,TTS
+243,Preset Voices,240,TTS
+244,Speaking Rate,221|239,TTS
+245,Voice Emotion,221|240,TTS
+246,Pronunciation Control,220|239,TTS
+247,Speech Markup Language,244|246,TTS
+248,Writing for the Ear,27|35,TTS
+249,Mascot Clip Scripts,38|248,TTS
+250,Voice and Character Matching,26|245,TTS
+251,Voice Description,13|250,TTS
+252,Voice Cloning,240|253,TTS
+253,Reference Voice Sample,230|232,TTS
+254,Original Voice Design,251|252|257,TTS
+255,Image-to-Video Generation,52|105,TTS
+256,Seedance Voice Creation,254|255,TTS
+257,Voice Cloning Consent,252,TTS
+258,Audio Watermarks,240,TTS
+259,Synthetic Voice Disclosure,257|258,TTS
+260,Kokoro Speech Model,11|242|243,TTS
+261,Chatterbox Turbo Model,11|242|252,TTS
+262,Vocal Sound Tags,245|261,TTS
+263,Multiple Voice Takes,261,TTS
+264,Piper Speech Engine,243,TTS
+265,Commercial Voice Services,241|245,TTS
+266,Voice Model Selection,260|261|265,TTS
+267,Word Timestamps,239,SYNC
+268,Phoneme Timestamps,217|267,SYNC
+269,Model-Reported Times,260|268,SYNC
+270,Acoustic Models,208|223,SYNC
+271,Forced Alignment,218|268|270,SYNC
+272,PocketSphinx Aligner,11|271,SYNC
+273,Montreal Forced Aligner,9|271,SYNC
+274,Speech Recognition Timing,267|270,SYNC
+275,Spelling-Based Timing,219|267,SYNC
+276,Alignment Accuracy,269|271|274|275,SYNC
+277,Clip Timing Format,7|268,SYNC
+278,Lip Sync,50|208,SYNC
+279,Visemes,208|278,SYNC
+280,Phoneme-to-Viseme Mapping,217|279,SYNC
+281,Mouth Shapes,138|149|279,SYNC
+282,Nine-Shape Mouth Chart,280|281,SYNC
+283,Rest Mouth,282,SYNC
+284,Mouth Layers,93|98|281,SYNC
+285,Jaw Movement,209|284,SYNC
+286,Tongue and Teeth Layers,210|284,SYNC
+287,Mouth Shape Blending,170|175|215|282,SYNC
+288,Lip Closure Rule,211|282,SYNC
+289,Minimum Shape Duration,53|282,SYNC
+290,Mouth Lead Time,268|278,SYNC
+291,Silence Mouth Closing,231|283,SYNC
+292,Mouths for Unusual Faces,282|284,SYNC
+293,Mouth Overlay on Pictures,157|281,SYNC
+294,Viseme Speech Services,265|279,SYNC
+295,Rhubarb Lip Sync Tool,9|282,SYNC
+296,Mouth Timeline,173|277|287|288|289|290|291,SYNC
+297,Lip Sync Diagnosis,276|285|296|300,SYNC
+298,HTML Audio Element,1|5|236,PLAY
+299,Web Audio API,6|298,PLAY
+300,Audio Clock Synchronization,162|298,PLAY
+301,Clip Player,296|300|302,PLAY
+302,Playback Controls,5|298,PLAY
+303,Captions,1|267,PLAY
+304,Iframe Embedding,1,PLAY
+305,Iframe Sandboxing,304,PLAY
+306,Window Messaging,5|7|304,PLAY
+307,Mascot Message Protocol,277|305|306,PLAY
+308,Player and Rig Separation,155|301|307,PLAY
+309,Self-Contained Clip Files,19|301,PLAY
+310,Lazy Loading,18|304,PLAY
+311,Browser Caching,17|18,PLAY
+312,Textbook Page Embedding,15|301|304|310,PLAY
+313,Browser Autoplay Policy,298,PLAY
+314,Opt-In Playback Rule,44|302,PLAY
+315,Browser Cookies,1|3,PLAY
+316,Session Cookies,315,PLAY
+317,Persistent Cookies,315,PLAY
+318,Cookie Path and Lifetime,316|317,PLAY
+319,Quiet Default Settings,314,PLAY
+320,Separate Motion and Sound,303|314,PLAY
+321,Book-Wide Preferences Panel,318|319|320|323|349,PLAY
+322,Shared Computer Preferences,321,PLAY
+323,Deployment at Any Address,17|318,PLAY
+324,Embedded Cookie Limits,304|315,PLAY
+325,Autoplay Fallback,313|321,PLAY
+326,Classroom Headphone Use,44|314,PLAY
+327,Promotional Videos,21|23|74,VID
+328,Promo Storyboards,66|327,VID
+329,Thirty-Second Script,244|248|328,VID
+330,Opening Hook,329,VID
+331,Portrait and Landscape Formats,327,VID
+332,Safe Layout Areas,66|331,VID
+333,Headless Browser,4|9,VID
+334,Deterministic Rendering,172|179,VID
+335,Frame-by-Frame Capture,53|333|334,VID
+336,Burned-In Captions,303|335,VID
+337,Background Music,228|327,VID
+338,Music Ducking,229|337,VID
+339,Online Loudness Targets,229,VID
+340,Video Codecs,21|52,VID
+341,Video Containers,236|340,VID
+342,FFmpeg Video Encoding,238|335|341,VID
+343,Video Title and Description,327,VID
+344,Video Publishing,342|343,VID
+345,Mascot-Narrated Promo,249|330|332|336|338|339|342,VID
+346,Digital Accessibility,1,QUAL
+347,WCAG Audio Control,302|346,QUAL
+348,WCAG Pause Stop Hide,50|346,QUAL
+349,Reduced Motion Preference,2|71|346,QUAL
+350,Keyboard Access,5|346,QUAL
+351,Screen Reader Support,346,QUAL
+352,Clip Transcripts,303|351,QUAL
+353,Text Completeness Rule,45|49|352,QUAL
+354,Lip Sync Review,14|297|355,QUAL
+355,Contact Sheets,335,QUAL
+356,File Size Budgets,8|100|237,QUAL
+357,Automated Player Tests,301|333|347|348|350,QUAL
+358,Learning Experiments,40|41,QUAL
+359,Three-Group Comparison,24|47|358,QUAL
+360,Sample Size Planning,358,QUAL
+361,Mute and Replay Measures,302|358,QUAL
+362,Think-Aloud Testing,358,QUAL
+363,Student Data Privacy,315|358,QUAL
+364,Observing Classroom Distraction,44|358,QUAL
+365,Mascot Learning Study,359|360|361|362|363|364,QUAL
+366,Open-Source Licenses,,AUTO
+367,Permissive Licenses,366,AUTO
+368,Copyleft Licenses,366,AUTO
+369,Free but Proprietary Software,366,AUTO
+370,Creative Commons Licenses,366,AUTO
+371,Artwork and Code Licensing,367|370,AUTO
+372,AI Model Licenses,12|366,AUTO
+373,AI Service Terms,372,AUTO
+374,Artist Attribution,370,AUTO
+375,Tool Selection Questions,136|241|266|368|369|373,AUTO
+376,Coding Agents,9|12|14,AUTO
+377,Agent Skills,376,AUTO
+378,Human Review Points,14|377,AUTO
+379,Build Scripts,9|22,AUTO
+380,Batch Manifests,7|249|379,AUTO
+381,Text Hashing,379,AUTO
+382,Regenerate Changed Clips,263|380|381,AUTO
+383,Large Files Outside Git,10|21,AUTO
+384,Mascot Source Package,156|251|253|259|371|374,AUTO
+385,Multi-Mascot Clip Library,308|382|383|384,AUTO
+386,Complete Mascot Workflow,321|345|378|385,AUTO
+387,Talking Mascot Capstone,205|312|353|354|356|357|386,AUTO

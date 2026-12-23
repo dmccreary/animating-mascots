@@ -1,0 +1,5281 @@
+{
+  "metadata": {
+    "title": "Animating Mascots",
+    "description": "A course for web developers on using AI to build lightweight talking mascots for interactive intelligent textbooks. It covers animation, SVG, character rigging, speech generation, lip syncing, reader-controlled playback, and promotional video.",
+    "creator": "Dan McCreary",
+    "date": "2026-12-23",
+    "version": "1.0",
+    "format": "Learning Graph JSON v1.0",
+    "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+    "license": "CC BY-NC-SA 4.0 DEED"
+  },
+  "groups": {
+    "FOUND": {
+      "classifierName": "Foundation Concepts",
+      "color": "SteelBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "TEACH": {
+      "classifierName": "Mascots and Learning Research",
+      "color": "DarkSlateBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "ANIM": {
+      "classifierName": "Animation Principles",
+      "color": "DarkGreen",
+      "font": {
+        "color": "white"
+      }
+    },
+    "SVG": {
+      "classifierName": "Vector Graphics",
+      "color": "LimeGreen",
+      "font": {
+        "color": "black"
+      }
+    },
+    "ART": {
+      "classifierName": "Character Art and Tracing",
+      "color": "Gold",
+      "font": {
+        "color": "black"
+      }
+    },
+    "RIG": {
+      "classifierName": "Character Rigging",
+      "color": "DarkGoldenrod",
+      "font": {
+        "color": "white"
+      }
+    },
+    "MOVE": {
+      "classifierName": "Browser Animation",
+      "color": "Khaki",
+      "font": {
+        "color": "black"
+      }
+    },
+    "PERF": {
+      "classifierName": "Expression and Gesture",
+      "color": "Teal",
+      "font": {
+        "color": "white"
+      }
+    },
+    "SOUND": {
+      "classifierName": "Speech Sounds and Audio",
+      "color": "DodgerBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "TTS": {
+      "classifierName": "Speech Generation",
+      "color": "LightSkyBlue",
+      "font": {
+        "color": "black"
+      }
+    },
+    "SYNC": {
+      "classifierName": "Timing and Lip Sync",
+      "color": "Crimson",
+      "font": {
+        "color": "white"
+      }
+    },
+    "PLAY": {
+      "classifierName": "Clip Player and Preferences",
+      "color": "MediumPurple",
+      "font": {
+        "color": "white"
+      }
+    },
+    "VID": {
+      "classifierName": "Promotional Video",
+      "color": "HotPink",
+      "font": {
+        "color": "black"
+      }
+    },
+    "QUAL": {
+      "classifierName": "Accessibility and Evaluation",
+      "color": "OliveDrab",
+      "font": {
+        "color": "white"
+      }
+    },
+    "AUTO": {
+      "classifierName": "Automation and Rights",
+      "color": "Orange",
+      "font": {
+        "color": "black"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "label": "HTML Page Structure",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 3457
+    },
+    {
+      "id": 2,
+      "label": "CSS Styling",
+      "group": "FOUND",
+      "cis": 15
+    },
+    {
+      "id": 3,
+      "label": "JavaScript Programming",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 482
+    },
+    {
+      "id": 4,
+      "label": "Document Object Model",
+      "group": "FOUND",
+      "cis": 178
+    },
+    {
+      "id": 5,
+      "label": "DOM Events",
+      "group": "FOUND",
+      "cis": 88
+    },
+    {
+      "id": 6,
+      "label": "JavaScript Promises",
+      "group": "FOUND",
+      "cis": 6
+    },
+    {
+      "id": 7,
+      "label": "JSON Data Format",
+      "group": "FOUND",
+      "cis": 45
+    },
+    {
+      "id": 8,
+      "label": "Browser Developer Tools",
+      "group": "FOUND",
+      "cis": 4
+    },
+    {
+      "id": 9,
+      "label": "Command Line Basics",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 69
+    },
+    {
+      "id": 10,
+      "label": "Git Version Control",
+      "group": "FOUND",
+      "cis": 5
+    },
+    {
+      "id": 11,
+      "label": "Python Script Basics",
+      "group": "FOUND",
+      "cis": 19
+    },
+    {
+      "id": 12,
+      "label": "AI Assistants",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 2050
+    },
+    {
+      "id": 13,
+      "label": "Prompt Writing",
+      "group": "FOUND",
+      "cis": 2041
+    },
+    {
+      "id": 14,
+      "label": "Reviewing AI Output",
+      "group": "FOUND",
+      "cis": 306
+    },
+    {
+      "id": 15,
+      "label": "Intelligent Textbooks",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 1701
+    },
+    {
+      "id": 16,
+      "label": "MicroSims",
+      "group": "FOUND",
+      "cis": 1
+    },
+    {
+      "id": 17,
+      "label": "Static Website Hosting",
+      "group": "FOUND",
+      "cis": 20
+    },
+    {
+      "id": 18,
+      "label": "Network Bandwidth",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 141
+    },
+    {
+      "id": 19,
+      "label": "Text Compression",
+      "group": "FOUND",
+      "cis": 5
+    },
+    {
+      "id": 20,
+      "label": "Lightweight Animation",
+      "group": "FOUND",
+      "cis": 31
+    },
+    {
+      "id": 21,
+      "label": "Video Delivery Costs",
+      "group": "FOUND",
+      "cis": 31
+    },
+    {
+      "id": 22,
+      "label": "Build Time and Run Time",
+      "group": "FOUND",
+      "cis": 12
+    },
+    {
+      "id": 23,
+      "label": "Textbook Mascots",
+      "group": "TEACH",
+      "cis": 1697
+    },
+    {
+      "id": 24,
+      "label": "Pedagogical Agents",
+      "group": "TEACH",
+      "cis": 23
+    },
+    {
+      "id": 25,
+      "label": "Seven Standard Poses",
+      "group": "TEACH",
+      "cis": 913
+    },
+    {
+      "id": 26,
+      "label": "Character Identity",
+      "group": "TEACH",
+      "cis": 741
+    },
+    {
+      "id": 27,
+      "label": "Character Tone of Voice",
+      "group": "TEACH",
+      "cis": 16
+    },
+    {
+      "id": 28,
+      "label": "Learning Goals",
+      "group": "TEACH",
+      "shape": "box",
+      "cis": 127
+    },
+    {
+      "id": 29,
+      "label": "Cognitive Load",
+      "group": "TEACH",
+      "cis": 90
+    },
+    {
+      "id": 30,
+      "label": "Multimedia Learning Principles",
+      "group": "TEACH",
+      "cis": 71
+    },
+    {
+      "id": 31,
+      "label": "Modality Principle",
+      "group": "TEACH",
+      "cis": 7
+    },
+    {
+      "id": 32,
+      "label": "Redundancy Principle",
+      "group": "TEACH",
+      "cis": 4
+    },
+    {
+      "id": 33,
+      "label": "Coherence Principle",
+      "group": "TEACH",
+      "cis": 10
+    },
+    {
+      "id": 34,
+      "label": "Signaling Principle",
+      "group": "TEACH",
+      "cis": 7
+    },
+    {
+      "id": 35,
+      "label": "Personalization Principle",
+      "group": "TEACH",
+      "cis": 16
+    },
+    {
+      "id": 36,
+      "label": "Image Principle",
+      "group": "TEACH",
+      "cis": 16
+    },
+    {
+      "id": 37,
+      "label": "Embodiment Principle",
+      "group": "TEACH",
+      "cis": 15
+    },
+    {
+      "id": 38,
+      "label": "Segmenting Principle",
+      "group": "TEACH",
+      "cis": 10
+    },
+    {
+      "id": 39,
+      "label": "Seductive Details Effect",
+      "group": "TEACH",
+      "cis": 5
+    },
+    {
+      "id": 40,
+      "label": "Retention and Transfer",
+      "group": "TEACH",
+      "cis": 32
+    },
+    {
+      "id": 41,
+      "label": "Effect Size",
+      "group": "TEACH",
+      "cis": 18
+    },
+    {
+      "id": 42,
+      "label": "Meta-Analysis",
+      "group": "TEACH",
+      "cis": 4
+    },
+    {
+      "id": 43,
+      "label": "Novelty Effect",
+      "group": "TEACH",
+      "cis": 4
+    },
+    {
+      "id": 44,
+      "label": "Classroom Noise Effects",
+      "group": "TEACH",
+      "cis": 18
+    },
+    {
+      "id": 45,
+      "label": "Read-Aloud Support",
+      "group": "TEACH",
+      "cis": 3
+    },
+    {
+      "id": 46,
+      "label": "Audience Fit",
+      "group": "TEACH",
+      "cis": 4
+    },
+    {
+      "id": 47,
+      "label": "Voice-Only Narration",
+      "group": "TEACH",
+      "cis": 6
+    },
+    {
+      "id": 48,
+      "label": "Mascot Placement Rules",
+      "group": "TEACH",
+      "cis": 4
+    },
+    {
+      "id": 49,
+      "label": "When to Animate Decision",
+      "group": "TEACH",
+      "cis": 3
+    },
+    {
+      "id": 50,
+      "label": "Animation",
+      "group": "ANIM",
+      "shape": "box",
+      "cis": 1072
+    },
+    {
+      "id": 51,
+      "label": "Persistence of Motion",
+      "group": "ANIM",
+      "cis": 235
+    },
+    {
+      "id": 52,
+      "label": "Frames",
+      "group": "ANIM",
+      "cis": 627
+    },
+    {
+      "id": 53,
+      "label": "Frame Rate",
+      "group": "ANIM",
+      "cis": 234
+    },
+    {
+      "id": 54,
+      "label": "Keyframes",
+      "group": "ANIM",
+      "cis": 383
+    },
+    {
+      "id": 55,
+      "label": "In-Betweens",
+      "group": "ANIM",
+      "cis": 282
+    },
+    {
+      "id": 56,
+      "label": "Timing",
+      "group": "ANIM",
+      "cis": 131
+    },
+    {
+      "id": 57,
+      "label": "Spacing",
+      "group": "ANIM",
+      "cis": 121
+    },
+    {
+      "id": 58,
+      "label": "Easing",
+      "group": "ANIM",
+      "cis": 88
+    },
+    {
+      "id": 59,
+      "label": "Easing Curves",
+      "group": "ANIM",
+      "cis": 86
+    },
+    {
+      "id": 60,
+      "label": "Squash and Stretch",
+      "group": "ANIM",
+      "cis": 4
+    },
+    {
+      "id": 61,
+      "label": "Anticipation",
+      "group": "ANIM",
+      "cis": 3
+    },
+    {
+      "id": 62,
+      "label": "Follow-Through",
+      "group": "ANIM",
+      "cis": 16
+    },
+    {
+      "id": 63,
+      "label": "Overlapping Action",
+      "group": "ANIM",
+      "cis": 14
+    },
+    {
+      "id": 64,
+      "label": "Motion Arcs",
+      "group": "ANIM",
+      "cis": 16
+    },
+    {
+      "id": 65,
+      "label": "Secondary Action",
+      "group": "ANIM",
+      "cis": 9
+    },
+    {
+      "id": 66,
+      "label": "Staging",
+      "group": "ANIM",
+      "cis": 15
+    },
+    {
+      "id": 67,
+      "label": "Exaggeration",
+      "group": "ANIM",
+      "cis": 3
+    },
+    {
+      "id": 68,
+      "label": "Character Appeal",
+      "group": "ANIM",
+      "cis": 4
+    },
+    {
+      "id": 69,
+      "label": "Held Poses",
+      "group": "ANIM",
+      "cis": 73
+    },
+    {
+      "id": 70,
+      "label": "Limited Animation",
+      "group": "ANIM",
+      "cis": 39
+    },
+    {
+      "id": 71,
+      "label": "Idle Motion",
+      "group": "ANIM",
+      "cis": 8
+    },
+    {
+      "id": 72,
+      "label": "Pose-to-Pose Animation",
+      "group": "ANIM",
+      "cis": 33
+    },
+    {
+      "id": 73,
+      "label": "Three Animation Levels",
+      "group": "ANIM",
+      "cis": 30
+    },
+    {
+      "id": 74,
+      "label": "Pose Swap Animation",
+      "group": "ANIM",
+      "cis": 20
+    },
+    {
+      "id": 75,
+      "label": "Hybrid Animation",
+      "group": "ANIM",
+      "cis": 3
+    },
+    {
+      "id": 76,
+      "label": "Full Vector Animation",
+      "group": "ANIM",
+      "cis": 6
+    },
+    {
+      "id": 77,
+      "label": "Raster Images",
+      "group": "SVG",
+      "shape": "box",
+      "cis": 5945
+    },
+    {
+      "id": 78,
+      "label": "Vector Images",
+      "group": "SVG",
+      "cis": 3725
+    },
+    {
+      "id": 79,
+      "label": "SVG Format",
+      "group": "SVG",
+      "cis": 3108
+    },
+    {
+      "id": 80,
+      "label": "SVG Coordinate System",
+      "group": "SVG",
+      "cis": 3106
+    },
+    {
+      "id": 81,
+      "label": "ViewBox",
+      "group": "SVG",
+      "cis": 3
+    },
+    {
+      "id": 82,
+      "label": "SVG Basic Shapes",
+      "group": "SVG",
+      "cis": 2966
+    },
+    {
+      "id": 83,
+      "label": "SVG Paths",
+      "group": "SVG",
+      "cis": 1818
+    },
+    {
+      "id": 84,
+      "label": "Path Commands",
+      "group": "SVG",
+      "cis": 865
+    },
+    {
+      "id": 85,
+      "label": "Bezier Curves",
+      "group": "SVG",
+      "cis": 301
+    },
+    {
+      "id": 86,
+      "label": "Control Points",
+      "group": "SVG",
+      "cis": 2
+    },
+    {
+      "id": 87,
+      "label": "Catmull-Rom Splines",
+      "group": "SVG",
+      "cis": 1
+    },
+    {
+      "id": 88,
+      "label": "Path Winding Direction",
+      "group": "SVG",
+      "cis": 132
+    },
+    {
+      "id": 89,
+      "label": "Path Point Count",
+      "group": "SVG",
+      "cis": 431
+    },
+    {
+      "id": 90,
+      "label": "Fills and Strokes",
+      "group": "SVG",
+      "cis": 2
+    },
+    {
+      "id": 91,
+      "label": "Gradients",
+      "group": "SVG",
+      "cis": 1
+    },
+    {
+      "id": 92,
+      "label": "SVG Groups",
+      "group": "SVG",
+      "cis": 1145
+    },
+    {
+      "id": 93,
+      "label": "Layer Order",
+      "group": "SVG",
+      "cis": 313
+    },
+    {
+      "id": 94,
+      "label": "Named SVG Layers",
+      "group": "SVG",
+      "cis": 606
+    },
+    {
+      "id": 95,
+      "label": "SVG Symbols and Reuse",
+      "group": "SVG",
+      "cis": 1
+    },
+    {
+      "id": 96,
+      "label": "SVG Transforms",
+      "group": "SVG",
+      "cis": 136
+    },
+    {
+      "id": 97,
+      "label": "Transform Origin",
+      "group": "SVG",
+      "cis": 55
+    },
+    {
+      "id": 98,
+      "label": "Clip Paths",
+      "group": "SVG",
+      "cis": 21
+    },
+    {
+      "id": 99,
+      "label": "SVG Masks",
+      "group": "SVG",
+      "cis": 1
+    },
+    {
+      "id": 100,
+      "label": "SVG Optimization",
+      "group": "SVG",
+      "cis": 3
+    },
+    {
+      "id": 101,
+      "label": "HTML Canvas",
+      "group": "SVG",
+      "cis": 2
+    },
+    {
+      "id": 102,
+      "label": "SVG and Canvas Comparison",
+      "group": "SVG",
+      "cis": 1
+    },
+    {
+      "id": 103,
+      "label": "Inkscape Editor",
+      "group": "SVG",
+      "cis": 298
+    },
+    {
+      "id": 104,
+      "label": "Text-to-Image Generation",
+      "group": "ART",
+      "cis": 1724
+    },
+    {
+      "id": 105,
+      "label": "Image-to-Image Generation",
+      "group": "ART",
+      "cis": 424
+    },
+    {
+      "id": 106,
+      "label": "Character Reference Sheets",
+      "group": "ART",
+      "cis": 708
+    },
+    {
+      "id": 107,
+      "label": "Character Consistency",
+      "group": "ART",
+      "cis": 412
+    },
+    {
+      "id": 108,
+      "label": "Flat Color Art Style",
+      "group": "ART",
+      "cis": 296
+    },
+    {
+      "id": 109,
+      "label": "Clear Outlines",
+      "group": "ART",
+      "cis": 295
+    },
+    {
+      "id": 110,
+      "label": "Limb Separation in Art",
+      "group": "ART",
+      "cis": 295
+    },
+    {
+      "id": 111,
+      "label": "AI Drawing Errors",
+      "group": "ART",
+      "cis": 295
+    },
+    {
+      "id": 112,
+      "label": "Transparent Backgrounds",
+      "group": "ART",
+      "cis": 490
+    },
+    {
+      "id": 113,
+      "label": "Background Removal",
+      "group": "ART",
+      "cis": 455
+    },
+    {
+      "id": 114,
+      "label": "Edge Color Cleanup",
+      "group": "ART",
+      "cis": 295
+    },
+    {
+      "id": 115,
+      "label": "Image Trimming",
+      "group": "ART",
+      "cis": 34
+    },
+    {
+      "id": 116,
+      "label": "Pose Registration",
+      "group": "ART",
+      "cis": 33
+    },
+    {
+      "id": 117,
+      "label": "Segmentation Masks",
+      "group": "ART",
+      "cis": 159
+    },
+    {
+      "id": 118,
+      "label": "Segment Anything Model",
+      "group": "ART",
+      "cis": 75
+    },
+    {
+      "id": 119,
+      "label": "Inpainting",
+      "group": "ART",
+      "cis": 9
+    },
+    {
+      "id": 120,
+      "label": "Master Drawing",
+      "group": "ART",
+      "cis": 411
+    },
+    {
+      "id": 121,
+      "label": "Animation-Ready Art",
+      "group": "ART",
+      "cis": 294
+    },
+    {
+      "id": 122,
+      "label": "Image Tracing",
+      "group": "ART",
+      "cis": 610
+    },
+    {
+      "id": 123,
+      "label": "Color Quantization",
+      "group": "ART",
+      "cis": 304
+    },
+    {
+      "id": 124,
+      "label": "Edge Detection",
+      "group": "ART",
+      "cis": 299
+    },
+    {
+      "id": 125,
+      "label": "Curve Fitting",
+      "group": "ART",
+      "cis": 298
+    },
+    {
+      "id": 126,
+      "label": "Corner Detection",
+      "group": "ART",
+      "cis": 1
+    },
+    {
+      "id": 127,
+      "label": "Stacked and Cutout Layers",
+      "group": "ART",
+      "cis": 299
+    },
+    {
+      "id": 128,
+      "label": "Tracing Seams",
+      "group": "ART",
+      "cis": 295
+    },
+    {
+      "id": 129,
+      "label": "Speckle Removal",
+      "group": "ART",
+      "cis": 4
+    },
+    {
+      "id": 130,
+      "label": "Path Simplification",
+      "group": "ART",
+      "cis": 295
+    },
+    {
+      "id": 131,
+      "label": "VTracer Tool",
+      "group": "ART",
+      "cis": 3
+    },
+    {
+      "id": 132,
+      "label": "Potrace Tool",
+      "group": "ART",
+      "cis": 1
+    },
+    {
+      "id": 133,
+      "label": "Guided Hand Tracing",
+      "group": "ART",
+      "cis": 3
+    },
+    {
+      "id": 134,
+      "label": "AI-Generated SVG",
+      "group": "ART",
+      "cis": 3
+    },
+    {
+      "id": 135,
+      "label": "Commercial Vectorizers",
+      "group": "ART",
+      "cis": 3
+    },
+    {
+      "id": 136,
+      "label": "Tracing Method Comparison",
+      "group": "ART",
+      "cis": 2
+    },
+    {
+      "id": 137,
+      "label": "Traced SVG Cleanup",
+      "group": "ART",
+      "cis": 294
+    },
+    {
+      "id": 138,
+      "label": "Character Rig",
+      "group": "RIG",
+      "cis": 293
+    },
+    {
+      "id": 139,
+      "label": "Rest Pose",
+      "group": "RIG",
+      "cis": 116
+    },
+    {
+      "id": 140,
+      "label": "Body Part Separation",
+      "group": "RIG",
+      "cis": 74
+    },
+    {
+      "id": 141,
+      "label": "Part Hierarchy",
+      "group": "RIG",
+      "cis": 67
+    },
+    {
+      "id": 142,
+      "label": "Parent-Child Transforms",
+      "group": "RIG",
+      "cis": 55
+    },
+    {
+      "id": 143,
+      "label": "Pivot Points",
+      "group": "RIG",
+      "cis": 54
+    },
+    {
+      "id": 144,
+      "label": "Joints",
+      "group": "RIG",
+      "cis": 26
+    },
+    {
+      "id": 145,
+      "label": "Hidden Joint Overlap",
+      "group": "RIG",
+      "cis": 6
+    },
+    {
+      "id": 146,
+      "label": "Rig Draw Order",
+      "group": "RIG",
+      "cis": 6
+    },
+    {
+      "id": 147,
+      "label": "Forward Kinematics",
+      "group": "RIG",
+      "cis": 17
+    },
+    {
+      "id": 148,
+      "label": "Inverse Kinematics",
+      "group": "RIG",
+      "cis": 1
+    },
+    {
+      "id": 149,
+      "label": "Shape-Based Deformation",
+      "group": "RIG",
+      "cis": 77
+    },
+    {
+      "id": 150,
+      "label": "Bone-Based Deformation",
+      "group": "RIG",
+      "cis": 2
+    },
+    {
+      "id": 151,
+      "label": "Matching Path Points",
+      "group": "RIG",
+      "cis": 131
+    },
+    {
+      "id": 152,
+      "label": "Pose Deltas",
+      "group": "RIG",
+      "cis": 33
+    },
+    {
+      "id": 153,
+      "label": "Pose Library",
+      "group": "RIG",
+      "cis": 32
+    },
+    {
+      "id": 154,
+      "label": "Rig Naming Conventions",
+      "group": "RIG",
+      "cis": 11
+    },
+    {
+      "id": 155,
+      "label": "Rig Data Format",
+      "group": "RIG",
+      "cis": 10
+    },
+    {
+      "id": 156,
+      "label": "Reusable Mascot Rig",
+      "group": "RIG",
+      "cis": 5
+    },
+    {
+      "id": 157,
+      "label": "Hybrid Picture Plate",
+      "group": "RIG",
+      "cis": 2
+    },
+    {
+      "id": 158,
+      "label": "Rive Editor",
+      "group": "RIG",
+      "cis": 1
+    },
+    {
+      "id": 159,
+      "label": "Adobe Character Animator",
+      "group": "RIG",
+      "cis": 1
+    },
+    {
+      "id": 160,
+      "label": "Animation Loop",
+      "group": "MOVE",
+      "cis": 74
+    },
+    {
+      "id": 161,
+      "label": "RequestAnimationFrame",
+      "group": "MOVE",
+      "cis": 73
+    },
+    {
+      "id": 162,
+      "label": "Elapsed Time",
+      "group": "MOVE",
+      "cis": 71
+    },
+    {
+      "id": 163,
+      "label": "Frame Independence",
+      "group": "MOVE",
+      "cis": 56
+    },
+    {
+      "id": 164,
+      "label": "Linear Interpolation",
+      "group": "MOVE",
+      "cis": 127
+    },
+    {
+      "id": 165,
+      "label": "Easing Functions",
+      "group": "MOVE",
+      "cis": 85
+    },
+    {
+      "id": 166,
+      "label": "CSS Keyframe Animation",
+      "group": "MOVE",
+      "cis": 5
+    },
+    {
+      "id": 167,
+      "label": "CSS Transitions",
+      "group": "MOVE",
+      "cis": 1
+    },
+    {
+      "id": 168,
+      "label": "Web Animations API",
+      "group": "MOVE",
+      "cis": 4
+    },
+    {
+      "id": 169,
+      "label": "Spring Motion",
+      "group": "MOVE",
+      "cis": 1
+    },
+    {
+      "id": 170,
+      "label": "Path Morphing",
+      "group": "MOVE",
+      "cis": 20
+    },
+    {
+      "id": 171,
+      "label": "Transform Animation",
+      "group": "MOVE",
+      "cis": 25
+    },
+    {
+      "id": 172,
+      "label": "Time-Based Drawing",
+      "group": "MOVE",
+      "cis": 55
+    },
+    {
+      "id": 173,
+      "label": "Animation Timeline",
+      "group": "MOVE",
+      "cis": 19
+    },
+    {
+      "id": 174,
+      "label": "Motion Blending",
+      "group": "MOVE",
+      "cis": 21
+    },
+    {
+      "id": 175,
+      "label": "Weighted Blending",
+      "group": "MOVE",
+      "cis": 16
+    },
+    {
+      "id": 176,
+      "label": "Animation Layers",
+      "group": "MOVE",
+      "cis": 4
+    },
+    {
+      "id": 177,
+      "label": "Animation Priority",
+      "group": "MOVE",
+      "cis": 3
+    },
+    {
+      "id": 178,
+      "label": "State Machines",
+      "group": "MOVE",
+      "cis": 2
+    },
+    {
+      "id": 179,
+      "label": "Seeded Random Numbers",
+      "group": "MOVE",
+      "cis": 16
+    },
+    {
+      "id": 180,
+      "label": "Animation Libraries",
+      "group": "MOVE",
+      "cis": 3
+    },
+    {
+      "id": 181,
+      "label": "Anime.js Library",
+      "group": "MOVE",
+      "cis": 1
+    },
+    {
+      "id": 182,
+      "label": "GSAP Library",
+      "group": "MOVE",
+      "cis": 1
+    },
+    {
+      "id": 183,
+      "label": "Animation Performance",
+      "group": "MOVE",
+      "cis": 1
+    },
+    {
+      "id": 184,
+      "label": "Eye Rig",
+      "group": "PERF",
+      "cis": 10
+    },
+    {
+      "id": 185,
+      "label": "Eyelid Shapes",
+      "group": "PERF",
+      "cis": 3
+    },
+    {
+      "id": 186,
+      "label": "Blinking",
+      "group": "PERF",
+      "cis": 2
+    },
+    {
+      "id": 187,
+      "label": "Blink Timing",
+      "group": "PERF",
+      "cis": 1
+    },
+    {
+      "id": 188,
+      "label": "Gaze Direction",
+      "group": "PERF",
+      "cis": 2
+    },
+    {
+      "id": 189,
+      "label": "Gaze as Attention Cue",
+      "group": "PERF",
+      "cis": 1
+    },
+    {
+      "id": 190,
+      "label": "Eyebrow Expression",
+      "group": "PERF",
+      "cis": 4
+    },
+    {
+      "id": 191,
+      "label": "Breathing Motion",
+      "group": "PERF",
+      "cis": 1
+    },
+    {
+      "id": 192,
+      "label": "Head Tilt",
+      "group": "PERF",
+      "cis": 2
+    },
+    {
+      "id": 193,
+      "label": "Stress Nods",
+      "group": "PERF",
+      "cis": 1
+    },
+    {
+      "id": 194,
+      "label": "Hand Shapes",
+      "group": "PERF",
+      "cis": 15
+    },
+    {
+      "id": 195,
+      "label": "Arm Movement",
+      "group": "PERF",
+      "cis": 15
+    },
+    {
+      "id": 196,
+      "label": "Gestures",
+      "group": "PERF",
+      "cis": 14
+    },
+    {
+      "id": 197,
+      "label": "Pointing Gestures",
+      "group": "PERF",
+      "cis": 1
+    },
+    {
+      "id": 198,
+      "label": "Gesture Library",
+      "group": "PERF",
+      "cis": 6
+    },
+    {
+      "id": 199,
+      "label": "Emotional Expression",
+      "group": "PERF",
+      "cis": 3
+    },
+    {
+      "id": 200,
+      "label": "Gesture Trigger Words",
+      "group": "PERF",
+      "cis": 6
+    },
+    {
+      "id": 201,
+      "label": "Gesture Map",
+      "group": "PERF",
+      "cis": 3
+    },
+    {
+      "id": 202,
+      "label": "Gesture Lead Time",
+      "group": "PERF",
+      "cis": 2
+    },
+    {
+      "id": 203,
+      "label": "Gesture Collision Rules",
+      "group": "PERF",
+      "cis": 2
+    },
+    {
+      "id": 204,
+      "label": "Gesture Restraint",
+      "group": "PERF",
+      "cis": 1
+    },
+    {
+      "id": 205,
+      "label": "Mascot Personality in Motion",
+      "group": "PERF",
+      "cis": 2
+    },
+    {
+      "id": 206,
+      "label": "Spoken Language Sounds",
+      "group": "SOUND",
+      "shape": "box",
+      "cis": 1945
+    },
+    {
+      "id": 207,
+      "label": "Graphemes",
+      "group": "SOUND",
+      "cis": 977
+    },
+    {
+      "id": 208,
+      "label": "Phonemes",
+      "group": "SOUND",
+      "cis": 967
+    },
+    {
+      "id": 209,
+      "label": "Vowels",
+      "group": "SOUND",
+      "cis": 162
+    },
+    {
+      "id": 210,
+      "label": "Consonants",
+      "group": "SOUND",
+      "cis": 174
+    },
+    {
+      "id": 211,
+      "label": "Bilabial Consonants",
+      "group": "SOUND",
+      "cis": 16
+    },
+    {
+      "id": 212,
+      "label": "Diphthongs",
+      "group": "SOUND",
+      "cis": 1
+    },
+    {
+      "id": 213,
+      "label": "Syllables",
+      "group": "SOUND",
+      "cis": 156
+    },
+    {
+      "id": 214,
+      "label": "Word Stress",
+      "group": "SOUND",
+      "cis": 155
+    },
+    {
+      "id": 215,
+      "label": "Coarticulation",
+      "group": "SOUND",
+      "cis": 16
+    },
+    {
+      "id": 216,
+      "label": "International Phonetic Alphabet",
+      "group": "SOUND",
+      "cis": 1
+    },
+    {
+      "id": 217,
+      "label": "ARPAbet Labels",
+      "group": "SOUND",
+      "cis": 131
+    },
+    {
+      "id": 218,
+      "label": "Pronunciation Dictionaries",
+      "group": "SOUND",
+      "cis": 17
+    },
+    {
+      "id": 219,
+      "label": "Grapheme-to-Phoneme Conversion",
+      "group": "SOUND",
+      "cis": 9
+    },
+    {
+      "id": 220,
+      "label": "Difficult Pronunciations",
+      "group": "SOUND",
+      "cis": 3
+    },
+    {
+      "id": 221,
+      "label": "Prosody",
+      "group": "SOUND",
+      "cis": 22
+    },
+    {
+      "id": 222,
+      "label": "Sound Waves",
+      "group": "SOUND",
+      "shape": "box",
+      "cis": 461
+    },
+    {
+      "id": 223,
+      "label": "Waveforms",
+      "group": "SOUND",
+      "cis": 460
+    },
+    {
+      "id": 224,
+      "label": "Sample Rate",
+      "group": "SOUND",
+      "cis": 97
+    },
+    {
+      "id": 225,
+      "label": "Bit Depth",
+      "group": "SOUND",
+      "cis": 107
+    },
+    {
+      "id": 226,
+      "label": "Audio Channels",
+      "group": "SOUND",
+      "cis": 4
+    },
+    {
+      "id": 227,
+      "label": "Audio Peaks and Clipping",
+      "group": "SOUND",
+      "cis": 10
+    },
+    {
+      "id": 228,
+      "label": "Loudness",
+      "group": "SOUND",
+      "cis": 31
+    },
+    {
+      "id": 229,
+      "label": "Loudness Units",
+      "group": "SOUND",
+      "cis": 9
+    },
+    {
+      "id": 230,
+      "label": "Background Noise",
+      "group": "SOUND",
+      "cis": 26
+    },
+    {
+      "id": 231,
+      "label": "Silence Trimming",
+      "group": "SOUND",
+      "cis": 16
+    },
+    {
+      "id": 232,
+      "label": "Uncompressed Audio",
+      "group": "SOUND",
+      "cis": 96
+    },
+    {
+      "id": 233,
+      "label": "Lossy Audio Compression",
+      "group": "SOUND",
+      "cis": 70
+    },
+    {
+      "id": 234,
+      "label": "Audio Bit Rate",
+      "group": "SOUND",
+      "cis": 69
+    },
+    {
+      "id": 235,
+      "label": "Opus Audio Format",
+      "group": "SOUND",
+      "cis": 4
+    },
+    {
+      "id": 236,
+      "label": "MP3 and AAC Formats",
+      "group": "SOUND",
+      "cis": 64
+    },
+    {
+      "id": 237,
+      "label": "Speech Bit Rate Selection",
+      "group": "SOUND",
+      "cis": 3
+    },
+    {
+      "id": 238,
+      "label": "FFmpeg Audio Conversion",
+      "group": "SOUND",
+      "cis": 6
+    },
+    {
+      "id": 239,
+      "label": "Text-to-Speech",
+      "group": "TTS",
+      "cis": 165
+    },
+    {
+      "id": 240,
+      "label": "Neural Speech Models",
+      "group": "TTS",
+      "cis": 75
+    },
+    {
+      "id": 241,
+      "label": "Local and Hosted Models",
+      "group": "TTS",
+      "cis": 24
+    },
+    {
+      "id": 242,
+      "label": "CPU and GPU Processing",
+      "group": "TTS",
+      "cis": 18
+    },
+    {
+      "id": 243,
+      "label": "Preset Voices",
+      "group": "TTS",
+      "cis": 10
+    },
+    {
+      "id": 244,
+      "label": "Speaking Rate",
+      "group": "TTS",
+      "cis": 7
+    },
+    {
+      "id": 245,
+      "label": "Voice Emotion",
+      "group": "TTS",
+      "cis": 14
+    },
+    {
+      "id": 246,
+      "label": "Pronunciation Control",
+      "group": "TTS",
+      "cis": 2
+    },
+    {
+      "id": 247,
+      "label": "Speech Markup Language",
+      "group": "TTS",
+      "cis": 1
+    },
+    {
+      "id": 248,
+      "label": "Writing for the Ear",
+      "group": "TTS",
+      "cis": 15
+    },
+    {
+      "id": 249,
+      "label": "Mascot Clip Scripts",
+      "group": "TTS",
+      "cis": 9
+    },
+    {
+      "id": 250,
+      "label": "Voice and Character Matching",
+      "group": "TTS",
+      "cis": 8
+    },
+    {
+      "id": 251,
+      "label": "Voice Description",
+      "group": "TTS",
+      "cis": 7
+    },
+    {
+      "id": 252,
+      "label": "Voice Cloning",
+      "group": "TTS",
+      "cis": 20
+    },
+    {
+      "id": 253,
+      "label": "Reference Voice Sample",
+      "group": "TTS",
+      "cis": 25
+    },
+    {
+      "id": 254,
+      "label": "Original Voice Design",
+      "group": "TTS",
+      "cis": 2
+    },
+    {
+      "id": 255,
+      "label": "Image-to-Video Generation",
+      "group": "TTS",
+      "cis": 2
+    },
+    {
+      "id": 256,
+      "label": "Seedance Voice Creation",
+      "group": "TTS",
+      "cis": 1
+    },
+    {
+      "id": 257,
+      "label": "Voice Cloning Consent",
+      "group": "TTS",
+      "cis": 8
+    },
+    {
+      "id": 258,
+      "label": "Audio Watermarks",
+      "group": "TTS",
+      "cis": 6
+    },
+    {
+      "id": 259,
+      "label": "Synthetic Voice Disclosure",
+      "group": "TTS",
+      "cis": 5
+    },
+    {
+      "id": 260,
+      "label": "Kokoro Speech Model",
+      "group": "TTS",
+      "cis": 8
+    },
+    {
+      "id": 261,
+      "label": "Chatterbox Turbo Model",
+      "group": "TTS",
+      "cis": 9
+    },
+    {
+      "id": 262,
+      "label": "Vocal Sound Tags",
+      "group": "TTS",
+      "cis": 1
+    },
+    {
+      "id": 263,
+      "label": "Multiple Voice Takes",
+      "group": "TTS",
+      "cis": 5
+    },
+    {
+      "id": 264,
+      "label": "Piper Speech Engine",
+      "group": "TTS",
+      "cis": 1
+    },
+    {
+      "id": 265,
+      "label": "Commercial Voice Services",
+      "group": "TTS",
+      "cis": 4
+    },
+    {
+      "id": 266,
+      "label": "Voice Model Selection",
+      "group": "TTS",
+      "cis": 2
+    },
+    {
+      "id": 267,
+      "label": "Word Timestamps",
+      "group": "SYNC",
+      "cis": 80
+    },
+    {
+      "id": 268,
+      "label": "Phoneme Timestamps",
+      "group": "SYNC",
+      "cis": 48
+    },
+    {
+      "id": 269,
+      "label": "Model-Reported Times",
+      "group": "SYNC",
+      "cis": 5
+    },
+    {
+      "id": 270,
+      "label": "Acoustic Models",
+      "group": "SYNC",
+      "cis": 13
+    },
+    {
+      "id": 271,
+      "label": "Forced Alignment",
+      "group": "SYNC",
+      "cis": 7
+    },
+    {
+      "id": 272,
+      "label": "PocketSphinx Aligner",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 273,
+      "label": "Montreal Forced Aligner",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 274,
+      "label": "Speech Recognition Timing",
+      "group": "SYNC",
+      "cis": 5
+    },
+    {
+      "id": 275,
+      "label": "Spelling-Based Timing",
+      "group": "SYNC",
+      "cis": 5
+    },
+    {
+      "id": 276,
+      "label": "Alignment Accuracy",
+      "group": "SYNC",
+      "cis": 4
+    },
+    {
+      "id": 277,
+      "label": "Clip Timing Format",
+      "group": "SYNC",
+      "cis": 20
+    },
+    {
+      "id": 278,
+      "label": "Lip Sync",
+      "group": "SYNC",
+      "cis": 160
+    },
+    {
+      "id": 279,
+      "label": "Visemes",
+      "group": "SYNC",
+      "cis": 144
+    },
+    {
+      "id": 280,
+      "label": "Phoneme-to-Viseme Mapping",
+      "group": "SYNC",
+      "cis": 65
+    },
+    {
+      "id": 281,
+      "label": "Mouth Shapes",
+      "group": "SYNC",
+      "cis": 76
+    },
+    {
+      "id": 282,
+      "label": "Nine-Shape Mouth Chart",
+      "group": "SYNC",
+      "cis": 64
+    },
+    {
+      "id": 283,
+      "label": "Rest Mouth",
+      "group": "SYNC",
+      "cis": 16
+    },
+    {
+      "id": 284,
+      "label": "Mouth Layers",
+      "group": "SYNC",
+      "cis": 7
+    },
+    {
+      "id": 285,
+      "label": "Jaw Movement",
+      "group": "SYNC",
+      "cis": 4
+    },
+    {
+      "id": 286,
+      "label": "Tongue and Teeth Layers",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 287,
+      "label": "Mouth Shape Blending",
+      "group": "SYNC",
+      "cis": 15
+    },
+    {
+      "id": 288,
+      "label": "Lip Closure Rule",
+      "group": "SYNC",
+      "cis": 15
+    },
+    {
+      "id": 289,
+      "label": "Minimum Shape Duration",
+      "group": "SYNC",
+      "cis": 15
+    },
+    {
+      "id": 290,
+      "label": "Mouth Lead Time",
+      "group": "SYNC",
+      "cis": 15
+    },
+    {
+      "id": 291,
+      "label": "Silence Mouth Closing",
+      "group": "SYNC",
+      "cis": 15
+    },
+    {
+      "id": 292,
+      "label": "Mouths for Unusual Faces",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 293,
+      "label": "Mouth Overlay on Pictures",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 294,
+      "label": "Viseme Speech Services",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 295,
+      "label": "Rhubarb Lip Sync Tool",
+      "group": "SYNC",
+      "cis": 1
+    },
+    {
+      "id": 296,
+      "label": "Mouth Timeline",
+      "group": "SYNC",
+      "cis": 14
+    },
+    {
+      "id": 297,
+      "label": "Lip Sync Diagnosis",
+      "group": "SYNC",
+      "cis": 3
+    },
+    {
+      "id": 298,
+      "label": "HTML Audio Element",
+      "group": "PLAY",
+      "cis": 48
+    },
+    {
+      "id": 299,
+      "label": "Web Audio API",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 300,
+      "label": "Audio Clock Synchronization",
+      "group": "PLAY",
+      "cis": 14
+    },
+    {
+      "id": 301,
+      "label": "Clip Player",
+      "group": "PLAY",
+      "cis": 10
+    },
+    {
+      "id": 302,
+      "label": "Playback Controls",
+      "group": "PLAY",
+      "cis": 30
+    },
+    {
+      "id": 303,
+      "label": "Captions",
+      "group": "PLAY",
+      "cis": 14
+    },
+    {
+      "id": 304,
+      "label": "Iframe Embedding",
+      "group": "PLAY",
+      "cis": 19
+    },
+    {
+      "id": 305,
+      "label": "Iframe Sandboxing",
+      "group": "PLAY",
+      "cis": 6
+    },
+    {
+      "id": 306,
+      "label": "Window Messaging",
+      "group": "PLAY",
+      "cis": 6
+    },
+    {
+      "id": 307,
+      "label": "Mascot Message Protocol",
+      "group": "PLAY",
+      "cis": 5
+    },
+    {
+      "id": 308,
+      "label": "Player and Rig Separation",
+      "group": "PLAY",
+      "cis": 4
+    },
+    {
+      "id": 309,
+      "label": "Self-Contained Clip Files",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 310,
+      "label": "Lazy Loading",
+      "group": "PLAY",
+      "cis": 3
+    },
+    {
+      "id": 311,
+      "label": "Browser Caching",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 312,
+      "label": "Textbook Page Embedding",
+      "group": "PLAY",
+      "cis": 2
+    },
+    {
+      "id": 313,
+      "label": "Browser Autoplay Policy",
+      "group": "PLAY",
+      "cis": 2
+    },
+    {
+      "id": 314,
+      "label": "Opt-In Playback Rule",
+      "group": "PLAY",
+      "cis": 14
+    },
+    {
+      "id": 315,
+      "label": "Browser Cookies",
+      "group": "PLAY",
+      "cis": 30
+    },
+    {
+      "id": 316,
+      "label": "Session Cookies",
+      "group": "PLAY",
+      "cis": 13
+    },
+    {
+      "id": 317,
+      "label": "Persistent Cookies",
+      "group": "PLAY",
+      "cis": 13
+    },
+    {
+      "id": 318,
+      "label": "Cookie Path and Lifetime",
+      "group": "PLAY",
+      "cis": 12
+    },
+    {
+      "id": 319,
+      "label": "Quiet Default Settings",
+      "group": "PLAY",
+      "cis": 6
+    },
+    {
+      "id": 320,
+      "label": "Separate Motion and Sound",
+      "group": "PLAY",
+      "cis": 6
+    },
+    {
+      "id": 321,
+      "label": "Book-Wide Preferences Panel",
+      "group": "PLAY",
+      "cis": 5
+    },
+    {
+      "id": 322,
+      "label": "Shared Computer Preferences",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 323,
+      "label": "Deployment at Any Address",
+      "group": "PLAY",
+      "cis": 6
+    },
+    {
+      "id": 324,
+      "label": "Embedded Cookie Limits",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 325,
+      "label": "Autoplay Fallback",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 326,
+      "label": "Classroom Headphone Use",
+      "group": "PLAY",
+      "cis": 1
+    },
+    {
+      "id": 327,
+      "label": "Promotional Videos",
+      "group": "VID",
+      "cis": 19
+    },
+    {
+      "id": 328,
+      "label": "Promo Storyboards",
+      "group": "VID",
+      "cis": 6
+    },
+    {
+      "id": 329,
+      "label": "Thirty-Second Script",
+      "group": "VID",
+      "cis": 5
+    },
+    {
+      "id": 330,
+      "label": "Opening Hook",
+      "group": "VID",
+      "cis": 4
+    },
+    {
+      "id": 331,
+      "label": "Portrait and Landscape Formats",
+      "group": "VID",
+      "cis": 5
+    },
+    {
+      "id": 332,
+      "label": "Safe Layout Areas",
+      "group": "VID",
+      "cis": 4
+    },
+    {
+      "id": 333,
+      "label": "Headless Browser",
+      "group": "VID",
+      "cis": 16
+    },
+    {
+      "id": 334,
+      "label": "Deterministic Rendering",
+      "group": "VID",
+      "cis": 14
+    },
+    {
+      "id": 335,
+      "label": "Frame-by-Frame Capture",
+      "group": "VID",
+      "cis": 13
+    },
+    {
+      "id": 336,
+      "label": "Burned-In Captions",
+      "group": "VID",
+      "cis": 4
+    },
+    {
+      "id": 337,
+      "label": "Background Music",
+      "group": "VID",
+      "cis": 5
+    },
+    {
+      "id": 338,
+      "label": "Music Ducking",
+      "group": "VID",
+      "cis": 4
+    },
+    {
+      "id": 339,
+      "label": "Online Loudness Targets",
+      "group": "VID",
+      "cis": 4
+    },
+    {
+      "id": 340,
+      "label": "Video Codecs",
+      "group": "VID",
+      "cis": 7
+    },
+    {
+      "id": 341,
+      "label": "Video Containers",
+      "group": "VID",
+      "cis": 6
+    },
+    {
+      "id": 342,
+      "label": "FFmpeg Video Encoding",
+      "group": "VID",
+      "cis": 5
+    },
+    {
+      "id": 343,
+      "label": "Video Title and Description",
+      "group": "VID",
+      "cis": 2
+    },
+    {
+      "id": 344,
+      "label": "Video Publishing",
+      "group": "VID",
+      "cis": 1
+    },
+    {
+      "id": 345,
+      "label": "Mascot-Narrated Promo",
+      "group": "VID",
+      "cis": 3
+    },
+    {
+      "id": 346,
+      "label": "Digital Accessibility",
+      "group": "QUAL",
+      "cis": 20
+    },
+    {
+      "id": 347,
+      "label": "WCAG Audio Control",
+      "group": "QUAL",
+      "cis": 3
+    },
+    {
+      "id": 348,
+      "label": "WCAG Pause Stop Hide",
+      "group": "QUAL",
+      "cis": 3
+    },
+    {
+      "id": 349,
+      "label": "Reduced Motion Preference",
+      "group": "QUAL",
+      "cis": 6
+    },
+    {
+      "id": 350,
+      "label": "Keyboard Access",
+      "group": "QUAL",
+      "cis": 3
+    },
+    {
+      "id": 351,
+      "label": "Screen Reader Support",
+      "group": "QUAL",
+      "cis": 4
+    },
+    {
+      "id": 352,
+      "label": "Clip Transcripts",
+      "group": "QUAL",
+      "cis": 3
+    },
+    {
+      "id": 353,
+      "label": "Text Completeness Rule",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 354,
+      "label": "Lip Sync Review",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 355,
+      "label": "Contact Sheets",
+      "group": "QUAL",
+      "cis": 3
+    },
+    {
+      "id": 356,
+      "label": "File Size Budgets",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 357,
+      "label": "Automated Player Tests",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 358,
+      "label": "Learning Experiments",
+      "group": "QUAL",
+      "cis": 13
+    },
+    {
+      "id": 359,
+      "label": "Three-Group Comparison",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 360,
+      "label": "Sample Size Planning",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 361,
+      "label": "Mute and Replay Measures",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 362,
+      "label": "Think-Aloud Testing",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 363,
+      "label": "Student Data Privacy",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 364,
+      "label": "Observing Classroom Distraction",
+      "group": "QUAL",
+      "cis": 2
+    },
+    {
+      "id": 365,
+      "label": "Mascot Learning Study",
+      "group": "QUAL",
+      "cis": 1
+    },
+    {
+      "id": 366,
+      "label": "Open-Source Licenses",
+      "group": "AUTO",
+      "shape": "box",
+      "cis": 26
+    },
+    {
+      "id": 367,
+      "label": "Permissive Licenses",
+      "group": "AUTO",
+      "cis": 6
+    },
+    {
+      "id": 368,
+      "label": "Copyleft Licenses",
+      "group": "AUTO",
+      "cis": 2
+    },
+    {
+      "id": 369,
+      "label": "Free but Proprietary Software",
+      "group": "AUTO",
+      "cis": 3
+    },
+    {
+      "id": 370,
+      "label": "Creative Commons Licenses",
+      "group": "AUTO",
+      "cis": 11
+    },
+    {
+      "id": 371,
+      "label": "Artwork and Code Licensing",
+      "group": "AUTO",
+      "cis": 5
+    },
+    {
+      "id": 372,
+      "label": "AI Model Licenses",
+      "group": "AUTO",
+      "cis": 3
+    },
+    {
+      "id": 373,
+      "label": "AI Service Terms",
+      "group": "AUTO",
+      "cis": 2
+    },
+    {
+      "id": 374,
+      "label": "Artist Attribution",
+      "group": "AUTO",
+      "cis": 5
+    },
+    {
+      "id": 375,
+      "label": "Tool Selection Questions",
+      "group": "AUTO",
+      "cis": 1
+    },
+    {
+      "id": 376,
+      "label": "Coding Agents",
+      "group": "AUTO",
+      "cis": 5
+    },
+    {
+      "id": 377,
+      "label": "Agent Skills",
+      "group": "AUTO",
+      "cis": 4
+    },
+    {
+      "id": 378,
+      "label": "Human Review Points",
+      "group": "AUTO",
+      "cis": 3
+    },
+    {
+      "id": 379,
+      "label": "Build Scripts",
+      "group": "AUTO",
+      "cis": 11
+    },
+    {
+      "id": 380,
+      "label": "Batch Manifests",
+      "group": "AUTO",
+      "cis": 5
+    },
+    {
+      "id": 381,
+      "label": "Text Hashing",
+      "group": "AUTO",
+      "cis": 5
+    },
+    {
+      "id": 382,
+      "label": "Regenerate Changed Clips",
+      "group": "AUTO",
+      "cis": 4
+    },
+    {
+      "id": 383,
+      "label": "Large Files Outside Git",
+      "group": "AUTO",
+      "cis": 4
+    },
+    {
+      "id": 384,
+      "label": "Mascot Source Package",
+      "group": "AUTO",
+      "cis": 4
+    },
+    {
+      "id": 385,
+      "label": "Multi-Mascot Clip Library",
+      "group": "AUTO",
+      "cis": 3
+    },
+    {
+      "id": 386,
+      "label": "Complete Mascot Workflow",
+      "group": "AUTO",
+      "cis": 2
+    },
+    {
+      "id": 387,
+      "label": "Talking Mascot Capstone",
+      "group": "AUTO",
+      "cis": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 1
+    },
+    {
+      "from": 4,
+      "to": 1
+    },
+    {
+      "from": 4,
+      "to": 3
+    },
+    {
+      "from": 5,
+      "to": 4
+    },
+    {
+      "from": 6,
+      "to": 3
+    },
+    {
+      "from": 7,
+      "to": 3
+    },
+    {
+      "from": 8,
+      "to": 1
+    },
+    {
+      "from": 10,
+      "to": 9
+    },
+    {
+      "from": 11,
+      "to": 9
+    },
+    {
+      "from": 13,
+      "to": 12
+    },
+    {
+      "from": 14,
+      "to": 13
+    },
+    {
+      "from": 16,
+      "to": 3
+    },
+    {
+      "from": 16,
+      "to": 15
+    },
+    {
+      "from": 17,
+      "to": 1
+    },
+    {
+      "from": 19,
+      "to": 18
+    },
+    {
+      "from": 20,
+      "to": 18
+    },
+    {
+      "from": 20,
+      "to": 50
+    },
+    {
+      "from": 21,
+      "to": 18
+    },
+    {
+      "from": 22,
+      "to": 17
+    },
+    {
+      "from": 23,
+      "to": 15
+    },
+    {
+      "from": 24,
+      "to": 23
+    },
+    {
+      "from": 25,
+      "to": 23
+    },
+    {
+      "from": 26,
+      "to": 23
+    },
+    {
+      "from": 27,
+      "to": 26
+    },
+    {
+      "from": 29,
+      "to": 28
+    },
+    {
+      "from": 30,
+      "to": 29
+    },
+    {
+      "from": 31,
+      "to": 30
+    },
+    {
+      "from": 32,
+      "to": 30
+    },
+    {
+      "from": 33,
+      "to": 30
+    },
+    {
+      "from": 34,
+      "to": 30
+    },
+    {
+      "from": 35,
+      "to": 30
+    },
+    {
+      "from": 36,
+      "to": 24
+    },
+    {
+      "from": 36,
+      "to": 30
+    },
+    {
+      "from": 37,
+      "to": 36
+    },
+    {
+      "from": 38,
+      "to": 30
+    },
+    {
+      "from": 39,
+      "to": 33
+    },
+    {
+      "from": 40,
+      "to": 28
+    },
+    {
+      "from": 41,
+      "to": 40
+    },
+    {
+      "from": 42,
+      "to": 41
+    },
+    {
+      "from": 43,
+      "to": 24
+    },
+    {
+      "from": 44,
+      "to": 29
+    },
+    {
+      "from": 45,
+      "to": 32
+    },
+    {
+      "from": 46,
+      "to": 26
+    },
+    {
+      "from": 46,
+      "to": 28
+    },
+    {
+      "from": 47,
+      "to": 31
+    },
+    {
+      "from": 48,
+      "to": 25
+    },
+    {
+      "from": 48,
+      "to": 33
+    },
+    {
+      "from": 48,
+      "to": 34
+    },
+    {
+      "from": 49,
+      "to": 39
+    },
+    {
+      "from": 49,
+      "to": 42
+    },
+    {
+      "from": 49,
+      "to": 43
+    },
+    {
+      "from": 49,
+      "to": 46
+    },
+    {
+      "from": 49,
+      "to": 47
+    },
+    {
+      "from": 49,
+      "to": 48
+    },
+    {
+      "from": 51,
+      "to": 50
+    },
+    {
+      "from": 52,
+      "to": 50
+    },
+    {
+      "from": 53,
+      "to": 51
+    },
+    {
+      "from": 53,
+      "to": 52
+    },
+    {
+      "from": 54,
+      "to": 52
+    },
+    {
+      "from": 55,
+      "to": 54
+    },
+    {
+      "from": 56,
+      "to": 53
+    },
+    {
+      "from": 57,
+      "to": 55
+    },
+    {
+      "from": 57,
+      "to": 56
+    },
+    {
+      "from": 58,
+      "to": 57
+    },
+    {
+      "from": 59,
+      "to": 58
+    },
+    {
+      "from": 60,
+      "to": 56
+    },
+    {
+      "from": 61,
+      "to": 54
+    },
+    {
+      "from": 61,
+      "to": 56
+    },
+    {
+      "from": 62,
+      "to": 57
+    },
+    {
+      "from": 63,
+      "to": 62
+    },
+    {
+      "from": 64,
+      "to": 57
+    },
+    {
+      "from": 65,
+      "to": 63
+    },
+    {
+      "from": 66,
+      "to": 50
+    },
+    {
+      "from": 67,
+      "to": 60
+    },
+    {
+      "from": 68,
+      "to": 26
+    },
+    {
+      "from": 68,
+      "to": 66
+    },
+    {
+      "from": 69,
+      "to": 54
+    },
+    {
+      "from": 70,
+      "to": 69
+    },
+    {
+      "from": 71,
+      "to": 65
+    },
+    {
+      "from": 71,
+      "to": 70
+    },
+    {
+      "from": 72,
+      "to": 55
+    },
+    {
+      "from": 72,
+      "to": 69
+    },
+    {
+      "from": 73,
+      "to": 20
+    },
+    {
+      "from": 73,
+      "to": 70
+    },
+    {
+      "from": 74,
+      "to": 25
+    },
+    {
+      "from": 74,
+      "to": 73
+    },
+    {
+      "from": 75,
+      "to": 73
+    },
+    {
+      "from": 75,
+      "to": 77
+    },
+    {
+      "from": 76,
+      "to": 73
+    },
+    {
+      "from": 76,
+      "to": 78
+    },
+    {
+      "from": 78,
+      "to": 77
+    },
+    {
+      "from": 79,
+      "to": 1
+    },
+    {
+      "from": 79,
+      "to": 78
+    },
+    {
+      "from": 80,
+      "to": 79
+    },
+    {
+      "from": 81,
+      "to": 80
+    },
+    {
+      "from": 82,
+      "to": 80
+    },
+    {
+      "from": 83,
+      "to": 82
+    },
+    {
+      "from": 84,
+      "to": 83
+    },
+    {
+      "from": 85,
+      "to": 84
+    },
+    {
+      "from": 86,
+      "to": 85
+    },
+    {
+      "from": 87,
+      "to": 86
+    },
+    {
+      "from": 88,
+      "to": 84
+    },
+    {
+      "from": 89,
+      "to": 84
+    },
+    {
+      "from": 90,
+      "to": 2
+    },
+    {
+      "from": 90,
+      "to": 82
+    },
+    {
+      "from": 91,
+      "to": 90
+    },
+    {
+      "from": 92,
+      "to": 82
+    },
+    {
+      "from": 93,
+      "to": 92
+    },
+    {
+      "from": 94,
+      "to": 92
+    },
+    {
+      "from": 95,
+      "to": 92
+    },
+    {
+      "from": 96,
+      "to": 80
+    },
+    {
+      "from": 96,
+      "to": 92
+    },
+    {
+      "from": 97,
+      "to": 96
+    },
+    {
+      "from": 98,
+      "to": 83
+    },
+    {
+      "from": 98,
+      "to": 92
+    },
+    {
+      "from": 99,
+      "to": 98
+    },
+    {
+      "from": 100,
+      "to": 19
+    },
+    {
+      "from": 100,
+      "to": 89
+    },
+    {
+      "from": 100,
+      "to": 94
+    },
+    {
+      "from": 101,
+      "to": 3
+    },
+    {
+      "from": 101,
+      "to": 77
+    },
+    {
+      "from": 102,
+      "to": 79
+    },
+    {
+      "from": 102,
+      "to": 101
+    },
+    {
+      "from": 103,
+      "to": 83
+    },
+    {
+      "from": 103,
+      "to": 94
+    },
+    {
+      "from": 104,
+      "to": 13
+    },
+    {
+      "from": 104,
+      "to": 77
+    },
+    {
+      "from": 105,
+      "to": 104
+    },
+    {
+      "from": 106,
+      "to": 26
+    },
+    {
+      "from": 106,
+      "to": 104
+    },
+    {
+      "from": 107,
+      "to": 25
+    },
+    {
+      "from": 107,
+      "to": 105
+    },
+    {
+      "from": 107,
+      "to": 106
+    },
+    {
+      "from": 108,
+      "to": 104
+    },
+    {
+      "from": 109,
+      "to": 108
+    },
+    {
+      "from": 110,
+      "to": 106
+    },
+    {
+      "from": 111,
+      "to": 14
+    },
+    {
+      "from": 111,
+      "to": 104
+    },
+    {
+      "from": 112,
+      "to": 77
+    },
+    {
+      "from": 113,
+      "to": 112
+    },
+    {
+      "from": 114,
+      "to": 113
+    },
+    {
+      "from": 115,
+      "to": 112
+    },
+    {
+      "from": 116,
+      "to": 25
+    },
+    {
+      "from": 116,
+      "to": 115
+    },
+    {
+      "from": 117,
+      "to": 113
+    },
+    {
+      "from": 118,
+      "to": 117
+    },
+    {
+      "from": 119,
+      "to": 105
+    },
+    {
+      "from": 119,
+      "to": 117
+    },
+    {
+      "from": 120,
+      "to": 25
+    },
+    {
+      "from": 120,
+      "to": 107
+    },
+    {
+      "from": 121,
+      "to": 109
+    },
+    {
+      "from": 121,
+      "to": 110
+    },
+    {
+      "from": 121,
+      "to": 111
+    },
+    {
+      "from": 121,
+      "to": 114
+    },
+    {
+      "from": 121,
+      "to": 120
+    },
+    {
+      "from": 122,
+      "to": 78
+    },
+    {
+      "from": 122,
+      "to": 83
+    },
+    {
+      "from": 123,
+      "to": 122
+    },
+    {
+      "from": 124,
+      "to": 122
+    },
+    {
+      "from": 125,
+      "to": 85
+    },
+    {
+      "from": 125,
+      "to": 124
+    },
+    {
+      "from": 126,
+      "to": 125
+    },
+    {
+      "from": 127,
+      "to": 93
+    },
+    {
+      "from": 127,
+      "to": 123
+    },
+    {
+      "from": 128,
+      "to": 127
+    },
+    {
+      "from": 129,
+      "to": 123
+    },
+    {
+      "from": 130,
+      "to": 89
+    },
+    {
+      "from": 130,
+      "to": 125
+    },
+    {
+      "from": 131,
+      "to": 9
+    },
+    {
+      "from": 131,
+      "to": 127
+    },
+    {
+      "from": 131,
+      "to": 129
+    },
+    {
+      "from": 132,
+      "to": 9
+    },
+    {
+      "from": 132,
+      "to": 125
+    },
+    {
+      "from": 133,
+      "to": 103
+    },
+    {
+      "from": 133,
+      "to": 122
+    },
+    {
+      "from": 134,
+      "to": 13
+    },
+    {
+      "from": 134,
+      "to": 83
+    },
+    {
+      "from": 135,
+      "to": 122
+    },
+    {
+      "from": 136,
+      "to": 131
+    },
+    {
+      "from": 136,
+      "to": 133
+    },
+    {
+      "from": 136,
+      "to": 134
+    },
+    {
+      "from": 136,
+      "to": 135
+    },
+    {
+      "from": 137,
+      "to": 103
+    },
+    {
+      "from": 137,
+      "to": 128
+    },
+    {
+      "from": 137,
+      "to": 130
+    },
+    {
+      "from": 138,
+      "to": 94
+    },
+    {
+      "from": 138,
+      "to": 121
+    },
+    {
+      "from": 138,
+      "to": 137
+    },
+    {
+      "from": 139,
+      "to": 120
+    },
+    {
+      "from": 139,
+      "to": 138
+    },
+    {
+      "from": 140,
+      "to": 117
+    },
+    {
+      "from": 140,
+      "to": 118
+    },
+    {
+      "from": 140,
+      "to": 138
+    },
+    {
+      "from": 141,
+      "to": 92
+    },
+    {
+      "from": 141,
+      "to": 140
+    },
+    {
+      "from": 142,
+      "to": 96
+    },
+    {
+      "from": 142,
+      "to": 141
+    },
+    {
+      "from": 143,
+      "to": 97
+    },
+    {
+      "from": 143,
+      "to": 142
+    },
+    {
+      "from": 144,
+      "to": 143
+    },
+    {
+      "from": 145,
+      "to": 119
+    },
+    {
+      "from": 145,
+      "to": 144
+    },
+    {
+      "from": 146,
+      "to": 93
+    },
+    {
+      "from": 146,
+      "to": 140
+    },
+    {
+      "from": 147,
+      "to": 144
+    },
+    {
+      "from": 148,
+      "to": 147
+    },
+    {
+      "from": 149,
+      "to": 139
+    },
+    {
+      "from": 149,
+      "to": 151
+    },
+    {
+      "from": 150,
+      "to": 144
+    },
+    {
+      "from": 151,
+      "to": 88
+    },
+    {
+      "from": 151,
+      "to": 89
+    },
+    {
+      "from": 152,
+      "to": 139
+    },
+    {
+      "from": 152,
+      "to": 151
+    },
+    {
+      "from": 153,
+      "to": 25
+    },
+    {
+      "from": 153,
+      "to": 72
+    },
+    {
+      "from": 153,
+      "to": 116
+    },
+    {
+      "from": 153,
+      "to": 152
+    },
+    {
+      "from": 154,
+      "to": 94
+    },
+    {
+      "from": 154,
+      "to": 141
+    },
+    {
+      "from": 155,
+      "to": 7
+    },
+    {
+      "from": 155,
+      "to": 153
+    },
+    {
+      "from": 155,
+      "to": 154
+    },
+    {
+      "from": 156,
+      "to": 76
+    },
+    {
+      "from": 156,
+      "to": 139
+    },
+    {
+      "from": 156,
+      "to": 145
+    },
+    {
+      "from": 156,
+      "to": 146
+    },
+    {
+      "from": 156,
+      "to": 155
+    },
+    {
+      "from": 157,
+      "to": 75
+    },
+    {
+      "from": 157,
+      "to": 81
+    },
+    {
+      "from": 157,
+      "to": 98
+    },
+    {
+      "from": 157,
+      "to": 119
+    },
+    {
+      "from": 158,
+      "to": 150
+    },
+    {
+      "from": 158,
+      "to": 178
+    },
+    {
+      "from": 159,
+      "to": 138
+    },
+    {
+      "from": 159,
+      "to": 279
+    },
+    {
+      "from": 160,
+      "to": 3
+    },
+    {
+      "from": 160,
+      "to": 53
+    },
+    {
+      "from": 161,
+      "to": 4
+    },
+    {
+      "from": 161,
+      "to": 160
+    },
+    {
+      "from": 162,
+      "to": 161
+    },
+    {
+      "from": 163,
+      "to": 162
+    },
+    {
+      "from": 164,
+      "to": 3
+    },
+    {
+      "from": 164,
+      "to": 55
+    },
+    {
+      "from": 165,
+      "to": 59
+    },
+    {
+      "from": 165,
+      "to": 164
+    },
+    {
+      "from": 166,
+      "to": 2
+    },
+    {
+      "from": 166,
+      "to": 54
+    },
+    {
+      "from": 167,
+      "to": 2
+    },
+    {
+      "from": 167,
+      "to": 58
+    },
+    {
+      "from": 168,
+      "to": 6
+    },
+    {
+      "from": 168,
+      "to": 166
+    },
+    {
+      "from": 169,
+      "to": 62
+    },
+    {
+      "from": 169,
+      "to": 165
+    },
+    {
+      "from": 170,
+      "to": 83
+    },
+    {
+      "from": 170,
+      "to": 151
+    },
+    {
+      "from": 170,
+      "to": 164
+    },
+    {
+      "from": 171,
+      "to": 96
+    },
+    {
+      "from": 171,
+      "to": 143
+    },
+    {
+      "from": 171,
+      "to": 165
+    },
+    {
+      "from": 172,
+      "to": 163
+    },
+    {
+      "from": 172,
+      "to": 165
+    },
+    {
+      "from": 173,
+      "to": 54
+    },
+    {
+      "from": 173,
+      "to": 172
+    },
+    {
+      "from": 174,
+      "to": 164
+    },
+    {
+      "from": 174,
+      "to": 172
+    },
+    {
+      "from": 175,
+      "to": 174
+    },
+    {
+      "from": 176,
+      "to": 63
+    },
+    {
+      "from": 176,
+      "to": 174
+    },
+    {
+      "from": 177,
+      "to": 176
+    },
+    {
+      "from": 178,
+      "to": 3
+    },
+    {
+      "from": 178,
+      "to": 173
+    },
+    {
+      "from": 179,
+      "to": 3
+    },
+    {
+      "from": 180,
+      "to": 165
+    },
+    {
+      "from": 180,
+      "to": 168
+    },
+    {
+      "from": 181,
+      "to": 170
+    },
+    {
+      "from": 181,
+      "to": 180
+    },
+    {
+      "from": 182,
+      "to": 180
+    },
+    {
+      "from": 182,
+      "to": 369
+    },
+    {
+      "from": 183,
+      "to": 8
+    },
+    {
+      "from": 183,
+      "to": 89
+    },
+    {
+      "from": 183,
+      "to": 161
+    },
+    {
+      "from": 184,
+      "to": 98
+    },
+    {
+      "from": 184,
+      "to": 138
+    },
+    {
+      "from": 185,
+      "to": 170
+    },
+    {
+      "from": 185,
+      "to": 184
+    },
+    {
+      "from": 186,
+      "to": 173
+    },
+    {
+      "from": 186,
+      "to": 185
+    },
+    {
+      "from": 187,
+      "to": 179
+    },
+    {
+      "from": 187,
+      "to": 186
+    },
+    {
+      "from": 188,
+      "to": 171
+    },
+    {
+      "from": 188,
+      "to": 184
+    },
+    {
+      "from": 189,
+      "to": 34
+    },
+    {
+      "from": 189,
+      "to": 188
+    },
+    {
+      "from": 190,
+      "to": 171
+    },
+    {
+      "from": 190,
+      "to": 184
+    },
+    {
+      "from": 191,
+      "to": 71
+    },
+    {
+      "from": 191,
+      "to": 171
+    },
+    {
+      "from": 192,
+      "to": 143
+    },
+    {
+      "from": 192,
+      "to": 171
+    },
+    {
+      "from": 193,
+      "to": 192
+    },
+    {
+      "from": 193,
+      "to": 214
+    },
+    {
+      "from": 193,
+      "to": 267
+    },
+    {
+      "from": 194,
+      "to": 138
+    },
+    {
+      "from": 194,
+      "to": 153
+    },
+    {
+      "from": 195,
+      "to": 64
+    },
+    {
+      "from": 195,
+      "to": 147
+    },
+    {
+      "from": 195,
+      "to": 171
+    },
+    {
+      "from": 196,
+      "to": 37
+    },
+    {
+      "from": 196,
+      "to": 194
+    },
+    {
+      "from": 196,
+      "to": 195
+    },
+    {
+      "from": 197,
+      "to": 34
+    },
+    {
+      "from": 197,
+      "to": 196
+    },
+    {
+      "from": 198,
+      "to": 153
+    },
+    {
+      "from": 198,
+      "to": 196
+    },
+    {
+      "from": 199,
+      "to": 68
+    },
+    {
+      "from": 199,
+      "to": 190
+    },
+    {
+      "from": 199,
+      "to": 281
+    },
+    {
+      "from": 200,
+      "to": 196
+    },
+    {
+      "from": 200,
+      "to": 267
+    },
+    {
+      "from": 201,
+      "to": 7
+    },
+    {
+      "from": 201,
+      "to": 198
+    },
+    {
+      "from": 201,
+      "to": 200
+    },
+    {
+      "from": 202,
+      "to": 61
+    },
+    {
+      "from": 202,
+      "to": 200
+    },
+    {
+      "from": 203,
+      "to": 177
+    },
+    {
+      "from": 203,
+      "to": 201
+    },
+    {
+      "from": 204,
+      "to": 39
+    },
+    {
+      "from": 204,
+      "to": 202
+    },
+    {
+      "from": 204,
+      "to": 203
+    },
+    {
+      "from": 205,
+      "to": 56
+    },
+    {
+      "from": 205,
+      "to": 67
+    },
+    {
+      "from": 205,
+      "to": 198
+    },
+    {
+      "from": 205,
+      "to": 199
+    },
+    {
+      "from": 207,
+      "to": 206
+    },
+    {
+      "from": 208,
+      "to": 206
+    },
+    {
+      "from": 208,
+      "to": 207
+    },
+    {
+      "from": 209,
+      "to": 208
+    },
+    {
+      "from": 210,
+      "to": 208
+    },
+    {
+      "from": 211,
+      "to": 210
+    },
+    {
+      "from": 212,
+      "to": 209
+    },
+    {
+      "from": 213,
+      "to": 209
+    },
+    {
+      "from": 213,
+      "to": 210
+    },
+    {
+      "from": 214,
+      "to": 213
+    },
+    {
+      "from": 215,
+      "to": 208
+    },
+    {
+      "from": 216,
+      "to": 208
+    },
+    {
+      "from": 217,
+      "to": 208
+    },
+    {
+      "from": 217,
+      "to": 214
+    },
+    {
+      "from": 218,
+      "to": 217
+    },
+    {
+      "from": 219,
+      "to": 207
+    },
+    {
+      "from": 219,
+      "to": 218
+    },
+    {
+      "from": 220,
+      "to": 219
+    },
+    {
+      "from": 221,
+      "to": 214
+    },
+    {
+      "from": 223,
+      "to": 222
+    },
+    {
+      "from": 224,
+      "to": 223
+    },
+    {
+      "from": 225,
+      "to": 223
+    },
+    {
+      "from": 226,
+      "to": 223
+    },
+    {
+      "from": 227,
+      "to": 225
+    },
+    {
+      "from": 228,
+      "to": 223
+    },
+    {
+      "from": 229,
+      "to": 227
+    },
+    {
+      "from": 229,
+      "to": 228
+    },
+    {
+      "from": 230,
+      "to": 223
+    },
+    {
+      "from": 231,
+      "to": 223
+    },
+    {
+      "from": 231,
+      "to": 228
+    },
+    {
+      "from": 232,
+      "to": 224
+    },
+    {
+      "from": 232,
+      "to": 225
+    },
+    {
+      "from": 233,
+      "to": 232
+    },
+    {
+      "from": 234,
+      "to": 18
+    },
+    {
+      "from": 234,
+      "to": 233
+    },
+    {
+      "from": 235,
+      "to": 234
+    },
+    {
+      "from": 236,
+      "to": 234
+    },
+    {
+      "from": 237,
+      "to": 226
+    },
+    {
+      "from": 237,
+      "to": 235
+    },
+    {
+      "from": 237,
+      "to": 236
+    },
+    {
+      "from": 238,
+      "to": 9
+    },
+    {
+      "from": 238,
+      "to": 236
+    },
+    {
+      "from": 239,
+      "to": 208
+    },
+    {
+      "from": 239,
+      "to": 223
+    },
+    {
+      "from": 240,
+      "to": 239
+    },
+    {
+      "from": 241,
+      "to": 240
+    },
+    {
+      "from": 242,
+      "to": 241
+    },
+    {
+      "from": 243,
+      "to": 240
+    },
+    {
+      "from": 244,
+      "to": 221
+    },
+    {
+      "from": 244,
+      "to": 239
+    },
+    {
+      "from": 245,
+      "to": 221
+    },
+    {
+      "from": 245,
+      "to": 240
+    },
+    {
+      "from": 246,
+      "to": 220
+    },
+    {
+      "from": 246,
+      "to": 239
+    },
+    {
+      "from": 247,
+      "to": 244
+    },
+    {
+      "from": 247,
+      "to": 246
+    },
+    {
+      "from": 248,
+      "to": 27
+    },
+    {
+      "from": 248,
+      "to": 35
+    },
+    {
+      "from": 249,
+      "to": 38
+    },
+    {
+      "from": 249,
+      "to": 248
+    },
+    {
+      "from": 250,
+      "to": 26
+    },
+    {
+      "from": 250,
+      "to": 245
+    },
+    {
+      "from": 251,
+      "to": 13
+    },
+    {
+      "from": 251,
+      "to": 250
+    },
+    {
+      "from": 252,
+      "to": 240
+    },
+    {
+      "from": 252,
+      "to": 253
+    },
+    {
+      "from": 253,
+      "to": 230
+    },
+    {
+      "from": 253,
+      "to": 232
+    },
+    {
+      "from": 254,
+      "to": 251
+    },
+    {
+      "from": 254,
+      "to": 252
+    },
+    {
+      "from": 254,
+      "to": 257
+    },
+    {
+      "from": 255,
+      "to": 52
+    },
+    {
+      "from": 255,
+      "to": 105
+    },
+    {
+      "from": 256,
+      "to": 254
+    },
+    {
+      "from": 256,
+      "to": 255
+    },
+    {
+      "from": 257,
+      "to": 252
+    },
+    {
+      "from": 258,
+      "to": 240
+    },
+    {
+      "from": 259,
+      "to": 257
+    },
+    {
+      "from": 259,
+      "to": 258
+    },
+    {
+      "from": 260,
+      "to": 11
+    },
+    {
+      "from": 260,
+      "to": 242
+    },
+    {
+      "from": 260,
+      "to": 243
+    },
+    {
+      "from": 261,
+      "to": 11
+    },
+    {
+      "from": 261,
+      "to": 242
+    },
+    {
+      "from": 261,
+      "to": 252
+    },
+    {
+      "from": 262,
+      "to": 245
+    },
+    {
+      "from": 262,
+      "to": 261
+    },
+    {
+      "from": 263,
+      "to": 261
+    },
+    {
+      "from": 264,
+      "to": 243
+    },
+    {
+      "from": 265,
+      "to": 241
+    },
+    {
+      "from": 265,
+      "to": 245
+    },
+    {
+      "from": 266,
+      "to": 260
+    },
+    {
+      "from": 266,
+      "to": 261
+    },
+    {
+      "from": 266,
+      "to": 265
+    },
+    {
+      "from": 267,
+      "to": 239
+    },
+    {
+      "from": 268,
+      "to": 217
+    },
+    {
+      "from": 268,
+      "to": 267
+    },
+    {
+      "from": 269,
+      "to": 260
+    },
+    {
+      "from": 269,
+      "to": 268
+    },
+    {
+      "from": 270,
+      "to": 208
+    },
+    {
+      "from": 270,
+      "to": 223
+    },
+    {
+      "from": 271,
+      "to": 218
+    },
+    {
+      "from": 271,
+      "to": 268
+    },
+    {
+      "from": 271,
+      "to": 270
+    },
+    {
+      "from": 272,
+      "to": 11
+    },
+    {
+      "from": 272,
+      "to": 271
+    },
+    {
+      "from": 273,
+      "to": 9
+    },
+    {
+      "from": 273,
+      "to": 271
+    },
+    {
+      "from": 274,
+      "to": 267
+    },
+    {
+      "from": 274,
+      "to": 270
+    },
+    {
+      "from": 275,
+      "to": 219
+    },
+    {
+      "from": 275,
+      "to": 267
+    },
+    {
+      "from": 276,
+      "to": 269
+    },
+    {
+      "from": 276,
+      "to": 271
+    },
+    {
+      "from": 276,
+      "to": 274
+    },
+    {
+      "from": 276,
+      "to": 275
+    },
+    {
+      "from": 277,
+      "to": 7
+    },
+    {
+      "from": 277,
+      "to": 268
+    },
+    {
+      "from": 278,
+      "to": 50
+    },
+    {
+      "from": 278,
+      "to": 208
+    },
+    {
+      "from": 279,
+      "to": 208
+    },
+    {
+      "from": 279,
+      "to": 278
+    },
+    {
+      "from": 280,
+      "to": 217
+    },
+    {
+      "from": 280,
+      "to": 279
+    },
+    {
+      "from": 281,
+      "to": 138
+    },
+    {
+      "from": 281,
+      "to": 149
+    },
+    {
+      "from": 281,
+      "to": 279
+    },
+    {
+      "from": 282,
+      "to": 280
+    },
+    {
+      "from": 282,
+      "to": 281
+    },
+    {
+      "from": 283,
+      "to": 282
+    },
+    {
+      "from": 284,
+      "to": 93
+    },
+    {
+      "from": 284,
+      "to": 98
+    },
+    {
+      "from": 284,
+      "to": 281
+    },
+    {
+      "from": 285,
+      "to": 209
+    },
+    {
+      "from": 285,
+      "to": 284
+    },
+    {
+      "from": 286,
+      "to": 210
+    },
+    {
+      "from": 286,
+      "to": 284
+    },
+    {
+      "from": 287,
+      "to": 170
+    },
+    {
+      "from": 287,
+      "to": 175
+    },
+    {
+      "from": 287,
+      "to": 215
+    },
+    {
+      "from": 287,
+      "to": 282
+    },
+    {
+      "from": 288,
+      "to": 211
+    },
+    {
+      "from": 288,
+      "to": 282
+    },
+    {
+      "from": 289,
+      "to": 53
+    },
+    {
+      "from": 289,
+      "to": 282
+    },
+    {
+      "from": 290,
+      "to": 268
+    },
+    {
+      "from": 290,
+      "to": 278
+    },
+    {
+      "from": 291,
+      "to": 231
+    },
+    {
+      "from": 291,
+      "to": 283
+    },
+    {
+      "from": 292,
+      "to": 282
+    },
+    {
+      "from": 292,
+      "to": 284
+    },
+    {
+      "from": 293,
+      "to": 157
+    },
+    {
+      "from": 293,
+      "to": 281
+    },
+    {
+      "from": 294,
+      "to": 265
+    },
+    {
+      "from": 294,
+      "to": 279
+    },
+    {
+      "from": 295,
+      "to": 9
+    },
+    {
+      "from": 295,
+      "to": 282
+    },
+    {
+      "from": 296,
+      "to": 173
+    },
+    {
+      "from": 296,
+      "to": 277
+    },
+    {
+      "from": 296,
+      "to": 287
+    },
+    {
+      "from": 296,
+      "to": 288
+    },
+    {
+      "from": 296,
+      "to": 289
+    },
+    {
+      "from": 296,
+      "to": 290
+    },
+    {
+      "from": 296,
+      "to": 291
+    },
+    {
+      "from": 297,
+      "to": 276
+    },
+    {
+      "from": 297,
+      "to": 285
+    },
+    {
+      "from": 297,
+      "to": 296
+    },
+    {
+      "from": 297,
+      "to": 300
+    },
+    {
+      "from": 298,
+      "to": 1
+    },
+    {
+      "from": 298,
+      "to": 5
+    },
+    {
+      "from": 298,
+      "to": 236
+    },
+    {
+      "from": 299,
+      "to": 6
+    },
+    {
+      "from": 299,
+      "to": 298
+    },
+    {
+      "from": 300,
+      "to": 162
+    },
+    {
+      "from": 300,
+      "to": 298
+    },
+    {
+      "from": 301,
+      "to": 296
+    },
+    {
+      "from": 301,
+      "to": 300
+    },
+    {
+      "from": 301,
+      "to": 302
+    },
+    {
+      "from": 302,
+      "to": 5
+    },
+    {
+      "from": 302,
+      "to": 298
+    },
+    {
+      "from": 303,
+      "to": 1
+    },
+    {
+      "from": 303,
+      "to": 267
+    },
+    {
+      "from": 304,
+      "to": 1
+    },
+    {
+      "from": 305,
+      "to": 304
+    },
+    {
+      "from": 306,
+      "to": 5
+    },
+    {
+      "from": 306,
+      "to": 7
+    },
+    {
+      "from": 306,
+      "to": 304
+    },
+    {
+      "from": 307,
+      "to": 277
+    },
+    {
+      "from": 307,
+      "to": 305
+    },
+    {
+      "from": 307,
+      "to": 306
+    },
+    {
+      "from": 308,
+      "to": 155
+    },
+    {
+      "from": 308,
+      "to": 301
+    },
+    {
+      "from": 308,
+      "to": 307
+    },
+    {
+      "from": 309,
+      "to": 19
+    },
+    {
+      "from": 309,
+      "to": 301
+    },
+    {
+      "from": 310,
+      "to": 18
+    },
+    {
+      "from": 310,
+      "to": 304
+    },
+    {
+      "from": 311,
+      "to": 17
+    },
+    {
+      "from": 311,
+      "to": 18
+    },
+    {
+      "from": 312,
+      "to": 15
+    },
+    {
+      "from": 312,
+      "to": 301
+    },
+    {
+      "from": 312,
+      "to": 304
+    },
+    {
+      "from": 312,
+      "to": 310
+    },
+    {
+      "from": 313,
+      "to": 298
+    },
+    {
+      "from": 314,
+      "to": 44
+    },
+    {
+      "from": 314,
+      "to": 302
+    },
+    {
+      "from": 315,
+      "to": 1
+    },
+    {
+      "from": 315,
+      "to": 3
+    },
+    {
+      "from": 316,
+      "to": 315
+    },
+    {
+      "from": 317,
+      "to": 315
+    },
+    {
+      "from": 318,
+      "to": 316
+    },
+    {
+      "from": 318,
+      "to": 317
+    },
+    {
+      "from": 319,
+      "to": 314
+    },
+    {
+      "from": 320,
+      "to": 303
+    },
+    {
+      "from": 320,
+      "to": 314
+    },
+    {
+      "from": 321,
+      "to": 318
+    },
+    {
+      "from": 321,
+      "to": 319
+    },
+    {
+      "from": 321,
+      "to": 320
+    },
+    {
+      "from": 321,
+      "to": 323
+    },
+    {
+      "from": 321,
+      "to": 349
+    },
+    {
+      "from": 322,
+      "to": 321
+    },
+    {
+      "from": 323,
+      "to": 17
+    },
+    {
+      "from": 323,
+      "to": 318
+    },
+    {
+      "from": 324,
+      "to": 304
+    },
+    {
+      "from": 324,
+      "to": 315
+    },
+    {
+      "from": 325,
+      "to": 313
+    },
+    {
+      "from": 325,
+      "to": 321
+    },
+    {
+      "from": 326,
+      "to": 44
+    },
+    {
+      "from": 326,
+      "to": 314
+    },
+    {
+      "from": 327,
+      "to": 21
+    },
+    {
+      "from": 327,
+      "to": 23
+    },
+    {
+      "from": 327,
+      "to": 74
+    },
+    {
+      "from": 328,
+      "to": 66
+    },
+    {
+      "from": 328,
+      "to": 327
+    },
+    {
+      "from": 329,
+      "to": 244
+    },
+    {
+      "from": 329,
+      "to": 248
+    },
+    {
+      "from": 329,
+      "to": 328
+    },
+    {
+      "from": 330,
+      "to": 329
+    },
+    {
+      "from": 331,
+      "to": 327
+    },
+    {
+      "from": 332,
+      "to": 66
+    },
+    {
+      "from": 332,
+      "to": 331
+    },
+    {
+      "from": 333,
+      "to": 4
+    },
+    {
+      "from": 333,
+      "to": 9
+    },
+    {
+      "from": 334,
+      "to": 172
+    },
+    {
+      "from": 334,
+      "to": 179
+    },
+    {
+      "from": 335,
+      "to": 53
+    },
+    {
+      "from": 335,
+      "to": 333
+    },
+    {
+      "from": 335,
+      "to": 334
+    },
+    {
+      "from": 336,
+      "to": 303
+    },
+    {
+      "from": 336,
+      "to": 335
+    },
+    {
+      "from": 337,
+      "to": 228
+    },
+    {
+      "from": 337,
+      "to": 327
+    },
+    {
+      "from": 338,
+      "to": 229
+    },
+    {
+      "from": 338,
+      "to": 337
+    },
+    {
+      "from": 339,
+      "to": 229
+    },
+    {
+      "from": 340,
+      "to": 21
+    },
+    {
+      "from": 340,
+      "to": 52
+    },
+    {
+      "from": 341,
+      "to": 236
+    },
+    {
+      "from": 341,
+      "to": 340
+    },
+    {
+      "from": 342,
+      "to": 238
+    },
+    {
+      "from": 342,
+      "to": 335
+    },
+    {
+      "from": 342,
+      "to": 341
+    },
+    {
+      "from": 343,
+      "to": 327
+    },
+    {
+      "from": 344,
+      "to": 342
+    },
+    {
+      "from": 344,
+      "to": 343
+    },
+    {
+      "from": 345,
+      "to": 249
+    },
+    {
+      "from": 345,
+      "to": 330
+    },
+    {
+      "from": 345,
+      "to": 332
+    },
+    {
+      "from": 345,
+      "to": 336
+    },
+    {
+      "from": 345,
+      "to": 338
+    },
+    {
+      "from": 345,
+      "to": 339
+    },
+    {
+      "from": 345,
+      "to": 342
+    },
+    {
+      "from": 346,
+      "to": 1
+    },
+    {
+      "from": 347,
+      "to": 302
+    },
+    {
+      "from": 347,
+      "to": 346
+    },
+    {
+      "from": 348,
+      "to": 50
+    },
+    {
+      "from": 348,
+      "to": 346
+    },
+    {
+      "from": 349,
+      "to": 2
+    },
+    {
+      "from": 349,
+      "to": 71
+    },
+    {
+      "from": 349,
+      "to": 346
+    },
+    {
+      "from": 350,
+      "to": 5
+    },
+    {
+      "from": 350,
+      "to": 346
+    },
+    {
+      "from": 351,
+      "to": 346
+    },
+    {
+      "from": 352,
+      "to": 303
+    },
+    {
+      "from": 352,
+      "to": 351
+    },
+    {
+      "from": 353,
+      "to": 45
+    },
+    {
+      "from": 353,
+      "to": 49
+    },
+    {
+      "from": 353,
+      "to": 352
+    },
+    {
+      "from": 354,
+      "to": 14
+    },
+    {
+      "from": 354,
+      "to": 297
+    },
+    {
+      "from": 354,
+      "to": 355
+    },
+    {
+      "from": 355,
+      "to": 335
+    },
+    {
+      "from": 356,
+      "to": 8
+    },
+    {
+      "from": 356,
+      "to": 100
+    },
+    {
+      "from": 356,
+      "to": 237
+    },
+    {
+      "from": 357,
+      "to": 301
+    },
+    {
+      "from": 357,
+      "to": 333
+    },
+    {
+      "from": 357,
+      "to": 347
+    },
+    {
+      "from": 357,
+      "to": 348
+    },
+    {
+      "from": 357,
+      "to": 350
+    },
+    {
+      "from": 358,
+      "to": 40
+    },
+    {
+      "from": 358,
+      "to": 41
+    },
+    {
+      "from": 359,
+      "to": 24
+    },
+    {
+      "from": 359,
+      "to": 47
+    },
+    {
+      "from": 359,
+      "to": 358
+    },
+    {
+      "from": 360,
+      "to": 358
+    },
+    {
+      "from": 361,
+      "to": 302
+    },
+    {
+      "from": 361,
+      "to": 358
+    },
+    {
+      "from": 362,
+      "to": 358
+    },
+    {
+      "from": 363,
+      "to": 315
+    },
+    {
+      "from": 363,
+      "to": 358
+    },
+    {
+      "from": 364,
+      "to": 44
+    },
+    {
+      "from": 364,
+      "to": 358
+    },
+    {
+      "from": 365,
+      "to": 359
+    },
+    {
+      "from": 365,
+      "to": 360
+    },
+    {
+      "from": 365,
+      "to": 361
+    },
+    {
+      "from": 365,
+      "to": 362
+    },
+    {
+      "from": 365,
+      "to": 363
+    },
+    {
+      "from": 365,
+      "to": 364
+    },
+    {
+      "from": 367,
+      "to": 366
+    },
+    {
+      "from": 368,
+      "to": 366
+    },
+    {
+      "from": 369,
+      "to": 366
+    },
+    {
+      "from": 370,
+      "to": 366
+    },
+    {
+      "from": 371,
+      "to": 367
+    },
+    {
+      "from": 371,
+      "to": 370
+    },
+    {
+      "from": 372,
+      "to": 12
+    },
+    {
+      "from": 372,
+      "to": 366
+    },
+    {
+      "from": 373,
+      "to": 372
+    },
+    {
+      "from": 374,
+      "to": 370
+    },
+    {
+      "from": 375,
+      "to": 136
+    },
+    {
+      "from": 375,
+      "to": 241
+    },
+    {
+      "from": 375,
+      "to": 266
+    },
+    {
+      "from": 375,
+      "to": 368
+    },
+    {
+      "from": 375,
+      "to": 369
+    },
+    {
+      "from": 375,
+      "to": 373
+    },
+    {
+      "from": 376,
+      "to": 9
+    },
+    {
+      "from": 376,
+      "to": 12
+    },
+    {
+      "from": 376,
+      "to": 14
+    },
+    {
+      "from": 377,
+      "to": 376
+    },
+    {
+      "from": 378,
+      "to": 14
+    },
+    {
+      "from": 378,
+      "to": 377
+    },
+    {
+      "from": 379,
+      "to": 9
+    },
+    {
+      "from": 379,
+      "to": 22
+    },
+    {
+      "from": 380,
+      "to": 7
+    },
+    {
+      "from": 380,
+      "to": 249
+    },
+    {
+      "from": 380,
+      "to": 379
+    },
+    {
+      "from": 381,
+      "to": 379
+    },
+    {
+      "from": 382,
+      "to": 263
+    },
+    {
+      "from": 382,
+      "to": 380
+    },
+    {
+      "from": 382,
+      "to": 381
+    },
+    {
+      "from": 383,
+      "to": 10
+    },
+    {
+      "from": 383,
+      "to": 21
+    },
+    {
+      "from": 384,
+      "to": 156
+    },
+    {
+      "from": 384,
+      "to": 251
+    },
+    {
+      "from": 384,
+      "to": 253
+    },
+    {
+      "from": 384,
+      "to": 259
+    },
+    {
+      "from": 384,
+      "to": 371
+    },
+    {
+      "from": 384,
+      "to": 374
+    },
+    {
+      "from": 385,
+      "to": 308
+    },
+    {
+      "from": 385,
+      "to": 382
+    },
+    {
+      "from": 385,
+      "to": 383
+    },
+    {
+      "from": 385,
+      "to": 384
+    },
+    {
+      "from": 386,
+      "to": 321
+    },
+    {
+      "from": 386,
+      "to": 345
+    },
+    {
+      "from": 386,
+      "to": 378
+    },
+    {
+      "from": 386,
+      "to": 385
+    },
+    {
+      "from": 387,
+      "to": 205
+    },
+    {
+      "from": 387,
+      "to": 312
+    },
+    {
+      "from": 387,
+      "to": 353
+    },
+    {
+      "from": 387,
+      "to": 354
+    },
+    {
+      "from": 387,
+      "to": 356
+    },
+    {
+      "from": 387,
+      "to": 357
+    },
+    {
+      "from": 387,
+      "to": 386
+    }
+  ]
+}

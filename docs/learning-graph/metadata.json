@@ -1,0 +1,10 @@
+{
+  "title": "Animating Mascots",
+  "description": "A course for web developers on using AI to build lightweight talking mascots for interactive intelligent textbooks. It covers animation, SVG, character rigging, speech generation, lip syncing, reader-controlled playback, and promotional video.",
+  "creator": "Dan McCreary",
+  "date": "2026-12-23",
+  "version": "1.0",
+  "format": "Learning Graph JSON v1.0",
+  "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+  "license": "CC BY-NC-SA 4.0 DEED"
+}
