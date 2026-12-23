@@ -498,7 +498,7 @@ The book compares four:
 
 Words are enough for triggering gestures. Phonemes are needed for mouth shapes.
 
-**Example:** If your speech model already planned how long each sound lasts, use its times. If you generated the line with a model that returns only audio, align it. Sharing the duration among words by letter count is a last resort: *queue* has five letters and very little to say for itself. [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) explains how to check accuracy, and the timing method chooser helps you pick.
+**Example:** If your speech model already planned how long each sound lasts, use its times. If you generated the line with a model that returns only audio, align it. Sharing the duration among words by letter count is a last resort: *queue* has five letters and very little to say for itself. [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) explains how to check accuracy, and the [timing method chooser](sims/timing-method-chooser/index.md) helps you pick.
 
 ### Why does the player read time from the audio?
 
@@ -652,7 +652,7 @@ Three rules calm it down:
 
 The one exception to any tidying is lip closure: *M*, *B*, and *P* must still be seen.
 
-**Example:** A burst of consonants such as the *st* in "stop" may not need two separate drawings. Keep the one that matters visually and drop the one that would flash by. [Chapter 15](chapters/15-lip-syncing/index.md) builds the timeline rules, and the mouth timeline repair sim lets you practice.
+**Example:** A burst of consonants such as the *st* in "stop" may not need two separate drawings. Keep the one that matters visually and drop the one that would flash by. [Chapter 15](chapters/15-lip-syncing/index.md) builds the timeline rules, and the [mouth timeline repair sim](sims/mouth-timeline-repair/index.md) lets you practice.
 
 ### Why does the speech model mispronounce some words?
 
@@ -732,7 +732,7 @@ A gesture has a moment that carries its meaning, such as the instant a pointing 
 
 Cut-offs happen when two movements want the same arm at once. Collision rules settle it: the book's starting rule is to let the first one win, and to use fewer gestures.
 
-**Example:** If a point reaches its target 0.4 seconds after it begins and *here* is spoken at 2.0 seconds, start the point at 1.6 seconds. A point arriving after "here" looks as though the mascot just remembered where here was. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) and the gesture collision lab.
+**Example:** If a point reaches its target 0.4 seconds after it begins and *here* is spoken at 2.0 seconds, start the point at 1.6 seconds. A point arriving after "here" looks as though the mascot just remembered where here was. See [Chapter 14](chapters/14-timing-speech-and-gestures/index.md) and the [gesture collision lab](sims/gesture-collision-lab/index.md).
 
 ### Why does my mascot look robotic or restless?
 
@@ -829,7 +829,7 @@ Set a size budget before building, and check it every time the files are produce
 - Load mascot files lazily and let the browser cache them
 - Serve text files with compression
 
-**Example:** The capstone allows a character under 200 KB compressed and under 50 KB per textbook clip. If a clip is over, its audio is the first place to look: shorten the line before lowering the bit rate. Try the speech file size budget and read [Chapter 19](chapters/19-testing-quality-and-learning/index.md).
+**Example:** The capstone allows a character under 200 KB compressed and under 50 KB per textbook clip. If a clip is over, its audio is the first place to look: shorten the line before lowering the bit rate. Try the [speech file size budget](sims/speech-file-size-budget/index.md) and read [Chapter 19](chapters/19-testing-quality-and-learning/index.md).
 
 ### How should I handle sound in a classroom?
 

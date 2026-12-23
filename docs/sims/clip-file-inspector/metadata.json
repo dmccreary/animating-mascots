@@ -1,0 +1,59 @@
+{
+  "title": "Spot the Broken Clip",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Examine five clip timing files as tables and timelines, find the entry that would break playback, and name the fault.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 622,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Spot the Broken Clip",
+    "learningObjectives": [
+      "The learner will examine five clip files and locate the entry that would break playback in each one."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "clip timing format, word and phoneme timestamps, forced alignment"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 622
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Which of these faults could a program find without the audio file, and which one needs the audio?"
+    ],
+    "commonMisconceptions": [
+      "Valid JSON is a valid clip.",
+      "A wrong time would be obvious at once when played."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5, with two attempts at each file."
+    ]
+  },
+  "chapter": "14-timing-speech-and-gestures"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Inside the Box",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of the eight parts of a clip player. Open each part to read its job, and then match eight failures to the missing part.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 624,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Inside the Box",
+    "learningObjectives": [
+      "The learner will explain the job of each of eight parts of a clip player by matching a failure to the part responsible."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "audio element, audio clock, controls, captions, iframe, messages, rig"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 624
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "The voice and the captions work, but the mascot never moves. Name two parts to check, and say how you would tell them apart."
+    ],
+    "commonMisconceptions": [
+      "The player draws the mascot.",
+      "Captions need their own timer."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8. A right answer on either attempt counts."
+    ]
+  },
+  "chapter": "16-building-the-clip-player"
+}

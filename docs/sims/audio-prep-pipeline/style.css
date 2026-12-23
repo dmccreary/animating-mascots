@@ -1,0 +1,28 @@
+/* Mermaid draws the boxes. These rules size the labels, so they must load before the diagram is drawn. */
+.flow { display: flex; justify-content: center; }
+.flow svg { display: block; overflow: visible; }
+.nodeLabel { font-size: 16px; line-height: 1.2; color: #1A237E; text-align: center; }
+.nodeLabel p { margin: 0; }
+.nodeLabel .name { display: block; width: 78px; white-space: normal; font-weight: bold; }
+.pic { display: block; width: 64px; height: 36px; margin: 2px auto 4px; background: center / contain no-repeat; }
+.pic1 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 8h16l4 5h28v19H8z' fill='%23FFF3DC' stroke='%231A237E' stroke-width='2.5'/%3E%3Cg transform='translate%280 5%29'%3E%3Cpath stroke='%233F51B5' stroke-width='3' d='M17 16V20M22 12V24M27 14V22M32 11V25M37 15V21M42 13V23M47 16V20'/%3E%3C/g%3E%3C/svg%3E"); }
+.pic2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 18h12M48 18h12' stroke='%239FA8DA' stroke-width='3' stroke-dasharray='1 5'/%3E%3Cpath stroke='%233F51B5' stroke-width='3' d='M22 13V23M27 7V29M32 10V26M37 6V30M42 12V24'/%3E%3Cpath d='M17 4v28M47 4v28' stroke='%23B3261E' stroke-width='2.5' stroke-dasharray='4 4'/%3E%3C/svg%3E"); }
+.pic3 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 26q7-12 14 0t14 0t14 0t14 0' stroke='%239FA8DA' stroke-width='4'/%3E%3Cg transform='translate%280 -5%29'%3E%3Cpath stroke='%233F51B5' stroke-width='3' d='M22 15V21M27 10V26M32 13V23M37 9V27M42 14V22'/%3E%3C/g%3E%3Cpath d='M8 33L56 21' stroke='%23B3261E' stroke-width='3'/%3E%3C/svg%3E"); }
+.pic4 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 31a20 20 0 0 1 40 0' stroke='%231A237E' stroke-width='3'/%3E%3Cpath d='M32 31L42 15' stroke='%23FF9800' stroke-width='4'/%3E%3Ccircle cx='32' cy='31' r='3' fill='%231A237E'/%3E%3C/svg%3E"); }
+.pic5 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate%280 -7%29'%3E%3Cpath stroke='%233F51B5' stroke-width='3' d='M10 14V22M15 10V26M20 13V23M25 15V21M30 11V25M35 9V27M40 14V22M45 15V21M50 10V26M55 13V23'/%3E%3C/g%3E%3Cpath d='M8 31h12M25 31h9M39 31h17' stroke='%23FF9800' stroke-width='5'/%3E%3C/svg%3E"); }
+.pic6 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke='%233F51B5' stroke-width='3' d='M22 14V22M27 8V28M32 11V25M37 7V29M42 13V23'/%3E%3Cpath d='M3 18h11M9 12l6 6l-6 6M61 18H50M55 12l-6 6l6 6' stroke='%23FF9800' stroke-width='3.5'/%3E%3C/svg%3E"); }
+.flow .node { cursor: pointer; outline: none; }
+.flow .node > rect, .flow .node .label-container { rx: 8px; ry: 8px; stroke-width: 2px !important; }
+.flow .node:hover rect.label-container { fill: #E8EAF6 !important; }
+.flow .node:focus-visible rect.label-container { stroke: #FF9800 !important; stroke-width: 5px !important; }
+.flow .node.open rect.label-container { fill: #FFE0B2 !important; stroke: #1A237E !important; stroke-width: 3px !important; }
+.flow .node.done rect.label-container { fill: #E3F4E5 !important; stroke: #1B7A33 !important; }
+.flow .node.missed rect.label-container { fill: #FDE7E4 !important; stroke: #B3261E !important; }
+.flow .node .badge circle { fill: #1B7A33 !important; stroke: white !important; }
+.flow .node.missed .badge circle { fill: #B3261E !important; }
+.flow .node .badge text { fill: white !important; font: bold 14px Arial, Helvetica, sans-serif; }
+.node:not(.done):not(.missed) .badge { display: none; }
+@media (max-width: 599px) {
+  .nodeLabel .name { display: inline-block; width: 138px; text-align: left; vertical-align: middle; }
+  .pic { display: inline-block; width: 48px; height: 27px; margin: 0 10px 0 0; vertical-align: middle; }
+}

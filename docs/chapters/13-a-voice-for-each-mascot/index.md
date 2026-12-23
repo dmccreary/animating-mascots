@@ -90,12 +90,16 @@ Include apparent age, pitch, pace, energy, texture, accent, attitude, and what i
 
 #### Diagram: Cast the Voice
 
+<iframe src="../../sims/voice-description-builder/main.html" width="100%" height="830px" scrolling="no" title="Interactive MicroSim: Cast the Voice"></iframe>
+
+[Run Cast the Voice Fullscreen](../../sims/voice-description-builder/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Cast the Voice</summary>
 Type: microsim
 **sim-id:** voice-description-builder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Create<br/>
 **Bloom Verb:** formulate<br/>
 
@@ -109,7 +113,7 @@ Type: microsim
 
 **Instructional Rationale:** Building the description from parts, with a check on each, produces a usable result and not only an opinion about one.
 
-**Content:** Mascots: Slate (precise, upbeat, patient clapperboard), Mossy (slow, thoughtful tortoise who loves evidence), Zip (curious, quick hummingbird who asks questions).
+**Content:** Mascots: Slate (a sturdy, middle-sized clapperboard: precise, upbeat, and patient), Mossy (a big, slow tortoise with a weathered shell, thoughtful, who loves evidence), Zip (a tiny, quick hummingbird who is never still and asks short, clear questions).
 
 | Slot | Choices | Fits Slate | Fits Mossy | Fits Zip |
 |---|---|---|---|---|
@@ -157,12 +161,16 @@ Now inspect it with the checks from [Chapter 11](../11-digital-audio-basics/inde
 
 #### Diagram: Would You Clone This?
 
+<iframe src="../../sims/reference-sample-inspector/main.html" width="100%" height="656px" scrolling="no" title="Interactive MicroSim: Would You Clone This?"></iframe>
+
+[Run Would You Clone This? Fullscreen](../../sims/reference-sample-inspector/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Would You Clone This?</summary>
 Type: microsim
 **sim-id:** reference-sample-inspector<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 
@@ -182,7 +190,7 @@ Type: microsim
 |---|---|---|---|---|---|
 | A | 9.6 | 38 | One voice, cheerful, varied | None | It meets every requirement. |
 | B | 3.0 | 40 | One voice, cheerful | Too short | More than 5 seconds is needed; about 10 is better. |
-| C | 10.2 | 36 | Soft music under the voice | Not one clean voice | The model may copy the music too. |
+| C | 10.2 | 36 | Soft music under the voice, silent in the pauses | Not one clean voice | The model may copy the music too. |
 | D | 10.0 | 14 | A fan is running | Noisy background | The fan becomes part of the voice. |
 | E | 9.8 | 37 | Flat tops on loud words | Clipped | The damage cannot be undone. |
 | F | 11.0 | 39 | One voice, reading a list in a bored tone | Wrong mood | Every new line may sound bored. |
@@ -251,12 +259,16 @@ Yaniv Ben-Ami made one 10-second clip each for Bounce and Bailey, kept the first
 
 #### Diagram: The Permission Desk
 
+<iframe src="../../sims/consent-checkpoint/main.html" width="100%" height="679px" scrolling="no" title="Interactive MicroSim: The Permission Desk"></iframe>
+
+[Run The Permission Desk Fullscreen](../../sims/consent-checkpoint/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Permission Desk</summary>
 Type: microsim
 **sim-id:** consent-checkpoint<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** justify<br/>
 
@@ -280,12 +292,12 @@ Type: microsim
 | A clip of a well-known actor from a video site | Stop | Permission is missing or unclear | Downloading is not permission. |
 | A teacher's signed agreement for this book's mascot lines | Go | The license or agreement covers it | Stay within the uses it names. |
 | The same teacher's voice in a new advertisement | Ask first | Permission is missing or unclear | The agreement covered the book only. |
-| Making the principal's voice announce a fake holiday | Stop | It would deceive or harm | Tricking people is wrong even as a joke. |
+| Making the principal's voice announce a fake holiday | Stop | It would deceive or harm | Tricking people is wrong even as a joke, and permission would not repair it. |
 | A student volunteers their voice for the class mascot | Ask first | Permission is missing or unclear | A child needs a guardian's permission, and an original voice is simpler. |
 
 **Provenance:** Scenarios written for this sim. General guidance, not legal advice, and the sim says so.
 
-**Rules:** One best decision and one best reason for each.
+**Rules:** One best decision and one best reason for each. If two reasons seem to fit, the learner chooses the one that permission could not repair.
 
 **Learner Activity:** 1. Read the plan. 2. Decide. 3. Give the reason. 4. Compare.
 
@@ -399,12 +411,16 @@ An **AI model license** states what you may do with a model's files. The *code* 
 
 #### Diagram: From Description to Dialogue
 
+<iframe src="../../sims/voice-making-order/main.html" width="100%" height="724px" scrolling="no" title="Interactive MicroSim: From Description to Dialogue"></iframe>
+
+[Run From Description to Dialogue Fullscreen](../../sims/voice-making-order/main.html){ .md-button }
+
 <details markdown="1">
 <summary>From Description to Dialogue</summary>
 Type: workflow
 **sim-id:** voice-making-order<br/>
 **Library:** Mermaid<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** organize<br/>
 
@@ -424,12 +440,12 @@ Type: workflow
 |---|---|---|---|
 | 1 | Describe the voice | nothing | It guides everything that follows. |
 | 2 | Check consent and terms | 1 | Know that you may use the voice before you make it. |
-| 3 | Create one reference clip | 2 | The clip follows the description. |
+| 3 | Create one reference clip | 2 | The clip follows the description, and you now know that you may use it. |
 | 4 | Cut a clean sample | 3 | The sample comes from the clip. |
 | 5 | Generate several takes of a line | 4 | Cloning needs the sample. |
 | 6 | Choose and save one take | 5 | You need takes to choose from. |
 | 7 | Align the saved take | 6 | Times belong to one exact file. |
-| 8 | Publish with a disclosure | 7 | Readers should be told the voice is synthetic. |
+| 8 | Publish with a disclosure | 7 | The aligned clip is ready. Tell readers that the voice is synthetic. |
 
 **Provenance:** From this chapter; step 7 looks ahead to Chapter 14.
 

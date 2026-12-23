@@ -1,0 +1,60 @@
+{
+  "title": "The Permission Desk",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Decide go, ask first, or stop for eight planned uses of a voice, and defend each decision with a reason.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 675,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Permission Desk",
+    "learningObjectives": [
+      "The learner will justify a go, ask first, or stop decision for eight planned uses of a voice."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "justify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "voice cloning consent, original voice design, preset voice"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 675
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "The teacher who signed for this book moves to another school. What does the agreement still cover, and what would you ask?"
+    ],
+    "commonMisconceptions": [
+      "Public recordings may be cloned.",
+      "Verbal permission for one recording covers everything.",
+      "A good purpose replaces consent."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8. A plan counts when the decision and the reason both match."
+    ]
+  },
+  "chapter": "13-a-voice-for-each-mascot"
+}

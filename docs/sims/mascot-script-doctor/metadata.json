@@ -1,0 +1,59 @@
+{
+  "title": "The Script Doctor",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Diagnose six mascot lines by naming the fault that would trip a listener, and compare each line with its repair.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 620,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Script Doctor",
+    "learningObjectives": [
+      "The learner will critique six mascot lines by naming the main fault that makes each one hard to hear."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "critique",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "writing for the ear, clip script beats, redundancy, spoken text"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 620
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Your line says \"See the table below for the 3 key steps (approx. 5 min).\" What would you change first?"
+    ],
+    "commonMisconceptions": [
+      "A longer script teaches more.",
+      "If a line reads well on the page, it will sound good."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "12-generating-speech-with-ai"
+}

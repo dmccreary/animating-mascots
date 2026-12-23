@@ -1,0 +1,58 @@
+{
+  "title": "The Nine Faces of Slate",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of the nine-shape mouth chart. Explore the sounds that share each mouth, and then name all nine from the drawing alone.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 570,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Nine Faces of Slate",
+    "learningObjectives": [
+      "The learner will identify the chart letter for each of nine mouth shapes from the drawing alone."
+    ],
+    "bloomsTaxonomy": "Remember",
+    "bloomVerb": "identify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "viseme, mouth shape, nine-shape mouth chart"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 570
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Which letter would you use for the first sound in food, and which for the second?"
+    ],
+    "commonMisconceptions": [
+      "Chart letters match alphabet letters.",
+      "A and X are the same.",
+      "F is for the sound F."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 8 of 9 on the first attempt."
+    ]
+  },
+  "chapter": "15-lip-syncing"
+}

@@ -114,12 +114,16 @@ A waveform does not show everything. It shows *how much* sound there is, not *wh
 
 #### Diagram: Read the Skyline
 
+<iframe src="../../sims/waveform-reader/main.html" width="100%" height="702px" scrolling="no" title="Interactive MicroSim: Read the Skyline"></iframe>
+
+[Run Read the Skyline Fullscreen](../../sims/waveform-reader/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Read the Skyline</summary>
 Type: microsim
 **sim-id:** waveform-reader<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/spectrum-analyzer/tree/main/docs/sims/waveform-types<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** interpret<br/>
@@ -207,12 +211,16 @@ Many tools hold samples as **32-bit floating point** numbers between −1.0 and 
 
 #### Diagram: The Staircase Lab
 
+<iframe src="../../sims/sampling-and-bit-depth-lab/main.html" width="100%" height="654px" scrolling="no" title="Interactive MicroSim: The Staircase Lab"></iframe>
+
+[Run The Staircase Lab Fullscreen](../../sims/sampling-and-bit-depth-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Staircase Lab</summary>
 Type: microsim
 **sim-id:** sampling-and-bit-depth-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -220,7 +228,7 @@ Type: microsim
 
 **Prerequisites:** sample, sample rate, Nyquist frequency, aliasing, bit depth, quantization noise (defined above).
 
-**Evidence of Mastery:** For each of three defects the learner names the setting responsible before testing it. Mastery is 3 of 3 within two attempts each.
+**Evidence of Mastery:** For each of three defects the learner names the setting responsible before testing it. Mastery is 3 of 3 on the first attempt.
 
 **Misconceptions:** (1) More bits capture higher frequencies. (2) A higher sample rate removes hiss. (3) Aliasing sounds like missing sound, not a wrong sound.
 
@@ -236,11 +244,11 @@ Type: microsim
 
 **Provenance:** Computed by the Rules. The scale is reduced so that individual samples are visible, and the sim says so.
 
-**Rules:** Wave frequency: min 1, max 15, step 1, default 3, unit cycles per window. Samples: min 4, max 64, step 1, default 32, unit samples per window. Bits: min 2, max 8, step 1, default 4. Amplitude: min 0.1, max 1.0, step 0.1, default 1.0. Aliasing is flagged when frequency >= samples / 2. Rounding is to the nearest of 2^bits levels between -1 and 1.
+**Rules:** Wave frequency: min 1, max 15, step 1, default 3, unit cycles per window. Samples: min 4, max 64, step 1, default 32, unit samples per window. Bits: min 2, max 8, step 1, default 4. Amplitude: min 0.1, max 1.0, step 0.1, default 1.0. Aliasing is flagged when frequency >= samples / 2. Rounding is to the nearest of 2^bits levels, which run from -1 to one step below 1, so zero is always a level.
 
 **Learner Activity:** 1. The learner sees a defect and picks a cause. 2. They set the controls to repair it. 3. The defect clears when the cause is fixed. 4. Free exploration follows.
 
-**Feedback:** Two attempts per defect. The Why text follows. Score out of 3.
+**Feedback:** One attempt per defect. The Why text follows. Score out of 3.
 
 **Starting State:** Defect 1 with frequency 15 and 20 samples. The question on screen is "Too few samples, or too few levels?"
 
@@ -285,16 +293,20 @@ Choose one target for all the clips inside your book and write it down. This boo
 
 #### Diagram: Peak or Loudness?
 
+<iframe src="../../sims/headroom-and-loudness-bench/main.html" width="100%" height="693px" scrolling="no" title="Interactive MicroSim: Peak or Loudness?"></iframe>
+
+[Run Peak or Loudness? Fullscreen](../../sims/headroom-and-loudness-bench/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Peak or Loudness?</summary>
 Type: microsim
 **sim-id:** headroom-and-loudness-bench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
 
-**Learning Objective:** The learner will assess whether each of five voice takes can be raised to -16 LUFS by gain alone, using its loudness and peak.
+**Learning Objective:** The learner will assess whether each of five voice takes can be brought to -16 LUFS by gain alone, using its loudness and peak.
 
 **Prerequisites:** peak, clipping, headroom, loudness, LUFS, limiter (defined above).
 
@@ -430,12 +442,16 @@ You can offer both and let the browser choose. It uses the first `<source>` it c
 
 #### Diagram: The Suitcase of Sound
 
+<iframe src="../../sims/speech-file-size-budget/main.html" width="100%" height="571px" scrolling="no" title="Interactive MicroSim: The Suitcase of Sound"></iframe>
+
+[Run The Suitcase of Sound Fullscreen](../../sims/speech-file-size-budget/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Suitcase of Sound</summary>
 Type: microsim
 **sim-id:** speech-file-size-budget<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 
@@ -519,12 +535,16 @@ Look for `I:` near −16 LUFS and a true peak at or below about −1.5. In one p
 
 #### Diagram: From Raw to Ready
 
+<iframe src="../../sims/audio-prep-pipeline/main.html" width="100%" height="500px" scrolling="no" title="Interactive MicroSim: From Raw to Ready"></iframe>
+
+[Run From Raw to Ready Fullscreen](../../sims/audio-prep-pipeline/main.html){ .md-button }
+
 <details markdown="1">
 <summary>From Raw to Ready</summary>
 Type: workflow
 **sim-id:** audio-prep-pipeline<br/>
 **Library:** Mermaid<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 
@@ -542,12 +562,12 @@ Type: workflow
 
 | Step | Question | Correct answer | Two wrong answers |
 |---|---|---|---|
-| 1. Keep the raw file | Why keep it untouched? | Every later mistake can be redone | It plays faster; It is smaller |
-| 2. Trim silence | Why before alignment? | Cutting moves every word time | It lowers noise; It adds headroom |
-| 3. Remove rumble | Why before loudness? | Rumble would be counted as loudness | It changes the pitch; It shortens the clip |
-| 4. Set loudness | Why at this point? | The clean sound is what should be measured | WAV requires it; It creates mono |
-| 5. Align words | Why use this file? | Its times match what is delivered | Aligners need MP3; It has captions |
-| 6. Compress once | Why last? | Each lossy save discards detail | Browsers refuse WAV; It removes clipping |
+| 1. Keep the raw file | Why keep the raw file untouched? | Any later mistake can be redone | The raw file plays back faster; The raw file takes up less space |
+| 2. Trim silence | Why trim before you align the words? | Cutting moves every word time | Cutting lowers the noise in the voice; Cutting makes room for louder peaks |
+| 3. Remove rumble | Why remove rumble before you set the loudness? | Rumble would count as loudness | Rumble makes the voice sound higher; Removing rumble shortens the clip |
+| 4. Set loudness | Why set the loudness at this point? | The clean sound is the one to measure | A WAV file needs a loudness to open; Setting the loudness makes it mono |
+| 5. Align words | Why find the word times in this file? | Its times match what readers hear | Its captions are already inside it; Aligners can only read MP3 files |
+| 6. Compress once | Why leave compression until last? | Each lossy save discards detail | Browsers refuse to play WAV files; Compression repairs clipped peaks |
 
 **Provenance:** From the sections "Silence Trimming", "Uncompressed Audio", and "FFmpeg Audio Conversion".
 

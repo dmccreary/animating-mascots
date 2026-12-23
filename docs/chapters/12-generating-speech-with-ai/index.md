@@ -143,12 +143,16 @@ Neural models make neural mistakes. They may skip a word, repeat one, or invent 
 
 #### Diagram: Where Did the Voice Go Wrong?
 
+<iframe src="../../sims/tts-pipeline-inspector/main.html" width="100%" height="628px" scrolling="no" title="Interactive MicroSim: Where Did the Voice Go Wrong?"></iframe>
+
+[Run Where Did the Voice Go Wrong? Fullscreen](../../sims/tts-pipeline-inspector/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Where Did the Voice Go Wrong?</summary>
 Type: workflow
 **sim-id:** tts-pipeline-inspector<br/>
 **Library:** Mermaid<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/conversational-ai/tree/main/docs/sims/nlp-pipeline-architecture<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** attribute<br/>
@@ -169,7 +173,7 @@ Type: workflow
 |---|---|---|
 | "1080p" is read digit by digit | Clean the text | Write "ten eighty p". |
 | "SVG" is said as one odd word | Find the sounds | Write "S V G". |
-| "I read it yesterday" uses the present-tense vowel | Find the sounds | Reword the sentence, since spelling cannot show which "read". |
+| "I read it yesterday" uses the present-tense vowel | Find the sounds | Reword the sentence, since the normal spelling cannot show which "read" you mean. You could also respell it as "red" in the spoken text. |
 | The right words in a flat tone | Plan the performance | Shorten the sentence and change the punctuation. |
 | No pause between two ideas | Plan the performance | Add a period or a comma. |
 | A metallic buzz on every word | Make the sound | Try another voice or model. |
@@ -221,12 +225,16 @@ In Python, the choice is often one argument, such as `device="cpu"` or `device="
 
 #### Diagram: Local or Hosted?
 
+<iframe src="../../sims/local-or-hosted-chooser/main.html" width="100%" height="650px" scrolling="no" title="Interactive MicroSim: Local or Hosted?"></iframe>
+
+[Run Local or Hosted? Fullscreen](../../sims/local-or-hosted-chooser/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Local or Hosted?</summary>
 Type: microsim
 **sim-id:** local-or-hosted-chooser<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** recommend<br/>
 
@@ -377,12 +385,16 @@ Here `caption` and `spoken` are the same, because no word needs respelling. Keep
 
 #### Diagram: The Script Doctor
 
+<iframe src="../../sims/mascot-script-doctor/main.html" width="100%" height="624px" scrolling="no" title="Interactive MicroSim: The Script Doctor"></iframe>
+
+[Run The Script Doctor Fullscreen](../../sims/mascot-script-doctor/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Script Doctor</summary>
 Type: microsim
 **sim-id:** mascot-script-doctor<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** critique<br/>
 
@@ -409,7 +421,7 @@ Type: microsim
 
 **Provenance:** Lines written for this sim from the chapter's guidelines.
 
-**Rules:** One best answer per line. An estimated duration is shown for each line: words x 60 / wpm, with wpm min 110, max 190, step 10, default 150.
+**Rules:** One best answer per line. An estimated duration is shown for each line: words x 60 / wpm, with wpm min 110, max 190, step 10, default 150. The count uses words as written. For a line with symbols, the feedback also gives the count when it is read out in full.
 
 **Learner Activity:** 1. Read the line aloud. 2. Choose the fault. 3. Compare with the repair. 4. Change the speaking rate and see both durations.
 
@@ -470,12 +482,16 @@ The first run downloads the model, about 330 MB. After that it works offline. **
 
 #### Diagram: Will It Fit?
 
+<iframe src="../../sims/clip-length-planner/main.html" width="100%" height="600px" scrolling="no" title="Interactive MicroSim: Will It Fit?"></iframe>
+
+[Run Will It Fit? Fullscreen](../../sims/clip-length-planner/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Will It Fit?</summary>
 Type: microsim
 **sim-id:** clip-length-planner<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 
@@ -483,7 +499,7 @@ Type: microsim
 
 **Prerequisites:** speaking rate, clip script beats (defined above).
 
-**Evidence of Mastery:** The learner enters a duration for each script. Correct within 0.5 s. For scripts over the limit they also enter the words to cut; correct when it equals the model value. Mastery is 3 of 4.
+**Evidence of Mastery:** The learner enters a duration for each script. Correct within 0.5 s. For every script they also enter the words to cut, which is 0 when it fits; correct when it equals the model value. Mastery is 3 of 4.
 
 **Misconceptions:** (1) A higher speed setting is a free way to fit more words. (2) Pauses take no time.
 

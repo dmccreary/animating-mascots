@@ -1,0 +1,60 @@
+{
+  "title": "You Are the Aligner",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Place six word starts on the waveform of a real AI-voiced clip, and measure your mean error against the times that the model reports.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 848,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "You Are the Aligner",
+    "learningObjectives": [
+      "The learner will execute a forced alignment by hand, placing six word starts on a waveform with a mean error of 40 ms or less."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "execute",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "word timestamp, forced alignment, waveform, mean error"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 848
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Which word was hardest to place, and what in its sounds made it hard?"
+    ],
+    "commonMisconceptions": [
+      "Words are separated by visible gaps.",
+      "Every word lasts about the same time.",
+      "The aligner checks whether the words are right."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a mean error of 40 ms or less on either submission."
+    ]
+  },
+  "chapter": "14-timing-speech-and-gestures"
+}

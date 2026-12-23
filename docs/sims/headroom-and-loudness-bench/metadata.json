@@ -1,0 +1,59 @@
+{
+  "title": "Peak or Loudness?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge whether five voice takes can reach −16 LUFS with gain alone, and then apply the gain and watch the ceiling.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 689,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Peak or Loudness?",
+    "learningObjectives": [
+      "The learner will assess whether each of five voice takes can be brought to −16 LUFS by gain alone, using its loudness and peak."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "peak, clipping, headroom, loudness, LUFS, limiter"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 689
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A take measures −20 LUFS with a peak of −4 dBFS. Can gain alone bring it to −16 LUFS?"
+    ],
+    "commonMisconceptions": [
+      "Equal peaks mean equal loudness.",
+      "Lowering the volume repairs clipping."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5."
+    ]
+  },
+  "chapter": "11-digital-audio-basics"
+}

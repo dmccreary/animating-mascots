@@ -1,0 +1,60 @@
+{
+  "title": "Local or Hosted?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Recommend a local or a hosted speech model for each of six projects, and give the reason that decides it.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 646,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Local or Hosted?",
+    "learningObjectives": [
+      "The learner will recommend a local or a hosted speech model for six projects and identify the deciding reason."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "recommend",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "local model, hosted model, API key, GPU"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 646
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You used a hosted voice for a trailer. What does the published page need in order to play it?"
+    ],
+    "commonMisconceptions": [
+      "A local model always needs a GPU.",
+      "A hosted model is always better.",
+      "A page with a hosted voice needs an API key."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6. The type and the reason must both be right."
+    ]
+  },
+  "chapter": "12-generating-speech-with-ai"
+}

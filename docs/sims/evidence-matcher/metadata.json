@@ -1,0 +1,59 @@
+{
+  "title": "What Can This Evidence Tell You?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Recommend the best way to answer each of seven questions about a talking mascot, and learn what each method cannot tell you.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 641,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "What Can This Evidence Tell You?",
+    "learningObjectives": [
+      "The learner will recommend the best method for each of seven questions about a talking mascot."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "recommend",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "lip sync review, automated test, three-group comparison, mute and replay measures, think-aloud testing, classroom observation"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 641
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Replays of one clip have doubled. Name two possible reasons, and the method that would tell them apart."
+    ],
+    "commonMisconceptions": [
+      "Click counts show learning.",
+      "An experiment is always the best method."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 6 of 7 on the first attempt."
+    ]
+  },
+  "chapter": "19-testing-quality-and-learning"
+}

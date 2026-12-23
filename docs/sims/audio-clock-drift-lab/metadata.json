@@ -1,0 +1,59 @@
+{
+  "title": "Three Clocks, One Beaver",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Predict which of three clocks keeps a mouth with its sound, and then play four conditions and read the errors.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 800,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Three Clocks, One Beaver",
+    "learningObjectives": [
+      "The learner will contrast three ways of timing a mouth by predicting which ones drift under four playback conditions."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "contrast",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "audio clock, frame, elapsed time, currentTime"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 800
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A clip uses a separate timer. The network stalls for half a second. Is the mouth now early or late, and does it ever recover?"
+    ],
+    "commonMisconceptions": [
+      "If sound and picture start together, they stay together.",
+      "A faster computer solves drift."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 conditions, with all three marks right in each."
+    ]
+  },
+  "chapter": "16-building-the-clip-player"
+}

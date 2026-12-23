@@ -1,0 +1,59 @@
+{
+  "title": "Where Did the Voice Go Wrong?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Trace six speech faults back to the text-to-speech step that caused each one, and watch the fix work.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 624,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Where Did the Voice Go Wrong?",
+    "learningObjectives": [
+      "The learner will attribute six speech faults to the text-to-speech step that caused each one."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "attribute",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "text normalization, G2P, prosody, vocoder"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Mermaid",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 624
+    },
+    "responsive": true,
+    "dependencies": [
+      "mermaid@11.12.0"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A voice says \"Dr. Lee\" as \"drive Lee.\" Which step would you check, and what would you write instead?"
+    ],
+    "commonMisconceptions": [
+      "Every fault is solved by a bigger model.",
+      "Mispronunciation is an audio quality problem."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "12-generating-speech-with-ai"
+}

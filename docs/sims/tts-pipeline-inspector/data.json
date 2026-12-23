@@ -1,0 +1,75 @@
+{
+  "title": "Where Did the Voice Go Wrong?",
+  "question": "Which step tripped?",
+  "note": "These are typical faults. A particular model may do better or worse, and some models merge the steps.",
+  "scriptTitle": "Script",
+  "fixedTitle": "Script, repaired",
+  "heardTitle": "What you hear",
+  "heardFixedTitle": "What you hear now",
+  "openHint": "Select a step to see what it does.",
+  "passed": "✓ done",
+  "tripped": "✗ tripped here",
+  "carried": "passes it on",
+  "steps": [
+    { "name": "Clean the text", "does": "Writes numbers and symbols as words." },
+    { "name": "Find the sounds", "does": "Turns words into phonemes." },
+    { "name": "Plan the performance", "does": "Chooses timing, pitch, and stress." },
+    { "name": "Make the sound", "does": "Produces the waveform." }
+  ],
+  "faults": [
+    {
+      "fault": "\"1080p\" is read digit by digit.",
+      "script": "Export it at 1080p.",
+      "heard": "\"Export it at one zero eight zero p.\"",
+      "step": 0,
+      "fix": "Write \"ten eighty p.\"",
+      "fixed": "Export it at <mark>ten eighty p</mark>.",
+      "heardFixed": "\"Export it at ten eighty p.\""
+    },
+    {
+      "fault": "\"SVG\" is said as one odd word.",
+      "script": "Open the SVG file.",
+      "heard": "\"Open the sviggle file.\"",
+      "step": 1,
+      "fix": "Write \"S V G.\"",
+      "fixed": "Open the <mark>S V G</mark> file.",
+      "heardFixed": "\"Open the ess vee gee file.\""
+    },
+    {
+      "fault": "\"I read it yesterday\" uses the present-tense vowel.",
+      "script": "I read it yesterday.",
+      "heard": "\"I reed it yesterday.\"",
+      "step": 1,
+      "fix": "Reword the sentence, since the normal spelling cannot show which \"read\" you mean. You could also respell it as \"red\" in the spoken text.",
+      "fixed": "I <mark>finished</mark> it yesterday.",
+      "heardFixed": "\"I finished it yesterday.\""
+    },
+    {
+      "fault": "The words are right, but the tone is flat.",
+      "script": "You have finished the rig and it works.",
+      "heard": "Every word, in a bored tone",
+      "step": 2,
+      "fix": "Shorten the sentence and change the punctuation.",
+      "fixed": "<mark>You finished the rig!</mark>",
+      "heardFixed": "The same news, sounding pleased"
+    },
+    {
+      "fault": "There is no pause between two ideas.",
+      "script": "Check the pivot then move the arm.",
+      "heard": "Both ideas in one rush",
+      "step": 2,
+      "fix": "Add a period or a comma.",
+      "fixed": "Check the pivot<mark>.</mark> Then move the arm.",
+      "heardFixed": "One idea, a pause, then the next"
+    },
+    {
+      "fault": "There is a metallic buzz on every word.",
+      "script": "Watch the hinge.",
+      "heard": "\"Watch the hinge,\" with a buzz",
+      "step": 3,
+      "fix": "Try another voice or model.",
+      "fixed": "Watch the hinge. <mark>New voice</mark>",
+      "heardFixed": "\"Watch the hinge,\" with no buzz"
+    }
+  ]
+}

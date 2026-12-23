@@ -1,0 +1,59 @@
+{
+  "title": "Spot the Unfair Test",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Critique six study plans by naming the flaw that would make each result hard to trust, and then repair it.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 665,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Spot the Unfair Test",
+    "learningObjectives": [
+      "The learner will critique six study plans by naming the flaw that would make each result hard to trust."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "critique",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "random assignment, independent and dependent variables, a plan written first"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 665
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A study of 5,000 volunteers finds that people who chose animated lessons scored higher. What would you ask first?"
+    ],
+    "commonMisconceptions": [
+      "A large group fixes a biased comparison.",
+      "Enjoyment shows learning."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "19-testing-quality-and-learning"
+}

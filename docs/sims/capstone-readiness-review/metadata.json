@@ -1,0 +1,59 @@
+{
+  "title": "Ready for Opening Night?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Assess a sample capstone against nine requirements, decide what must be fixed, and then open the curtain.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 578,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Ready for Opening Night?",
+    "learningObjectives": [
+      "The learner will assess a sample capstone against nine requirements and decide which must be fixed before release."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "capstone requirements, file size budget, opt-in rule, captions, attribution, repeatable build"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 578
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Every clip in your project plays perfectly on your laptop. Which of the nine requirements could still fail?"
+    ],
+    "commonMisconceptions": [
+      "A small miss on the budget does not matter.",
+      "Working today means repeatable."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 8 of 9."
+    ]
+  },
+  "chapter": "20-automation-rights-capstone"
+}

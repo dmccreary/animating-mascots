@@ -1,0 +1,59 @@
+{
+  "title": "Duck!",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge four mixes of voice and music from their level curves, and then set the ducking and the release for a mix that passes.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 759,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Duck!",
+    "learningObjectives": [
+      "The learner will judge music mixes by choosing settings that keep the voice clear and the music steady."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "background music, ducking, attack, release"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 759
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Your script has lines only half a second apart. What would you change about the release, and what might go wrong?"
+    ],
+    "commonMisconceptions": [
+      "Louder music is more exciting.",
+      "Ducking means silence behind the voice."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 verdicts and one mix that passes."
+    ]
+  },
+  "chapter": "18-rendering-promotional-videos"
+}

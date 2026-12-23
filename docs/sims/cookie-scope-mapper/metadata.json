@@ -1,0 +1,60 @@
+{
+  "title": "Whose Cookie Is This?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Read the path and lifetime of five cookies, mark the pages that can read each one, and choose when it ends.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 639,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Whose Cookie Is This",
+    "learningObjectives": [
+      "The learner will examine a cookie's path and lifetime to determine which pages can read it and when it disappears."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "cookie, path, session cookie, persistent cookie, max-age"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 639
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Your book sets a cookie with `path=/` on a server that holds six books. Who else can read it?"
+    ],
+    "commonMisconceptions": [
+      "A cookie belongs to a page.",
+      "Closing a tab always deletes a session cookie.",
+      "No path means the whole site."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5. The pages and the ending must both be right."
+    ]
+  },
+  "chapter": "17-reader-choice-accessibility"
+}

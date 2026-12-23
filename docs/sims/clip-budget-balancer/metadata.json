@@ -1,0 +1,59 @@
+{
+  "title": "Pack Light",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Calculate the size of four clips from their length and bitrate, and decide whether each one fits a 50 KB budget.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 570,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Pack Light",
+    "learningObjectives": [
+      "The learner will calculate the size of a clip from its length and bitrate and decide whether it meets a 50 KB budget."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "bitrate, kilobyte, file size budget"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 570
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "An 8-second clip fits at 48 kbps, and a 20-second clip fits at 16 kbps. What do you give up in each case?"
+    ],
+    "commonMisconceptions": [
+      "A shorter clip always fits.",
+      "The times file is a large part of a clip."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4. The size must be within 1 KB, and the verdict must be right."
+    ]
+  },
+  "chapter": "19-testing-quality-and-learning"
+}

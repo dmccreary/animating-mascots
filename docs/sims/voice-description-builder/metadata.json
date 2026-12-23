@@ -1,0 +1,60 @@
+{
+  "title": "Cast the Voice",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Build a six-part voice description for Slate, a tortoise, or a hummingbird, and check that it fits the character and copies nobody.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 826,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Cast the Voice",
+    "learningObjectives": [
+      "The learner will formulate a voice description for a given mascot that covers all six required qualities and contains no prohibited reference."
+    ],
+    "bloomsTaxonomy": "Create",
+    "bloomVerb": "formulate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "voice description, voice and character matching"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 826
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Which of your six choices would change if your mascot were twice as large and half as fast?"
+    ],
+    "commonMisconceptions": [
+      "Naming a celebrity is a useful shortcut.",
+      "A vague adjective is enough.",
+      "Every mascot should sound excited."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a passing description for two mascots. A description passes when all six slots are filled, the voice is original, and at least four slots fit."
+    ]
+  },
+  "chapter": "13-a-voice-for-each-mascot"
+}

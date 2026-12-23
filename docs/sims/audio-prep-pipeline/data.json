@@ -1,0 +1,22 @@
+{
+  "title": "From Raw to Ready",
+  "question": "Why this order?",
+  "note": "The steps follow this chapter: trim first, align second, and compress only once, at the end.",
+  "loading": "Drawing the six steps…",
+  "failed": "The diagram did not load. Check the connection, and then reload this page.",
+  "intro": "These six steps turn a raw recording into a finished clip. Choose any step to answer one question about its place in the line.",
+  "steps": [
+    { "name": "Keep the raw file", "label": "Keep the raw file", "question": "Why keep the raw file untouched?", "answer": "Any later mistake can be redone",
+      "wrong": ["The raw file plays back faster", "The raw file takes up less space"], "why": "A cut or a lossy save cannot be undone. With the raw file, you can always begin again." },
+    { "name": "Trim silence", "label": "Trim silence", "question": "Why trim before you align the words?", "answer": "Cutting moves every word time",
+      "wrong": ["Cutting lowers the noise in the voice", "Cutting makes room for louder peaks"], "why": "Word times count from the start of the file. Cut 0.32 seconds off later, and every time is wrong by 0.32 seconds." },
+    { "name": "Remove rumble", "label": "Remove rumble", "question": "Why remove rumble before you set the loudness?", "answer": "Rumble would count as loudness",
+      "wrong": ["Rumble makes the voice sound higher", "Removing rumble shortens the clip"], "why": "The meter averages the energy in the sound. Take the rumble out first, and it measures the voice." },
+    { "name": "Set loudness", "label": "Set loudness", "question": "Why set the loudness at this point?", "answer": "The clean sound is the one to measure",
+      "wrong": ["A WAV file needs a loudness to open", "Setting the loudness makes it mono"], "why": "Filtering can change the level. Set the loudness afterward, and the finished voice lands near −16 LUFS." },
+    { "name": "Align words", "label": "Align words", "question": "Why find the word times in this file?", "answer": "Its times match what readers hear",
+      "wrong": ["Its captions are already inside it", "Aligners can only read MP3 files"], "why": "No more cuts are coming, so each word time stays true in the finished clip." },
+    { "name": "Compress once", "label": "Compress once", "question": "Why leave compression until last?", "answer": "Each lossy save discards detail",
+      "wrong": ["Browsers refuse to play WAV files", "Compression repairs clipped peaks"], "why": "The earlier steps use WAV, which loses nothing. Compressing a compressed file loses a little more each time." }
+  ]
+}

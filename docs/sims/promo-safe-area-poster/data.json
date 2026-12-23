@@ -1,0 +1,21 @@
+{
+  "title": "What the App Will Cover",
+  "question": "What did the app just hide?",
+  "startPrompt": "Here is a finished portrait video, as it looks in an editor. Everything can be seen. Now switch on the app that will play it.",
+  "workPrompt": "Move whatever must never be covered, and then check. Some things may stay where they are.",
+  "note": "The zones are the cautious starting values of this chapter: the top 10%, the bottom 25%, and the right 15%. They are not the official values of any platform. Check the current guidance for yours.",
+  "frameLabel": "A portrait video frame with six elements",
+  "switchLabel": "Show the app",
+  "listLabel": "Choose an element",
+  "howTo": "Drag it, or use these buttons. The arrow keys work too.",
+  "app": { "search": "Search", "account": "Account name", "blurb": "The start of your title and…", "sound": "Sound: your video" },
+  "zones": { "top": "the top 10%", "right": "the right 15%", "bottom": "the bottom 25%" },
+  "elements": [
+    { "id": "face", "name": "Slate's face", "safe": true, "x": 0.52, "y": 0.29, "why": "Viewers read emotion from the face." },
+    { "id": "caption", "name": "Caption line", "safe": true, "x": 0.08, "y": 0.765, "text": "Change the pivot.", "why": "It carries the whole message when muted." },
+    { "id": "address", "name": "Web address", "safe": true, "x": 0.18, "y": 0.92, "text": "yourbook.example", "why": "It is the point of the video." },
+    { "id": "title", "name": "Book title", "safe": true, "x": 0.06, "y": 0.03, "text": "Animating<br>Mascots", "why": "It must be readable to be remembered." },
+    { "id": "background", "name": "Background color", "safe": false, "why": "It should run to every edge." },
+    { "id": "shadow", "name": "Floor shadow", "safe": false, "x": 0.55, "y": 0.532, "why": "Nothing is lost if a button covers it." }
+  ]
+}

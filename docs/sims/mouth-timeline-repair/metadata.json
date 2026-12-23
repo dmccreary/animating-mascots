@@ -1,0 +1,59 @@
+{
+  "title": "The Mouth Mechanic",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Play or step through six faulty mouth timelines, name the one lip-sync rule that each breaks, and watch the repaired version beside it.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 900,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Mouth Mechanic",
+    "learningObjectives": [
+      "The learner will distinguish which lip-sync rule is broken in each of six mouth timelines."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "distinguish",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "lip closure rule, minimum shape duration, mouth lead time, silence mouth closing, viseme mapping, rest mouth"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 900
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A mouth stays open for 90 ms between two words. Is a rule broken?"
+    ],
+    "commonMisconceptions": [
+      "Every fault is a timing offset.",
+      "More keys give a better result."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "15-lip-syncing"
+}

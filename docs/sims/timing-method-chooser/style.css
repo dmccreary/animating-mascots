@@ -1,0 +1,16 @@
+.methods { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.method { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 8px 6px; gap: 3px; }
+.method svg { width: 64px; height: 48px; }
+.method b { font-size: 16px; }
+.method span { font-size: 14px; color: #1c1c28; line-height: 1.25; }
+.method i { font-style: normal; font-size: 14px; text-decoration: underline; margin-top: auto; }
+.facts { margin-top: 8px; background: #FFF8EA; border: 2px solid #FF9800; border-radius: 8px; padding: 6px 12px; min-height: 64px; box-sizing: border-box; font-size: 15px; }
+.facts p { margin: 0; }
+.choices { display: grid; grid-template-columns: repeat(4, 1fr); }
+.choices button { padding: 5px 4px; font-size: 15px; }
+@media (max-width: 640px) {
+  .methods, .choices { grid-template-columns: 1fr 1fr; }
+  .methods { gap: 6px; }
+  .method { padding: 4px; gap: 1px; }
+  .method svg { width: 44px; height: 32px; }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Will It Fit?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Calculate how long four scripts will last when spoken, and decide how many words to cut from any that run over.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 596,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Will It Fit?",
+    "learningObjectives": [
+      "The learner will calculate the spoken length of four scripts to within half a second and choose how many words to cut."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "speaking rate, clip script beats"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 596
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A 24-word tip with 0.4 seconds of pauses must fit in 9 seconds at 150 words per minute. Does it?"
+    ],
+    "commonMisconceptions": [
+      "A higher speed setting is a free way to fit more words.",
+      "Pauses take no time."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4. A length is correct within half a second, and a cut must be exact."
+    ]
+  },
+  "chapter": "12-generating-speech-with-ai"
+}

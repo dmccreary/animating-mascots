@@ -1,0 +1,59 @@
+{
+  "title": "What Has to Be Made Again?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Trace seven changes through a build, mark the outputs that must be made again, and then run the build and watch the keys change.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 742,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "What Has to Be Made Again?",
+    "learningObjectives": [
+      "The learner will examine a build's dependencies to determine which outputs must be made again after each of seven changes."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "build script, manifest, hash, voice key, times, clip file"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 742
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You change the gesture in all 40 clips of a book. How many voices must be made again?"
+    ],
+    "commonMisconceptions": [
+      "Any change means rebuilding everything.",
+      "Changing a gesture needs a new voice."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 6 of 7 changes, with all four marks right in each."
+    ]
+  },
+  "chapter": "20-automation-rights-capstone"
+}

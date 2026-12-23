@@ -104,12 +104,16 @@ A link, a page author, or an embedded clip can never switch auto-play on. Only t
 
 #### Diagram: May I Speak?
 
+<iframe src="../../sims/opt-in-decision-tester/main.html" width="100%" height="628px" scrolling="no" title="Interactive MicroSim: May I Speak?"></iframe>
+
+[Run May I Speak? Fullscreen](../../sims/opt-in-decision-tester/main.html){ .md-button }
+
 <details markdown="1">
 <summary>May I Speak?</summary>
 Type: microsim
 **sim-id:** opt-in-decision-tester<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** apply<br/>
 
@@ -138,7 +142,7 @@ Type: microsim
 
 **Provenance:** From the mayPlay function and the opt-in rule in this chapter.
 
-**Rules:** Results follow mayPlay exactly. Cases are in fixed order.
+**Rules:** Settings that are not mentioned are at their defaults. Results follow mayPlay exactly. Cases are in fixed order.
 
 **Learner Activity:** 1. Read the situation. 2. Set both answers. 3. Check. 4. See Slate do exactly what was allowed.
 
@@ -261,12 +265,16 @@ They matter because several books often share one server.
 
 #### Diagram: Whose Cookie Is This?
 
+<iframe src="../../sims/cookie-scope-mapper/main.html" width="100%" height="643px" scrolling="no" title="Interactive MicroSim: Whose Cookie Is This?"></iframe>
+
+[Run Whose Cookie Is This? Fullscreen](../../sims/cookie-scope-mapper/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Whose Cookie Is This?</summary>
 Type: microsim
 **sim-id:** cookie-scope-mapper<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -367,12 +375,16 @@ catch { showPlayButton('Press Play to hear Slate.'); }
 
 #### Diagram: Period One, Period Two
 
+<iframe src="../../sims/preferences-panel-stress-test/main.html" width="100%" height="641px" scrolling="no" title="Interactive MicroSim: Period One, Period Two"></iframe>
+
+[Run Period One, Period Two Fullscreen](../../sims/preferences-panel-stress-test/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Period One, Period Two</summary>
 Type: microsim
 **sim-id:** preferences-panel-stress-test<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** validate<br/>
 
@@ -394,7 +406,7 @@ Type: microsim
 | Dana quits the browser and Eli opens the book | This visit | Quiet | The session cookie is gone. |
 | Dana closes only the tab and Eli opens the book | This visit | Not quiet | The session is still running. |
 | Dana presses Reset and Eli opens the book | On this device | Quiet | Reset deletes the cookie. |
-| The cookie is damaged | On this device | Quiet | Values that are not recognized become quiet defaults. |
+| The saved sound setting in the cookie is damaged, and Dana opens the next page | On this device | Quiet | Values that are not recognized become quiet defaults. |
 | The book is inside a frame where cookies are blocked, and Dana opens the next page | This visit | Quiet | Nothing was saved, so the defaults apply. |
 
 **Provenance:** From this chapter's rules. A browser that restores sessions can change case 2, and the sim says so.
@@ -484,12 +496,16 @@ The **text completeness rule** says that the page must teach everything without 
 
 #### Diagram: The Accessibility Inspector
 
+<iframe src="../../sims/mascot-accessibility-check/main.html" width="100%" height="777px" scrolling="no" title="Interactive MicroSim: The Accessibility Inspector"></iframe>
+
+[Run The Accessibility Inspector Fullscreen](../../sims/mascot-accessibility-check/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Accessibility Inspector</summary>
 Type: microsim
 **sim-id:** mascot-accessibility-check<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/automating-instructional-design/tree/main/docs/sims/accessibility-audit-workflow<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
@@ -509,12 +525,12 @@ Type: microsim
 | Feature | Result | Requirement | Why (feedback) |
 |---|---|---|---|
 | Play is a real button with a visible outline | Pass | | It works by keyboard, touch, and screen reader. |
-| Mute is a clickable div with a picture | Fail | 2.1.1 Keyboard | It cannot be reached with Tab. |
+| Mute is a clickable div. A screen reader calls it "Mute, button," but the Tab key skips it. | Fail | 2.1.1 Keyboard | It cannot be reached with Tab. |
 | Slate blinks beside the text from page load and cannot be stopped | Fail | 2.2.2 Pause, Stop, Hide | Automatic motion lasts more than 5 seconds. |
-| A 6-second greeting plays on opening, with no Stop | Fail | 1.4.2 Audio Control | Automatic sound lasts more than 3 seconds. |
+| A 6-second greeting, voice only, plays when the page opens. No control stops it or quiets it. | Fail | 1.4.2 Audio Control | Automatic sound lasts more than 3 seconds. |
 | A clip has sound and a transcript but no captions | Fail | 1.2.2 Captions | A transcript is not synchronized with the picture. |
-| The focus outline was removed because it looked untidy | Fail | 2.4.7 Focus Visible | A keyboard user cannot see where they are. |
-| The icon-only button has no text label | Fail | 4.1.2 Name, Role, Value | A screen reader has no name to say. |
+| The focus outline was removed because it looked untidy. Tab still reaches every button. | Fail | 2.4.7 Focus Visible | A keyboard user cannot see where they are. |
+| The icon-only button has no text label. It is a real button, and Tab reaches it. | Fail | 4.1.2 Name, Role, Value | A screen reader has no name to say. |
 | With reduced motion on, clips move only after Play is pressed | Pass | | The reader made a direct request. |
 
 **Provenance:** Criteria are from WCAG 2.2, summarized in this chapter. The sim is a learning aid and not a full audit, and says so.

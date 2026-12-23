@@ -75,12 +75,16 @@ Let the build measure the files and *fail* when one is too large. A budget that 
 
 #### Diagram: Pack Light
 
+<iframe src="../../sims/clip-budget-balancer/main.html" width="100%" height="574px" scrolling="no" title="Interactive MicroSim: Pack Light"></iframe>
+
+[Run Pack Light Fullscreen](../../sims/clip-budget-balancer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Pack Light</summary>
 Type: microsim
 **sim-id:** clip-budget-balancer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 
@@ -88,7 +92,7 @@ Type: microsim
 
 **Prerequisites:** bitrate, kilobyte, file size budget (defined above and in Chapter 11).
 
-**Evidence of Mastery:** For each of four clips the learner enters a size within 2 KB of the rule and picks Fits or Too big. Correct when both are right. Mastery is 3 of 4.
+**Evidence of Mastery:** For each of four clips the learner enters a size within 1 KB of the rule and picks Fits or Too big. Correct when both are right. Mastery is 3 of 4.
 
 **Misconceptions:** (1) A shorter clip always fits. (2) The times file is a large part of a clip.
 
@@ -105,7 +109,7 @@ Type: microsim
 
 **Provenance:** The time-data rate of 1/6 KB per second comes from about 5 KB for a 30-second clip, measured for the Bounce project in December 2026. The clips are illustrative.
 
-**Rules:** Size in KB = L × b / 8 + L / 6, rounded to 0.1, with 1 KB = 1,000 bytes. Fits when size <= 50 KB. Free exploration: L min 2, max 30, step 1, default 10, unit s; b min 16, max 96, step 8, default 24, unit kbps.
+**Rules:** Size in KB = L × b / 8 + L / 6, rounded to 0.1, with 1 KB = 1,000 bytes. Fits when size < 50 KB. Free exploration: L min 2, max 30, step 1, default 10, unit s; b min 16, max 96, step 8, default 24, unit kbps.
 
 **Learner Activity:** 1. Read the clip card. 2. Calculate. 3. Enter the size and verdict. 4. Check. 5. Move the sliders and find the longest clip that fits at 24 kbps.
 
@@ -169,12 +173,16 @@ That is a small difference. With only 30 in each group, chance alone could easil
 
 #### Diagram: Spot the Unfair Test
 
+<iframe src="../../sims/experiment-design-critique/main.html" width="100%" height="669px" scrolling="no" title="Interactive MicroSim: Spot the Unfair Test"></iframe>
+
+[Run Spot the Unfair Test Fullscreen](../../sims/experiment-design-critique/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Spot the Unfair Test</summary>
 Type: microsim
 **sim-id:** experiment-design-critique<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/statistics-course/tree/main/docs/sims/experimental-designs-compare<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** critique<br/>
@@ -193,11 +201,11 @@ Type: microsim
 
 | Plan | Verdict | Why (feedback) |
 |---|---|---|
-| Students pick the still or the animated page. The scores are compared. | Not randomly assigned | Keen students may pick the animation. |
+| Four hundred students pick the still or the animated page. Both have the same text and the same test, and the scores are compared. | Not randomly assigned | Keen students may pick the animation. A large group does not fix that. |
 | Random groups. The animated page also has an extra worked example. | More than one thing differs | The example might explain any gain. |
 | Random groups, same text, same test after three days, and a plan written first. | Sound plan | Only the mascot differs. |
 | Random groups. Students rate how much they liked the page, and the report says they learned more. | Measures the wrong thing | Liking is not learning. |
-| The morning class sees still pages, and the afternoon class sees animated ones. | Not randomly assigned | The classes may already differ. |
+| Class 1 sees the still page, and Class 2 sees the animated page. Both classes have the same teacher, the same text, and the same test. | Not randomly assigned | The classes may already differ. |
 | Twelve measures are collected, and only the one that favored animation is reported. | Chosen after seeing the results | With enough measures, one will look good by chance. |
 
 **Provenance:** Written for this sim; illustrative.
@@ -237,12 +245,16 @@ So one classroom cannot settle whether a mascot gives a small gain. It *can* fin
 
 #### Diagram: How Many Students?
 
+<iframe src="../../sims/sample-size-explorer/main.html" width="100%" height="703px" scrolling="no" title="Interactive MicroSim: How Many Students?"></iframe>
+
+[Run How Many Students? Fullscreen](../../sims/sample-size-explorer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>How Many Students?</summary>
 Type: microsim
 **sim-id:** sample-size-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/token-efficiency/tree/main/docs/sims/ab-test-sample-size-calculator<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -261,9 +273,9 @@ Type: microsim
 
 | Study | d | Groups | Per group | Total | Why (feedback) |
 |---|---|---|---|---|---|
-| Large effect | 0.8 | 2 | 25 | 50 | Big differences show quickly. |
 | Medium effect | 0.5 | 2 | 64 | 128 | About four classes. |
-| Small effect | 0.2 | 2 | 400 | 800 | Halving d multiplies the number by four. |
+| Large effect | 0.8 | 2 | 25 | 50 | Big differences show quickly. |
+| Small effect | 0.2 | 2 | 400 | 800 | Halving d multiplies the number by four, so an effect of 0.4 needs only 100 in each group. |
 | Medium effect with A, B, and C | 0.5 | 3 | 64 | 192 | Comparing several pairs needs somewhat more than this in practice. |
 
 **Provenance:** The rule is a standard approximation for two equal groups, 80% power, and a two-sided 5% test. Simulated scores are synthetic, seed 19.
@@ -274,7 +286,7 @@ Type: microsim
 
 **Feedback:** Two attempts per study. The Why text follows. Score out of 4.
 
-**Starting State:** d is 0.5 with 30 per group. The question on screen is "Would one classroom notice?"
+**Starting State:** d is 0.5 with 30 per group. The question on screen is "Would two classrooms notice?"
 
 **Chapter Anchors:** 64 per group at d = 0.5; 400 per group at d = 0.2.
 </details>
@@ -319,12 +331,16 @@ Before any study:
 
 #### Diagram: What Can This Evidence Tell You?
 
+<iframe src="../../sims/evidence-matcher/main.html" width="100%" height="645px" scrolling="no" title="Interactive MicroSim: What Can This Evidence Tell You?"></iframe>
+
+[Run What Can This Evidence Tell You? Fullscreen](../../sims/evidence-matcher/main.html){ .md-button }
+
 <details markdown="1">
 <summary>What Can This Evidence Tell You?</summary>
 Type: microsim
 **sim-id:** evidence-matcher<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** recommend<br/>
 
@@ -344,7 +360,7 @@ Type: microsim
 |---|---|---|
 | Does the page stay silent when it opens? | Automated test | A computer can check it after every change. |
 | Do the lips close on every B? | Lip sync review | It takes eyes and slow stepping. |
-| Does animation add anything beyond the voice? | Three-group comparison | Only a group with voice alone separates the two. |
+| Does animation add anything to learning beyond the voice? | Three-group comparison | Only a group with voice alone separates the two. |
 | Why do readers ignore the Play button? | Think-aloud testing | You need to hear their reasons. |
 | Are students at nearby desks disturbed? | Classroom observation | They are not the ones using the page. |
 | Which second of the clip do readers most often mute? | Mute and replay measures | Counts show where, though not why. |

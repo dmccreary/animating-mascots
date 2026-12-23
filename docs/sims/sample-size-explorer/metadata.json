@@ -1,0 +1,59 @@
+{
+  "title": "How Many Students?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Calculate how many learners a study needs for four effect sizes, and watch 100 simulated studies find or miss the effect.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 699,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "How Many Students?",
+    "learningObjectives": [
+      "The learner will calculate the number of learners needed in each group for four expected effect sizes."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "effect size, sample size, the 16/d² rule"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 699
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A study with 30 in each group finds no clear difference. What does that tell you about an effect of 0.2?"
+    ],
+    "commonMisconceptions": [
+      "One class is always enough.",
+      "Halving the effect doubles the number needed."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4. The number in each group must be within 1, and the total must match."
+    ]
+  },
+  "chapter": "19-testing-quality-and-learning"
+}

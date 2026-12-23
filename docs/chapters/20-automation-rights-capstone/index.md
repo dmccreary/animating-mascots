@@ -125,12 +125,16 @@ State the split in the README file, and put a license file in each folder. If so
 
 #### Diagram: May I Use It?
 
+<iframe src="../../sims/mascot-license-checker/main.html" width="100%" height="752px" scrolling="no" title="Interactive MicroSim: May I Use It?"></iframe>
+
+[Run May I Use It? Fullscreen](../../sims/mascot-license-checker/main.html){ .md-button }
+
 <details markdown="1">
 <summary>May I Use It?</summary>
 Type: microsim
 **sim-id:** mascot-license-checker<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/search-microsims/tree/main/docs/sims/cc-license-chooser<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
@@ -154,7 +158,7 @@ Type: microsim
 | Print the mascot on shirts and sell them | CC BY-NC-SA | Not allowed | Noncommercial | Selling shirts is commercial. |
 | Recolor a mascot and release it as CC BY-NC | CC BY-SA | Not allowed | Share alike | The new version needs the same or a compatible license. |
 | Use music in a promo without credit | CC0 | Allowed | No condition stands in the way | Credit is kind but not required. |
-| Animate a mascot for a free book, credited, under the same license | CC BY-NC-SA | Allowed | Share alike | All the conditions are met, and the last to check is the license of your version. |
+| A free book already shows this mascot, with credit. Now you want to animate it for the book and publish your version under the same license | CC BY-NC-SA | Allowed | Share alike | Credit and noncommercial use were already settled. Animating the mascot makes an adaptation, so share alike now applies, and your license matches. |
 | Publish a library with its license notice removed | MIT | Not allowed | Keep the notice | Keeping the notice is the main duty. |
 | Publish a voice recording made with a speech program | GPL | Allowed | No condition stands in the way | The license covers the program and not normally its output. |
 
@@ -305,12 +309,16 @@ Fixing one word in a book of 40 clips then makes one voice and reuses 39. At a m
 
 #### Diagram: What Has to Be Made Again?
 
+<iframe src="../../sims/what-rebuilds-explorer/main.html" width="100%" height="746px" scrolling="no" title="Interactive MicroSim: What Has to Be Made Again?"></iframe>
+
+[Run What Has to Be Made Again? Fullscreen](../../sims/what-rebuilds-explorer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>What Has to Be Made Again?</summary>
 Type: microsim
 **sim-id:** what-rebuilds-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -467,12 +475,16 @@ Look at the last column. Six steps are done once per character, and the other si
 
 #### Diagram: The Whole Show, in Order
 
+<iframe src="../../sims/mascot-workflow-order/main.html" width="100%" height="880px" scrolling="no" title="Interactive MicroSim: The Whole Show, in Order"></iframe>
+
+[Run The Whole Show, in Order Fullscreen](../../sims/mascot-workflow-order/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Whole Show, in Order</summary>
 Type: microsim
 **sim-id:** mascot-workflow-order<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** organize<br/>
 
@@ -536,12 +548,16 @@ Would you like a different challenge? Build one player for three mascots, make o
 
 #### Diagram: Ready for Opening Night?
 
+<iframe src="../../sims/capstone-readiness-review/main.html" width="100%" height="582px" scrolling="no" title="Interactive MicroSim: Ready for Opening Night?"></iframe>
+
+[Run Ready for Opening Night? Fullscreen](../../sims/capstone-readiness-review/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Ready for Opening Night?</summary>
 Type: microsim
 **sim-id:** capstone-readiness-review<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
 

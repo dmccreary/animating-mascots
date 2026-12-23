@@ -1,0 +1,59 @@
+{
+  "title": "The Accessibility Inspector",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Test eight features of a mascot player, pass or fail each one, and name the WCAG requirement that each failure breaks.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 773,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Accessibility Inspector",
+    "learningObjectives": [
+      "The learner will assess eight features of a mascot player and match each failure to the requirement it breaks."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "WCAG criteria 1.2.2, 1.4.2, 2.1.1, 2.2.2, 2.4.7, and 4.1.2, reduced motion, text completeness"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 773
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A silent mascot bobs up and down beside a paragraph for as long as the page is open. Which requirement does it break?"
+    ],
+    "commonMisconceptions": [
+      "Captions are optional if a transcript exists.",
+      "A mascot that is silent has no accessibility problems."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8. The verdict and the requirement must both be right."
+    ]
+  },
+  "chapter": "17-reader-choice-accessibility"
+}

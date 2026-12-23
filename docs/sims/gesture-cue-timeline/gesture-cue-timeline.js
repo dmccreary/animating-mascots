@@ -399,8 +399,11 @@ function reviewItem(k) {
 
 // ---------- Canvas helpers ----------
 
+// words() and card() resync the colors too (see startFrame), because the ink functions set the real color
+// behind p5's back. Without this, text drawn after Slate can come out in the wrong color.
 function words(txt, x, y, o = {}) {
   noStroke();
+  fill(1); fill(2);
   fill(o.color || '#1c1c28');
   textSize(o.size || 16);
   textStyle(o.bold ? BOLD : NORMAL);
@@ -409,6 +412,7 @@ function words(txt, x, y, o = {}) {
   textStyle(NORMAL);
 }
 function card(x, y, w, h, back = 'white', edge = '#9FA8DA', r = 8) {
+  fill(1); fill(2); stroke(1); stroke(2);
   fill(back); stroke(edge); strokeWeight(1.5); rect(x, y, w, h, r);
 }
 

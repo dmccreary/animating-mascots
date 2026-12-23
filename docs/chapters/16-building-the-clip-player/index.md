@@ -139,12 +139,16 @@ Pass it the timestamp that `requestAnimationFrame` supplies. There is one delay 
 
 #### Diagram: Three Clocks, One Beaver
 
+<iframe src="../../sims/audio-clock-drift-lab/main.html" width="100%" height="804px" scrolling="no" title="Interactive MicroSim: Three Clocks, One Beaver"></iframe>
+
+[Run Three Clocks, One Beaver Fullscreen](../../sims/audio-clock-drift-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Three Clocks, One Beaver</summary>
 Type: microsim
 **sim-id:** audio-clock-drift-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** contrast<br/>
 
@@ -169,7 +173,7 @@ Type: microsim
 
 **Provenance:** Simulated by the Rules. The sim uses a simulated audio clock and says so.
 
-**Rules:** Counter adds 1/60 s per frame. The timer runs on real time from the start. Audio time stops during a stall and advances at the playback rate. A method "stays" when its greatest error is <= 80 ms. Free exploration: frame rate min 10, max 60, step 5, default 60, unit fps; stall min 0, max 1, step 0.1, default 0, unit s; speed min 0.5, max 1.5, step 0.25, default 1.
+**Rules:** Counter adds 1/60 s per frame. The timer runs on real time from the start. Audio time stops during a stall and advances at the playback rate. Errors are measured each time a frame is drawn. A method "stays" when its greatest error is <= 80 ms. Free exploration: frame rate min 10, max 60, step 5, default 60, unit fps; stall min 0, max 1, step 0.1, default 0, unit s; speed min 0.5, max 1.5, step 0.25, default 1.
 
 **Learner Activity:** 1. Read the condition. 2. Mark the methods that will stay together. 3. Play. 4. Read the final errors. 5. Explore freely.
 
@@ -287,12 +291,16 @@ The loop runs only while there is sound, so an idle page costs nothing. Two rule
 
 #### Diagram: Inside the Box
 
+<iframe src="../../sims/clip-player-anatomy/main.html" width="100%" height="628px" scrolling="no" title="Interactive MicroSim: Inside the Box"></iframe>
+
+[Run Inside the Box Fullscreen](../../sims/clip-player-anatomy/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Inside the Box</summary>
 Type: infographic
 **sim-id:** clip-player-anatomy<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 
@@ -310,14 +318,14 @@ Type: infographic
 
 | Part | Job | Failure when it is missing |
 |---|---|---|
-| Audio element | Plays the voice and holds the time | There is no sound and no time to follow |
-| Animation loop | Asks for the time on every frame | The mascot freezes while the voice continues |
-| Clip file | Holds words, sounds, and times | The mascot does not know what is being said |
-| Caption line | Shows the current words | A reader with sound off misses the message |
-| Play and Pause | Let the reader start and hold | The clip cannot be started |
-| Stop and Mute | End or silence it at once | A classroom cannot be quieted |
-| Mascot frame | Draws the character for a given time | There is a voice but nobody speaking |
-| Messages | Carry the time from page to mascot | The mascot is present but never moves |
+| Audio element | Plays the voice and holds the time | There is no sound, and no time for anything to follow |
+| Animation loop | Asks for the time on every frame | The voice plays on, but the words and the mouth both stay frozen at the first moment |
+| Clip file | Holds words, sounds, and times | The time keeps arriving, but nothing says which word or sound belongs to it |
+| Caption line | Shows the current words | The mascot talks, but a reader with the sound off misses the message |
+| Play and Pause | Let the reader start and hold | Everything is ready, but the clip cannot be started |
+| Stop and Mute | End or silence it at once | A teacher cannot silence the voice and let the clip run on, or end it and send it back to the start |
+| Mascot frame | Draws the character for a given time | There is a voice, and the words appear, but nobody is speaking |
+| Messages | Carry the time from page to mascot | The words keep up with the voice. The mascot is present but never moves |
 
 **Provenance:** From this chapter.
 
@@ -414,12 +422,16 @@ window.parent.postMessage({ mascot: 1, type: 'ready' }, '*');
 
 #### Diagram: Did You Get My Message?
 
+<iframe src="../../sims/mascot-message-tracer/main.html" width="100%" height="896px" scrolling="no" title="Interactive MicroSim: Did You Get My Message?"></iframe>
+
+[Run Did You Get My Message? Fullscreen](../../sims/mascot-message-tracer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Did You Get My Message?</summary>
 Type: microsim
 **sim-id:** mascot-message-tracer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/infographics/tree/main/docs/sims/iframe-security-model<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
@@ -428,7 +440,7 @@ Type: microsim
 
 **Prerequisites:** iframe, sandbox, postMessage, mascot message protocol (defined above).
 
-**Evidence of Mastery:** The learner selects the faulty or missing step and names the cause. Correct when both match. Mastery is 4 of 5.
+**Evidence of Mastery:** The learner selects the first faulty or missing step and names the cause. Correct when both match. Mastery is 4 of 5.
 
 **Misconceptions:** (1) A lost message causes an error. (2) Any message that arrives can be trusted.
 
@@ -438,10 +450,10 @@ Type: microsim
 
 | Log | What it shows | Cause | Fix (feedback) |
 |---|---|---|---|
-| 1 | ready, clip, time 0, time 17, time 33, rest | No fault | This is a healthy conversation. |
-| 2 | clip, ready, time 0, time 17 | Sent before ready | Send the clip only after "ready" arrives. |
-| 3 | ready, clip, time 0, time 9000 from an unknown frame | Wrong sender accepted | Check event.source before using a message. |
-| 4 | ready with mascot: 2; the page ignores it | Wrong version | Update the older side. |
+| 1 | ready, clip, time 0, time 17, time 33 to 2075, rest | No fault | This is a healthy conversation. |
+| 2 | clip, ready, time 0, time 17, time 33 to 2075, rest | Sent before ready | Send the clip only after "ready" arrives. |
+| 3 | ready, clip, time 0, time 17, time 9000 from an unknown frame, time 33 to 2075, rest | Wrong sender accepted | Check event.source before using a message. |
+| 4 | ready with mascot: 2, which the page ignores; then time 0 to 2075 and rest with mascot: 1, which the mascot ignores | Wrong version | Update the older side. |
 | 5 | ready, clip, time 0 to time 2075, then nothing | Rest never sent | Send "rest" when the audio ends. |
 
 **Provenance:** Logs written for this sim from the chapter's protocol.
@@ -511,12 +523,16 @@ Always use a **relative path**, never one that begins with `https://` and your s
 
 #### Diagram: The Lip-Sync Detective
 
+<iframe src="../../sims/lip-sync-fault-finder/main.html" width="100%" height="764px" scrolling="no" title="Interactive MicroSim: The Lip-Sync Detective"></iframe>
+
+[Run The Lip-Sync Detective Fullscreen](../../sims/lip-sync-fault-finder/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Lip-Sync Detective</summary>
 Type: microsim
 **sim-id:** lip-sync-fault-finder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** attribute<br/>
 

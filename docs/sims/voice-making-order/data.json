@@ -1,0 +1,18 @@
+{
+  "title": "From Description to Dialogue",
+  "question": "What has to exist first?",
+  "prompt": "Put the first step at the top. Every step must come after the step that it needs.",
+  "checks": 3,
+  "how": "Select a step, and then select the place where it should go, or use the buttons.",
+  "after": "Select a step to see why it belongs there.",
+  "steps": [
+    { "name": "Describe the voice", "why": "It guides everything that follows." },
+    { "name": "Check consent and terms", "why": "Know that you may use the voice before you make it." },
+    { "name": "Create one reference clip", "why": "The clip follows the description, and you now know that you may use it." },
+    { "name": "Cut a clean sample", "why": "The sample comes from the clip." },
+    { "name": "Generate several takes of a line", "why": "Cloning needs the sample." },
+    { "name": "Choose and save one take", "why": "You need takes to choose from." },
+    { "name": "Align the saved take", "why": "Times belong to one exact file." },
+    { "name": "Publish with a disclosure", "why": "The aligned clip is ready. Tell readers that the voice is synthetic." }
+  ]
+}

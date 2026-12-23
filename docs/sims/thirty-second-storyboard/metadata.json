@@ -1,0 +1,59 @@
+{
+  "title": "Thirty Seconds, No Refunds",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Compose a thirty-second promo from nine scene cards that must meet a word budget and five rules, and then play it.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 1130,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Thirty Seconds, No Refunds",
+    "learningObjectives": [
+      "The learner will compose a thirty-second promo from scene cards that meets a word budget and five structural rules."
+    ],
+    "bloomsTaxonomy": "Create",
+    "bloomVerb": "compose",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "hook, storyboard, word budget, proof, invitation"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 1130
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Which true and useful fact about the book did you leave out, and what did the viewer gain?"
+    ],
+    "commonMisconceptions": [
+      "A promo should list every feature.",
+      "Every second should contain speech."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 5 rules. You may check as often as you like."
+    ]
+  },
+  "chapter": "18-rendering-promotional-videos"
+}

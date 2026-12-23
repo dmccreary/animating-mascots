@@ -1,0 +1,59 @@
+{
+  "title": "Did You Get My Message?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Step through five logs of messages between a page and a mascot, find the first step that went wrong, and name the cause.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 892,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Did You Get My Message?",
+    "learningObjectives": [
+      "The learner will examine a log of messages between a page and a mascot frame and locate the fault in each of five recordings."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "iframe, sandbox, postMessage, mascot message protocol"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 892
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A mascot stands still while its voice plays. The browser console shows no errors. Which message would you look for first?"
+    ],
+    "commonMisconceptions": [
+      "A lost message causes an error.",
+      "Any message that arrives can be trusted."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 logs, with the step and the cause both right."
+    ]
+  },
+  "chapter": "16-building-the-clip-player"
+}

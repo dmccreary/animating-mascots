@@ -1,0 +1,59 @@
+{
+  "title": "Period One, Period Two",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Predict whether the next page is quiet after each of six classroom events, and watch what happens to the cookie.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 637,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Period One, Period Two",
+    "learningObjectives": [
+      "The learner will validate a preferences panel by predicting what the next reader experiences in six classroom events."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "validate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "session and persistent cookies, reset, quiet defaults, embedded cookie limits"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 637
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Dana chose \"On this device\" and quits the browser without pressing Reset. What will Eli hear?"
+    ],
+    "commonMisconceptions": [
+      "Session cookies always protect the next student.",
+      "A blocked cookie leaves auto-play on."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "17-reader-choice-accessibility"
+}

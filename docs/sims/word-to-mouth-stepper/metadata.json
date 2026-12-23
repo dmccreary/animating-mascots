@@ -1,0 +1,60 @@
+{
+  "title": "Say It in Shapes",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Use the phoneme-to-viseme table to choose a mouth shape for every sound in five words, and then watch Slate say each one.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 798,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Say It in Shapes",
+    "learningObjectives": [
+      "The learner will use the phoneme-to-viseme table to choose the mouth shape for each sound in five words."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "use",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "ARPAbet, viseme, nine-shape chart, phoneme-to-viseme mapping"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 798
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "The word mumbles has seven sounds. Why does Slate need only six shapes?"
+    ],
+    "commonMisconceptions": [
+      "Shapes follow spelling.",
+      "Every consonant has its own shape.",
+      "P and B need different drawings."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 words on the first attempt."
+    ]
+  },
+  "chapter": "15-lip-syncing"
+}

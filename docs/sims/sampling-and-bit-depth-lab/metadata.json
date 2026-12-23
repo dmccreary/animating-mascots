@@ -1,0 +1,60 @@
+{
+  "title": "The Staircase Lab",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Decide whether the sample rate or the bit depth caused each of three defects, and then repair the wave.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 650,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Staircase Lab",
+    "learningObjectives": [
+      "The learner will examine how sample rate and bit depth each distort a wave by naming the setting that causes each of three defects."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "sample, sample rate, Nyquist frequency, aliasing, bit depth, quantization noise"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 650
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A recording has faint hiss, but every sound has the right pitch. Would you change the sample rate or the bit depth, and why?"
+    ],
+    "commonMisconceptions": [
+      "More bits capture higher frequencies.",
+      "A higher sample rate removes hiss.",
+      "Aliasing sounds like missing sound, not a wrong sound."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 3 on the first attempt."
+    ]
+  },
+  "chapter": "11-digital-audio-basics"
+}

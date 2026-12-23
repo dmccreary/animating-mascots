@@ -1,0 +1,60 @@
+{
+  "title": "One Arm, Many Ideas",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Give gestures to the words of a short script, and let the collision rule decide which ones Slate has time to make.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 959,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "One Arm, Many Ideas",
+    "learningObjectives": [
+      "The learner will implement a gesture map for a short script so that every gesture lands on its word and none collide."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "implement",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "gesture map, stroke, lead time, collision rule, restraint"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 959
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "What is the longest rest that still lets a wave on \"Hello\" and a point on \"here\" both play?"
+    ],
+    "commonMisconceptions": [
+      "More gestures look more natural.",
+      "A gesture should start when its word starts.",
+      "Colliding gestures both play."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a passing map within three plays. A map passes with 1 to 3 gestures, none dropped, and a point that lands on \"here.\""
+    ]
+  },
+  "chapter": "14-timing-speech-and-gestures"
+}

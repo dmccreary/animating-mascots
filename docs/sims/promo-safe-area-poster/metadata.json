@@ -1,0 +1,57 @@
+{
+  "title": "What the App Will Cover",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Switch on a video app over a finished portrait frame, and move the face, title, caption, and address to where nothing can cover them.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 845,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "What the App Will Cover",
+    "learningObjectives": [
+      "The learner will apply a safe layout area to a portrait frame by moving six elements to positions where none of the important ones can be covered."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "apply",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "portrait format, safe layout area, burned-in captions, web address"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 845
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You have one more element, a small QR code. Must it be safe? Where would it go?"
+    ],
+    "commonMisconceptions": [
+      "If it is visible in my editor, viewers will see it.",
+      "Everything, including the background, must stay in the safe area."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 4: no important element touches a covered zone. Attempts are unlimited."
+    ]
+  },
+  "chapter": "18-rendering-promotional-videos"
+}

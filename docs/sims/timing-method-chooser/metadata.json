@@ -1,0 +1,57 @@
+{
+  "title": "Pick Your Stopwatch",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of four ways to find when each word is spoken. Recommend the best method for each of six clips.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 616,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Pick Your Stopwatch",
+    "learningObjectives": [
+      "The learner will recommend the most suitable timing method for six clips."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "recommend",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "model-reported times, forced alignment, speech recognition timing, spelling-based timing"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 616
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You recorded a script, but the speaker changed two words. What must you do before you run an aligner?"
+    ],
+    "commonMisconceptions": [
+      "Speech recognition is always the most modern choice.",
+      "Every speech model reports times."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 on the first attempt."
+    ]
+  },
+  "chapter": "14-timing-speech-and-gestures"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Would You Clone This?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge six recordings as reference voice samples: accept each one, or reject it and name its fault.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 652,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Would You Clone This?",
+    "learningObjectives": [
+      "The learner will judge whether each of six recordings is fit to be a reference voice sample and name the disqualifying fault."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "reference voice sample, signal-to-noise ratio, clipping"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 652
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You have 30 seconds of bored speech and 8 seconds of cheerful speech, both clean. Which one would you use, and why?"
+    ],
+    "commonMisconceptions": [
+      "Longer is always better.",
+      "A model ignores music behind a voice.",
+      "Mood can be added later."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6. There is one attempt at each sample."
+    ]
+  },
+  "chapter": "13-a-voice-for-each-mascot"
+}

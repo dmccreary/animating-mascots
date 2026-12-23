@@ -1,0 +1,59 @@
+{
+  "title": "The Camera That Waits",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Predict whether two renders of the same frame match for six lines of drawing code, and then render them to find out.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 618,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Camera That Waits",
+    "learningObjectives": [
+      "The learner will distinguish deterministic from non-deterministic drawing code by predicting whether two renders of the same frame match."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "distinguish",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "deterministic rendering, seek function, seeded random, frame number, frame rate"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 618
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A line of code reads both ms and a seeded list of blinks. Do its two pictures match? How do you know?"
+    ],
+    "commonMisconceptions": [
+      "A fast computer makes a render repeatable.",
+      "Random blinks can never be repeated."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6. There is one attempt at each rule."
+    ]
+  },
+  "chapter": "18-rendering-promotional-videos"
+}

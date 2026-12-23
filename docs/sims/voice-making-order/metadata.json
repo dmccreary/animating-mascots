@@ -1,0 +1,59 @@
+{
+  "title": "From Description to Dialogue",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Arrange the eight steps of making an original mascot voice so that every step has what it needs.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 720,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "From Description to Dialogue",
+    "learningObjectives": [
+      "The learner will organize the eight steps of making an original mascot voice into an order in which every step has what it needs."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "organize",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "voice description, reference voice sample, cloning, takes, disclosure, alignment"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Mermaid",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 720
+    },
+    "responsive": true,
+    "dependencies": [
+      "mermaid@11.12.0"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You regenerate one line after aligning it. Which steps do you have to do again?"
+    ],
+    "commonMisconceptions": [
+      "Consent can be sorted out after recording.",
+      "Alignment can be done before the take is chosen."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a valid order within three checks."
+    ]
+  },
+  "chapter": "13-a-voice-for-each-mascot"
+}

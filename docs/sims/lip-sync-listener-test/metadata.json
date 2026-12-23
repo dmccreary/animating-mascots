@@ -1,0 +1,59 @@
+{
+  "title": "How Late Is Too Late?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge whether the mouth is early, in sync, or late in seven blind trials of a real voice clip, and then compare your own range with the advice in the chapter.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 694,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "How Late Is Too Late?",
+    "learningObjectives": [
+      "The learner will judge whether a mouth is early, in sync, or late at seven hidden offsets, and compare their own limits with the chapter's advice."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "lip sync, viseme, mouth shapes"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 694
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A viewer with wireless headphones hears the voice 100 ms late. Does the mouth look early or late to them?"
+    ],
+    "commonMisconceptions": [
+      "Early and late errors are equally noticeable.",
+      "Exact zero always looks best."
+    ],
+    "assessmentOpportunities": [
+      "At least three of the four large offsets, 120 ms or more, are judged correctly."
+    ]
+  },
+  "chapter": "15-lip-syncing"
+}

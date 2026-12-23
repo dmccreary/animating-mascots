@@ -1,0 +1,60 @@
+{
+  "title": "Read the Skyline",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Name the kind of sound behind five regions of a speech waveform, and then watch the mouth that made each one.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 698,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Read the Skyline",
+    "learningObjectives": [
+      "The learner will interpret five regions of a speech waveform by naming the kind of sound each one shows."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "interpret",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "waveform, envelope, vowel, stop consonant, silence"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 698
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A waveform shows a low, fuzzy band, then a tiny gap, then a spike. Which is more likely, “see” or “stay”? Why?"
+    ],
+    "commonMisconceptions": [
+      "The tallest part is the most important word.",
+      "A waveform shows which vowel is spoken.",
+      "A gap always means the end of a word."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 on the first attempt."
+    ]
+  },
+  "chapter": "11-digital-audio-basics"
+}

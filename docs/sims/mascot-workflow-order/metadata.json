@@ -1,0 +1,59 @@
+{
+  "title": "The Whole Show, in Order",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Put twelve workflow steps into an order that gives each one what it needs, and sort them into once per mascot and once per clip.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 876,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Whole Show, in Order",
+    "learningObjectives": [
+      "The learner will organize twelve workflow steps into a valid order and separate the once-per-mascot steps from the once-per-clip steps."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "organize",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "the twelve workflow steps from Chapters 5 to 19"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 876
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Two people share the work. Which steps could they do at the same time?"
+    ],
+    "commonMisconceptions": [
+      "Everything must be repeated for each clip.",
+      "The mouths can be drawn before the master drawing is chosen."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is an order that works and at least 11 of 12 steps in the right group."
+    ]
+  },
+  "chapter": "20-automation-rights-capstone"
+}

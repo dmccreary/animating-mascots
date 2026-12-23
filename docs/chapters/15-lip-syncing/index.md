@@ -165,12 +165,16 @@ If you draw only six shapes, use B in place of G, C in place of H, and A in plac
 
 #### Diagram: The Nine Faces of Slate
 
+<iframe src="../../sims/nine-shape-mouth-chart/main.html" width="100%" height="574px" scrolling="no" title="Interactive MicroSim: The Nine Faces of Slate"></iframe>
+
+[Run The Nine Faces of Slate Fullscreen](../../sims/nine-shape-mouth-chart/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Nine Faces of Slate</summary>
 Type: infographic
 **sim-id:** nine-shape-mouth-chart<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Remember<br/>
 **Bloom Verb:** identify<br/>
 
@@ -233,12 +237,16 @@ Good mappings differ. Rhubarb puts OW (*go*) on F, and this table puts it on E. 
 
 #### Diagram: Say It in Shapes
 
+<iframe src="../../sims/word-to-mouth-stepper/main.html" width="100%" height="802px" scrolling="no" title="Interactive MicroSim: Say It in Shapes"></iframe>
+
+[Run Say It in Shapes Fullscreen](../../sims/word-to-mouth-stepper/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Say It in Shapes</summary>
 Type: microsim
 **sim-id:** word-to-mouth-stepper<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** use<br/>
 
@@ -268,7 +276,7 @@ Type: microsim
 
 **Learner Activity:** 1. Read the phonemes. 2. Choose a shape for each. 3. Check. 4. Step through the word, or play it at a slow or normal pace.
 
-**Feedback:** Two attempts per word. Wrong shapes are marked and show the table row. Score out of 5 on the first attempt.
+**Feedback:** Two attempts per word. Wrong shapes are marked. The first miss shows the row the learner chose, and the second shows the right row. Score out of 5 on the first attempt.
 
 **Starting State:** "map" with three empty slots. The question on screen is "What should my mouth do for each sound?"
 
@@ -289,12 +297,16 @@ X and A are both closed and should not be identical. A has pressed lips and look
 
 #### Diagram: How Late Is Too Late?
 
+<iframe src="../../sims/lip-sync-listener-test/main.html" width="100%" height="698px" scrolling="no" title="Interactive MicroSim: How Late Is Too Late?"></iframe>
+
+[Run How Late Is Too Late? Fullscreen](../../sims/lip-sync-listener-test/main.html){ .md-button }
+
 <details markdown="1">
 <summary>How Late Is Too Late?</summary>
 Type: microsim
 **sim-id:** lip-sync-listener-test<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 
@@ -302,7 +314,7 @@ Type: microsim
 
 **Prerequisites:** lip sync, viseme, mouth shapes (defined above).
 
-**Evidence of Mastery:** For each hidden offset the learner chooses Early, In sync, or Late. Offsets of 120 ms or more have correct answers. Mastery is all four large offsets correct.
+**Evidence of Mastery:** For each hidden offset the learner chooses Early, In sync, or Late. Offsets of 120 ms or more have correct answers. Mastery is at least three of the four large offsets correct.
 
 **Misconceptions:** (1) Early and late errors are equally noticeable. (2) Exact zero always looks best.
 
@@ -467,12 +479,16 @@ Twenty phonemes become 14 keys plus the opening and closing X, and no key is clo
 
 #### Diagram: The Mouth Mechanic
 
+<iframe src="../../sims/mouth-timeline-repair/main.html" width="100%" height="904px" scrolling="no" title="Interactive MicroSim: The Mouth Mechanic"></iframe>
+
+[Run The Mouth Mechanic Fullscreen](../../sims/mouth-timeline-repair/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Mouth Mechanic</summary>
 Type: microsim
 **sim-id:** mouth-timeline-repair<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** distinguish<br/>
 
@@ -499,7 +515,7 @@ Type: microsim
 
 **Provenance:** Timelines are synthetic, built from the chapter's rules, and labeled so.
 
-**Rules:** Thresholds: lead 60 ms, minimum 70 ms, pause >= 180 ms. Each case breaks one rule. In case 4, "O" means the open vowel shape of "Now", which is D.
+**Rules:** Thresholds: lead 60 ms, minimum 70 ms, pause >= 180 ms. Each case breaks one rule. In case 4, "O" means the open vowel shape of "Now", which is D. An open mouth on M, B, or P counts as lip closure; wrong mapping covers every other sound. Case 6 uses "Now." as a clip of its own.
 
 **Learner Activity:** 1. Play or step through a case. 2. Name the broken rule. 3. Watch the repaired version beside it. 4. Continue.
 

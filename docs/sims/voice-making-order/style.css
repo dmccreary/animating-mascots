@@ -1,0 +1,23 @@
+.order { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: start; }
+.flow { min-height: 440px; min-width: 292px; }
+.flow svg { display: block; max-width: none; overflow: visible; }
+.step { display: block; width: 264px; font: 16px/22px Arial, Helvetica, sans-serif; color: #1A237E; text-align: left; white-space: nowrap; }
+.flow .node { cursor: pointer; outline: none; }
+.flow .node .label-container { fill: white !important; stroke: #3F51B5 !important; stroke-width: 2px !important; }
+.flow .node:hover .label-container { fill: #E8EAF6 !important; }
+.flow .node.early .label-container { fill: #FDEEEC !important; stroke: #B3261E !important; stroke-dasharray: 6 4 !important; }
+.flow .node.fine .label-container { fill: #E9F6EB !important; stroke: #1B7A33 !important; }
+.flow .node.held .label-container { fill: #FFE0B2 !important; stroke: #1A237E !important; stroke-width: 3px !important; }
+.flow .node.held .step { font-weight: bold; }
+.flow .node:focus-visible .label-container { stroke: #C24B00 !important; stroke-width: 5px !important; }
+.side .who { width: 128px; margin: 0 auto 6px; }
+.side .who svg { width: 100%; display: block; }
+.side [hidden] { display: none !important; }
+.side p { margin: 0 0 8px; }
+.side .moves { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.side .moved { min-height: 22px; font-weight: bold; color: #1A237E; }
+.side h2 { margin: 4px 0; font-size: 16px; color: #1A237E; }
+.side ul, .side ol { margin: 0; padding-left: 20px; font-size: 15px; }
+.side li { margin-bottom: 5px; }
+.side ul { list-style: '✗ '; }
+@media (max-width: 620px) { .order { grid-template-columns: 1fr; justify-items: center; gap: 8px; } .side .who { display: none; } .side { width: 100%; } .side .moved:empty { display: none; } .side ul, .side ol { font-size: 14px; } .side li { margin-bottom: 3px; } }

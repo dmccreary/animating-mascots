@@ -1,0 +1,17 @@
+.art { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 14px; align-items: center; }
+.player { position: relative; }
+.player > svg { display: block; width: 100%; }
+/* a hot spot covers its part; the number sits in the corner */
+.hot { position: absolute; min-height: 0; padding: 0; background: transparent; border: 2px dashed #7986CB; border-radius: 10px; }
+.hot:hover:not(:disabled) { background: rgba(255, 224, 178, .35); }
+.hot b { position: absolute; left: -7px; top: -9px; width: 24px; height: 24px; line-height: 24px; border-radius: 50%; background: #3F51B5; color: white; font-size: 14px; text-align: center; }
+.hot[aria-pressed=true], .hot.lit { background: rgba(255, 183, 77, .3); border: 3px solid #D84315; }
+.hot[aria-pressed=true] b, .hot.lit b { background: #B3360B; }
+.hot.seen { border-style: solid; }
+/* keep the picture visible under the quiz colors */
+.player .hot:disabled { background: transparent; }
+.player .hot.lit:disabled { background: rgba(76, 175, 80, .25); border-color: #1B7A33; }
+.player .hot.wrong:disabled { background: rgba(229, 115, 115, .22); }
+.names { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.names button { text-align: left; min-height: 50px; padding: 4px 10px; line-height: 1.2; }
+@media (max-width: 600px) { .art { grid-template-columns: 1fr; gap: 8px; } .player { max-width: 400px; } .names { gap: 6px; } .names button { min-height: 42px; } }

@@ -90,7 +90,7 @@ The mascot should present the book and not perform in front of it. Let it point 
 
 ### Thirty-Second Script
 
-A **thirty-second script** is a script with a word budget. At the 150 words a minute used in [Chapter 10](../10-sounds-of-speech/index.md), thirty seconds holds:
+A **thirty-second script** is a script with a word budget. At the 150 words a minute used in [Chapter 12](../12-generating-speech-with-ai/index.md), thirty seconds holds:
 
 \[ 150 \times \frac{30}{60} = 75 \text{ words} \]
 
@@ -116,7 +116,7 @@ The hook must also be true. A shocking opening that has nothing to do with the b
 
 ### Promo Storyboards
 
-A **promo storyboard** plans the video as a table of scenes, each tied to a spoken line. You met storyboards in [Chapter 14](../14-timing-speech-and-gestures/index.md). For a video, add a column for the text on screen and one for the sound.
+A **promo storyboard** plans the video as a table of scenes, each tied to a spoken line. You built a pose swap storyboard in [Chapter 3](../03-principles-of-animation/index.md). For a video, add a column for the text on screen and one for the sound.
 
 **Worked example.** This is a complete plan for a promo about this book, with 53 spoken words:
 
@@ -137,12 +137,16 @@ Once the voice is made, replace the planned times with real ones. Let each scene
 
 #### Diagram: Thirty Seconds, No Refunds
 
+<iframe src="../../sims/thirty-second-storyboard/main.html" width="100%" height="1134px" scrolling="no" title="Interactive MicroSim: Thirty Seconds, No Refunds"></iframe>
+
+[Run Thirty Seconds, No Refunds Fullscreen](../../sims/thirty-second-storyboard/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Thirty Seconds, No Refunds</summary>
 Type: microsim
 **sim-id:** thirty-second-storyboard<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Create<br/>
 **Bloom Verb:** compose<br/>
 
@@ -220,12 +224,16 @@ Use a few words at a time, large type, and strong contrast. You already have the
 
 #### Diagram: What the App Will Cover
 
+<iframe src="../../sims/promo-safe-area-poster/main.html" width="100%" height="849px" scrolling="no" title="Interactive MicroSim: What the App Will Cover"></iframe>
+
+[Run What the App Will Cover Fullscreen](../../sims/promo-safe-area-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>What the App Will Cover</summary>
 Type: infographic
 **sim-id:** promo-safe-area-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** apply<br/>
 
@@ -345,12 +353,16 @@ for (let n = 0; n < frames; n++) {
 
 #### Diagram: The Camera That Waits
 
+<iframe src="../../sims/render-clock-stepper/main.html" width="100%" height="622px" scrolling="no" title="Interactive MicroSim: The Camera That Waits"></iframe>
+
+[Run The Camera That Waits Fullscreen](../../sims/render-clock-stepper/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Camera That Waits</summary>
 Type: microsim
 **sim-id:** render-clock-stepper<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** distinguish<br/>
 
@@ -370,7 +382,7 @@ Type: microsim
 |---|---|---|
 | Hand angle = 20 × sin(ms / 200) | Match | It depends only on ms. |
 | Hand angle uses performance.now() | Differ | It reads the real clock. |
-| Blink chosen by Math.random() | Differ | Each draw rolls the dice again. |
+| Eyelid height set by Math.random() | Differ | Each draw rolls the dice again. |
 | Blink times made once from seed 7 | Match | The same seed gives the same list. |
 | x = x + 2 on every draw | Differ | It remembers how many times it was drawn. |
 | x = 60 × ms / 1000 | Match | The position comes from the time. |
@@ -408,12 +420,16 @@ Type: microsim
 
 #### Diagram: Duck!
 
+<iframe src="../../sims/music-ducking-mixer/main.html" width="100%" height="763px" scrolling="no" title="Interactive MicroSim: Duck!"></iframe>
+
+[Run Duck! Fullscreen](../../sims/music-ducking-mixer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Duck!</summary>
 Type: microsim
 **sim-id:** music-ducking-mixer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 

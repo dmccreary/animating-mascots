@@ -92,6 +92,77 @@ Plotly, Venn.js).
 - [Sort the Sounds](phoneme-visibility-sorter/index.md): sort twelve phonemes into five bins by the mouth movement that a viewer would see
 - [Which Word Will Trip the Voice](pronunciation-trouble-spotter/index.md): an interactive poster of three script lines. Choose the words that a speech model is at risk of mispronouncing, and compare the caption with the spoken text
 
+## Chapter 11: Digital Audio Basics
+
+- [Read the Skyline](waveform-reader/index.md): name the kind of sound behind five regions of a speech waveform, and then watch the mouth that made each one
+- [The Staircase Lab](sampling-and-bit-depth-lab/index.md): decide whether the sample rate or the bit depth caused each of three defects, and then repair the wave
+- [Peak or Loudness?](headroom-and-loudness-bench/index.md): judge whether five voice takes can reach −16 LUFS with gain alone, and then apply the gain and watch the ceiling
+- [The Suitcase of Sound](speech-file-size-budget/index.md): calculate the size of four speech clips from their settings, and then pack clips into a page allowance
+- [From Raw to Ready](audio-prep-pipeline/index.md): explain why each of six audio preparation steps comes where it does, from the raw file to the compressed clip
+
+## Chapter 12: Generating Speech with AI
+
+- [Where Did the Voice Go Wrong?](tts-pipeline-inspector/index.md): trace six speech faults back to the text-to-speech step that caused each one, and watch the fix work
+- [Local or Hosted?](local-or-hosted-chooser/index.md): recommend a local or a hosted speech model for each of six projects, and give the reason that decides it
+- [The Script Doctor](mascot-script-doctor/index.md): diagnose six mascot lines by naming the fault that would trip a listener, and compare each line with its repair
+- [Will It Fit?](clip-length-planner/index.md): calculate how long four scripts will last when spoken, and decide how many words to cut from any that run over
+
+## Chapter 13: Giving Each Mascot Its Own Voice
+
+- [Cast the Voice](voice-description-builder/index.md): build a six-part voice description for Slate, a tortoise, or a hummingbird, and check that it fits the character and copies nobody
+- [Would You Clone This?](reference-sample-inspector/index.md): judge six recordings as reference voice samples: accept each one, or reject it and name its fault
+- [The Permission Desk](consent-checkpoint/index.md): decide go, ask first, or stop for eight planned uses of a voice, and defend each decision with a reason
+- [From Description to Dialogue](voice-making-order/index.md): arrange the eight steps of making an original mascot voice so that every step has what it needs
+
+## Chapter 14: Timing Speech and Gestures
+
+- [You Are the Aligner](word-alignment-bench/index.md): place six word starts on the waveform of a real AI-voiced clip, and measure your mean error against the times that the model reports
+- [Pick Your Stopwatch](timing-method-chooser/index.md): an interactive poster of four ways to find when each word is spoken. Recommend the best method for each of six clips
+- [Spot the Broken Clip](clip-file-inspector/index.md): examine five clip timing files as tables and timelines, find the entry that would break playback, and name the fault
+- [One Arm, Many Ideas](gesture-collision-lab/index.md): give gestures to the words of a short script, and let the collision rule decide which ones Slate has time to make
+
+## Chapter 15: Lip Syncing
+
+- [The Nine Faces of Slate](nine-shape-mouth-chart/index.md): an interactive poster of the nine-shape mouth chart. Explore the sounds that share each mouth, and then name all nine from the drawing alone
+- [Say It in Shapes](word-to-mouth-stepper/index.md): use the phoneme-to-viseme table to choose a mouth shape for every sound in five words, and then watch Slate say each one
+- [How Late Is Too Late?](lip-sync-listener-test/index.md): judge whether the mouth is early, in sync, or late in seven blind trials of a real voice clip, and then compare your own range with the advice in the chapter
+- [The Mouth Mechanic](mouth-timeline-repair/index.md): play or step through six faulty mouth timelines, name the one lip-sync rule that each breaks, and watch the repaired version beside it
+
+## Chapter 16: Building the Clip Player
+
+- [Three Clocks, One Beaver](audio-clock-drift-lab/index.md): predict which of three clocks keeps a mouth with its sound, and then play four conditions and read the errors
+- [Inside the Box](clip-player-anatomy/index.md): an interactive poster of the eight parts of a clip player. Open each part to read its job, and then match eight failures to the missing part
+- [Did You Get My Message?](mascot-message-tracer/index.md): step through five logs of messages between a page and a mascot, find the first step that went wrong, and name the cause
+- [The Lip-Sync Detective](lip-sync-fault-finder/index.md): choose tests for six broken clips, and use the pattern of the error to name the link in the lip-sync chain that broke
+
+## Chapter 17: Reader Choice and Accessibility
+
+- [May I Speak?](opt-in-decision-tester/index.md): apply the opt-in playback rule to eight situations, and decide whether motion and sound may start
+- [Whose Cookie Is This?](cookie-scope-mapper/index.md): read the path and lifetime of five cookies, mark the pages that can read each one, and choose when it ends
+- [Period One, Period Two](preferences-panel-stress-test/index.md): predict whether the next page is quiet after each of six classroom events, and watch what happens to the cookie
+- [The Accessibility Inspector](mascot-accessibility-check/index.md): test eight features of a mascot player, pass or fail each one, and name the WCAG requirement that each failure breaks
+
+## Chapter 18: Rendering Promotional Videos
+
+- [Thirty Seconds, No Refunds](thirty-second-storyboard/index.md): compose a thirty-second promo from nine scene cards that must meet a word budget and five rules, and then play it
+- [What the App Will Cover](promo-safe-area-poster/index.md): switch on a video app over a finished portrait frame, and move the face, title, caption, and address to where nothing can cover them
+- [The Camera That Waits](render-clock-stepper/index.md): predict whether two renders of the same frame match for six lines of drawing code, and then render them to find out
+- [Duck!](music-ducking-mixer/index.md): judge four mixes of voice and music from their level curves, and then set the ducking and the release for a mix that passes
+
+## Chapter 19: Testing Quality and Measuring Learning
+
+- [Pack Light](clip-budget-balancer/index.md): calculate the size of four clips from their length and bitrate, and decide whether each one fits a 50 KB budget
+- [Spot the Unfair Test](experiment-design-critique/index.md): critique six study plans by naming the flaw that would make each result hard to trust, and then repair it
+- [How Many Students?](sample-size-explorer/index.md): calculate how many learners a study needs for four effect sizes, and watch 100 simulated studies find or miss the effect
+- [What Can This Evidence Tell You?](evidence-matcher/index.md): recommend the best way to answer each of seven questions about a talking mascot, and learn what each method cannot tell you
+
+## Chapter 20: Automation, Rights, and the Capstone Project
+
+- [May I Use It?](mascot-license-checker/index.md): judge whether a license allows each of eight planned uses, and name the condition that decides it
+- [What Has to Be Made Again?](what-rebuilds-explorer/index.md): trace seven changes through a build, mark the outputs that must be made again, and then run the build and watch the keys change
+- [The Whole Show, in Order](mascot-workflow-order/index.md): put twelve workflow steps into an order that gives each one what it needs, and sort them into once per mascot and once per clip
+- [Ready for Opening Night?](capstone-readiness-review/index.md): assess a sample capstone against nine requirements, decide what must be fixed, and then open the curtain
+
 ## For the Whole Book
 
 - [Learning Graph Viewer](graph-viewer/index.md): search and explore the concepts in this book and how

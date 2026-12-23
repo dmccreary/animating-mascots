@@ -1,0 +1,59 @@
+{
+  "title": "From Raw to Ready",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Explain why each of six audio preparation steps comes where it does, from the raw file to the compressed clip.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 496,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "From Raw to Ready",
+    "learningObjectives": [
+      "The learner will explain why each of six audio preparation steps comes where it does."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "trimming, high-pass filter, loudness normalization, lossy compression, alignment"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Mermaid",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 496
+    },
+    "responsive": true,
+    "dependencies": [
+      "mermaid@11.17.2"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A colleague aligned the words first and trimmed the silence afterward. What will a viewer notice, and how would you repair it?"
+    ],
+    "commonMisconceptions": [
+      "Compress early to save disk space.",
+      "The order does not matter when every step is done."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6."
+    ]
+  },
+  "chapter": "11-digital-audio-basics"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "May I Use It?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge whether a license allows each of eight planned uses, and name the condition that decides it.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 748,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "May I Use It",
+    "learningObjectives": [
+      "The learner will judge whether eight planned uses are permitted by the stated license."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "BY, SA, NC, ND, CC0, permissive, copyleft, attribution"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 748
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You want to animate a CC BY-SA mascot for a book that you will sell. You give credit and share your version under CC BY-SA. Is that allowed?"
+    ],
+    "commonMisconceptions": [
+      "Free to download means free to use.",
+      "Giving credit makes any use allowed.",
+      "Making a recording with GPL software makes the recording GPL."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8. The verdict and the condition must both be right."
+    ]
+  },
+  "chapter": "20-automation-rights-capstone"
+}

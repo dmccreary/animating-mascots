@@ -222,12 +222,16 @@ Look at two things: the average *size* of the errors, and whether they all lean 
 
 #### Diagram: You Are the Aligner
 
+<iframe src="../../sims/word-alignment-bench/main.html" width="100%" height="852px" scrolling="no" title="Interactive MicroSim: You Are the Aligner"></iframe>
+
+[Run You Are the Aligner Fullscreen](../../sims/word-alignment-bench/main.html){ .md-button }
+
 <details markdown="1">
 <summary>You Are the Aligner</summary>
 Type: microsim
 **sim-id:** word-alignment-bench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** execute<br/>
 
@@ -246,11 +250,11 @@ Type: microsim
 | Word | Reference start (ms) | Clue shown after submitting |
 |---|---|---|
 | Move | 223 | The first rise from silence. |
-| the | 423 | A short, weak bump. |
+| the | 423 | A short bump, over in about 60 ms. |
 | pivot | 523 | A dip for the closed lips of p. |
-| to | 848 | A tiny gap before the t. |
+| to | 848 | A tiny gap before the t. The model time sits just after the t. |
 | the | 923 | Runs into the next word. |
-| shoulder | 1048 | A low fuzzy band for sh. |
+| shoulder | 1048 | A low fuzzy band for sh. The model time sits near the end of the band. |
 
 A second round removes "to" from the script and shows how the remaining five words are stretched to fill the same speech.
 
@@ -269,12 +273,16 @@ A second round removes "to" from the script and shows how the remaining five wor
 
 #### Diagram: Pick Your Stopwatch
 
+<iframe src="../../sims/timing-method-chooser/main.html" width="100%" height="620px" scrolling="no" title="Interactive MicroSim: Pick Your Stopwatch"></iframe>
+
+[Run Pick Your Stopwatch Fullscreen](../../sims/timing-method-chooser/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Pick Your Stopwatch</summary>
 Type: infographic
 **sim-id:** timing-method-chooser<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** recommend<br/>
 
@@ -366,12 +374,16 @@ An entry `{"b": 0.23, "d": 0.19, "t": "move"}` becomes `startMs` 230 and `endMs`
 
 #### Diagram: Spot the Broken Clip
 
+<iframe src="../../sims/clip-file-inspector/main.html" width="100%" height="626px" scrolling="no" title="Interactive MicroSim: Spot the Broken Clip"></iframe>
+
+[Run Spot the Broken Clip Fullscreen](../../sims/clip-file-inspector/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Spot the Broken Clip</summary>
 Type: microsim
 **sim-id:** clip-file-inspector<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -392,12 +404,12 @@ Type: microsim
 | 1 | Move 175-350, the 375-425, pivot 475-750; duration 2075 | none | No fault | Small gaps between words are normal. |
 | 2 | Move 175-350, the 340-425, pivot 300-750; duration 2075 | pivot | Times go backward | It starts before the word that precedes it. |
 | 3 | Move 0.175-0.350, the 375-425; duration 2075 | Move | Wrong unit | Seconds were mixed with milliseconds. |
-| 4 | Take 200-420, chuckle 430-1900, two 1950-2200; duration 2400 | chuckle | Tag treated as a word | Remove tags before aligning. |
-| 5 | Watch 180-400, the 410-450, hinge 500-2600; duration 2075 | hinge | Runs past the end | It ends after the audio does. |
+| 4 | Take 200-420, chuckle 430-1280, two 1330-1580; duration 1800 | chuckle | Tag treated as a word | Remove tags before aligning. |
+| 5 | Watch 980-1200, the 1210-1250, hinge 1300-2250; duration 2075 | hinge | Runs past the end | It ends after the audio does. |
 
 **Provenance:** File 1 uses the chapter's measured times. Files 2 to 5 are faults made for this sim, and labeled so.
 
-**Rules:** In file 2 the small overlap of "the" (340 before 350) is tolerated because it is <= 20 ms; "pivot" starts before "the" starts. Durations are in ms.
+**Rules:** In file 2 the small overlap of "the" (340 before 350) is tolerated because it is <= 20 ms; "pivot" starts before "the" starts. Durations are in ms. Each file shows its script, such as "Take [chuckle] two", so the learner can tell that "chuckle" is a tag.
 
 **Learner Activity:** 1. View the entries as a table and as bars on a timeline. 2. Select the faulty one, or none. 3. Name the fault. 4. See the repair.
 
@@ -485,16 +497,20 @@ function scheduleGestures(words, map, library, rest = 300) {
 
 #### Diagram: One Arm, Many Ideas
 
+<iframe src="../../sims/gesture-collision-lab/main.html" width="100%" height="963px" scrolling="no" title="Interactive MicroSim: One Arm, Many Ideas"></iframe>
+
+[Run One Arm, Many Ideas Fullscreen](../../sims/gesture-collision-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>One Arm, Many Ideas</summary>
 Type: microsim
 **sim-id:** gesture-collision-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** implement<br/>
 
-**Learning Objective:** The learner will implement a gesture map for a two-sentence script so that every gesture lands on its word and none collide.
+**Learning Objective:** The learner will implement a gesture map for a short script so that every gesture lands on its word and none collide.
 
 **Prerequisites:** gesture map, stroke, lead time, collision rule, restraint (defined above and in Chapter 9).
 
@@ -523,7 +539,7 @@ Gestures: wave (stroke 450, length 1950), point (stroke 450, length 1950), nod (
 
 **Learner Activity:** 1. Assign gestures to words. 2. Play. 3. Each gesture shows as a bar with its stroke marked, and dropped ones are named with the reason. 4. Revise.
 
-**Feedback:** Three plays, then an example answer: wave on "Hello" (0 to 1950) and point on "here" (4050 to 6000). Messages: "Dropped: the arm is busy until 2250 ms." and "Passed: every stroke has a reason."
+**Feedback:** Three plays, then an example answer: wave on "Hello" (0 to 1950) and point on "here" (4050 to 6000). Messages: "Dropped: the arm is busy until 2250 ms." and "Passed: every stroke has a reason." A passing map with a gesture on "the" or "at" gets "Passed." and a nudge to choose a stronger word.
 
 **Starting State:** The script with no gestures. The question on screen is "Which words deserve an arm?"
 

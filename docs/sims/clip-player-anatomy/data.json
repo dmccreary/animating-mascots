@@ -1,0 +1,15 @@
+{
+  "title": "Inside the Box",
+  "question": "What does each part do?",
+  "note": "The player never draws the mascot. The mascot frame does that. The captions need no timer of their own, because they use the same time.",
+  "parts": [
+    { "name": "Audio element", "job": "Plays the voice and holds the time.", "failure": "There is no sound, and no time for anything to follow." },
+    { "name": "Animation loop", "job": "Asks for the time on every frame.", "failure": "The voice plays on, but the words and the mouth both stay frozen at the first moment." },
+    { "name": "Clip file", "job": "Holds words, sounds, and times.", "failure": "The time keeps arriving, but nothing says which word or sound belongs to it." },
+    { "name": "Caption line", "job": "Shows the current words.", "failure": "The mascot talks, but a reader with the sound off misses the message." },
+    { "name": "Play and Pause", "job": "Let the reader start and hold.", "failure": "Everything is ready, but the clip cannot be started." },
+    { "name": "Stop and Mute", "job": "End or silence it at once.", "failure": "A teacher cannot silence the voice and let the clip run on, or end it and send it back to the start." },
+    { "name": "Mascot frame", "job": "Draws the character for a given time.", "failure": "There is a voice, and the words appear, but nobody is speaking." },
+    { "name": "Messages", "job": "Carry the time from page to mascot.", "failure": "The words keep up with the voice. The mascot is present but never moves." }
+  ]
+}

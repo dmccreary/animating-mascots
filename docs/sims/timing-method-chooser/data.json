@@ -1,0 +1,20 @@
+{
+  "title": "Pick Your Stopwatch",
+  "question": "Do you have the script, and does the model know?",
+  "note": "Each clip has one best answer. A method can be the answer more than once.",
+  "hint": "Open any method above to see what it needs and where it falls short.",
+  "methods": [
+    { "name": "Model-reported", "icon": "model", "short": "The speech model hands over its own times", "needs": "a clip made by a model that reports times, along with the script it spoke.", "limits": "Many models report nothing, and the sound may start slightly after the times say." },
+    { "name": "Forced alignment", "icon": "align", "short": "Fits words you already have to a recording", "needs": "the recording and its exact words, with numbers written out.", "limits": "It trusts the script completely, so it never tells you that a word is wrong." },
+    { "name": "Speech recognition", "icon": "listen", "short": "Listens, and writes down what it hears", "needs": "only the recording.", "limits": "It can mishear, such as \"pilot\" for \"pivot,\" and it usually gives no phonemes." },
+    { "name": "Spelling-based", "icon": "letters", "short": "Shares out the time by counting letters", "needs": "the text, and when the speech starts and ends. In a silent draft you choose both.", "limits": "It is a guess. Errors pile up in long sentences and after a pause." }
+  ],
+  "clips": [
+    { "text": "Kokoro speaks a tip in one of its preset voices.", "answer": "Model-reported", "why": "The model already knows the times." },
+    { "text": "Chatterbox Turbo speaks a line from your script in Slate's cloned voice.", "answer": "Forced alignment", "why": "The model reports no times, and you have the script." },
+    { "text": "A teacher records a script exactly as it is written.", "answer": "Forced alignment", "why": "It is a human voice with exact words." },
+    { "text": "You find an old interview with no transcript.", "answer": "Speech recognition", "why": "There is no script to align." },
+    { "text": "You want to test a silent rough cut before the voice exists.", "answer": "Spelling-based", "why": "Only the text is available." },
+    { "text": "You have sixty finished clips to check for wrong words.", "answer": "Speech recognition", "why": "It can disagree with the script, and an aligner cannot." }
+  ]
+}

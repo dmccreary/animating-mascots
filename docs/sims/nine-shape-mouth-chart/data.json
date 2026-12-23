@@ -1,0 +1,199 @@
+{
+  "title": "The Nine Faces of Slate",
+  "question": "Which mouth goes with which sound?",
+  "note": "A to F are the six basic shapes. G, H, and X are optional extras. The letters are only labels, so they do not match the alphabet's sounds.",
+  "intro": "Choose a mouth to see its sounds. Say each sample word in a mirror, and then take the quiz.",
+  "quizPrompt": "Which letter is this mouth?",
+  "quizNote": "The chart is put away until the quiz ends. Each mouth appears once.",
+  "shapes": [
+    {
+      "letter": "A",
+      "mouth": "closed, with the lips pressed",
+      "sounds": "M, B, P",
+      "words": "<b>m</b>ap, <b>b</b>ig, <b>p</b>op",
+      "feedback": "Pressed lips: M, B, P.",
+      "drawing": {
+        "d": "M 80 145 C 88 145 88.95 145 100 145 C 111.05 145 112 145 120 145 C 112 145 111.05 145 100 145 C 88.95 145 88 145 80 145 Z",
+        "line": 6,
+        "upper": 128,
+        "lower": 172,
+        "tongue": [
+          176,
+          10,
+          6
+        ],
+        "bite": 0,
+        "press": 1,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "B",
+      "mouth": "slightly open, with the teeth together",
+      "sounds": "S, T, K, EE",
+      "words": "<b>s</b>ee, <b>t</b>ea",
+      "feedback": "Teeth nearly together.",
+      "drawing": {
+        "d": "M 76 141 C 82.72 138.25 86.74 136 100 136 C 113.26 136 117.28 138.25 124 141 C 117.28 147.61 113.26 153 100 153 C 86.74 153 82.72 147.61 76 141 Z",
+        "line": 4,
+        "upper": 144.5,
+        "lower": 144.5,
+        "tongue": [
+          176,
+          10,
+          6
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "C",
+      "mouth": "open",
+      "sounds": "EH, AE",
+      "words": "b<b>e</b>d, c<b>a</b>t",
+      "feedback": "A medium opening.",
+      "drawing": {
+        "d": "M 80 142 C 84.4 138.14 88.95 135 100 135 C 111.05 135 115.6 138.14 120 142 C 115.6 149.71 111.05 156 100 156 C 88.95 156 84.4 149.71 80 142 Z",
+        "line": 4,
+        "upper": 128,
+        "lower": 172,
+        "tongue": [
+          157,
+          12,
+          6.5
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "D",
+      "mouth": "wide open",
+      "sounds": "AA",
+      "words": "f<b>a</b>ther",
+      "feedback": "The jaw is at its lowest.",
+      "drawing": {
+        "d": "M 75 140 C 78.5 132.83 86.19 127 100 127 C 113.81 127 121.5 132.83 125 140 C 121.5 153.79 113.81 165 100 165 C 86.19 165 78.5 153.79 75 140 Z",
+        "line": 4,
+        "upper": 124,
+        "lower": 176,
+        "tongue": [
+          166,
+          16,
+          8
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "E",
+      "mouth": "slightly rounded",
+      "sounds": "AO, ER",
+      "words": "<b>o</b>ff, b<b>ir</b>d",
+      "feedback": "Rounded, but not a pucker.",
+      "drawing": {
+        "d": "M 86 145 C 86 138.92 92.27 134 100 134 C 107.73 134 114 138.92 114 145 C 114 151.08 107.73 156 100 156 C 92.27 156 86 151.08 86 145 Z",
+        "line": 4,
+        "upper": 128,
+        "lower": 172,
+        "tongue": [
+          176,
+          10,
+          6
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "F",
+      "mouth": "puckered",
+      "sounds": "UW, W",
+      "words": "f<b>oo</b>d, <b>w</b>e",
+      "feedback": "F is the pucker, not the sound F.",
+      "drawing": {
+        "d": "M 94 145 C 94 141.41 96.69 138.5 100 138.5 C 103.31 138.5 106 141.41 106 145 C 106 148.59 103.31 151.5 100 151.5 C 96.69 151.5 94 148.59 94 145 Z",
+        "line": 4,
+        "upper": 128,
+        "lower": 172,
+        "tongue": [
+          176,
+          8,
+          6
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 1
+      }
+    },
+    {
+      "letter": "G",
+      "mouth": "upper teeth on the lower lip",
+      "sounds": "F, V",
+      "words": "<b>f</b>an, <b>v</b>an",
+      "feedback": "This is the shape for the sound F.",
+      "drawing": {
+        "d": "M 77 140 C 82.98 137.25 87.3 135 100 135 C 112.7 135 117.02 137.25 123 140 C 117.02 144.96 112.7 149 100 149 C 87.3 149 82.98 144.96 77 140 Z",
+        "line": 4,
+        "upper": 149,
+        "lower": 172,
+        "tongue": [
+          176,
+          10,
+          6
+        ],
+        "bite": 1,
+        "press": 0,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "H",
+      "mouth": "open, with the tongue raised",
+      "sounds": "L",
+      "words": "<b>l</b>ook",
+      "feedback": "The tongue tip is up.",
+      "drawing": {
+        "d": "M 80 142 C 84 137.59 88.95 134 100 134 C 111.05 134 116 137.59 120 142 C 116 151.92 111.05 160 100 160 C 88.95 160 84 151.92 80 142 Z",
+        "line": 4,
+        "upper": 128,
+        "lower": 172,
+        "tongue": [
+          153,
+          9,
+          15
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 0
+      }
+    },
+    {
+      "letter": "X",
+      "mouth": "closed and relaxed",
+      "sounds": "silence",
+      "words": "",
+      "feedback": "Like A without the pressure.",
+      "drawing": {
+        "d": "M 81 141 C 86.32 145.41 89.51 149 100 149 C 110.49 149 113.68 145.41 119 141 C 113.68 145.41 110.49 149 100 149 C 89.51 149 86.32 145.41 81 141 Z",
+        "line": 4,
+        "upper": 128,
+        "lower": 172,
+        "tongue": [
+          176,
+          10,
+          6
+        ],
+        "bite": 0,
+        "press": 0,
+        "pucker": 0
+      }
+    }
+  ]
+}

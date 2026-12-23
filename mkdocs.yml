@@ -74,55 +74,96 @@ nav:
       - Blend Mixer: sims/motion-blend-mixer/index.md
       - Blink Timing Lab: sims/blink-timing-lab/index.md
       - Build or Borrow Poster: sims/animation-library-chooser/index.md
+      - Cast the Voice: sims/voice-description-builder/index.md
       - Clap the Beat: sims/syllable-stress-marker/index.md
       - Classroom Bandwidth Race: sims/classroom-bandwidth-race/index.md
       - Click to Wave Tracer: sims/click-to-wave-tracer/index.md
       - Coordinate and ViewBox Explorer: sims/svg-viewbox-explorer/index.md
       - Desk Space Sorter: sims/desk-space-sorter/index.md
+      - Did You Get My Message?: sims/mascot-message-tracer/index.md
+      - Duck!: sims/music-ducking-mixer/index.md
       - Easing Curve Race: sims/easing-curve-race/index.md
       - Effect Size Visualizer: sims/effect-size-visualizer/index.md
       - Find the Pivot: sims/svg-pivot-finder/index.md
       - Five Levels of Intelligent Textbooks: sims/book-levels/index.md
       - Frame Rate and Jump Size Lab: sims/frame-rate-jump-lab/index.md
+      - From Description to Dialogue: sims/voice-making-order/index.md
+      - From Raw to Ready: sims/audio-prep-pipeline/index.md
       - Gesture Cue Timeline: sims/gesture-cue-timeline/index.md
       - Goal Repair Shop: sims/goal-repair-shop/index.md
       - Halo Hunter: sims/edge-halo-hunter/index.md
       - Hole or No Hole: sims/winding-direction-lab/index.md
+      - How Late Is Too Late?: sims/lip-sync-listener-test/index.md
+      - How Many Students?: sims/sample-size-explorer/index.md
       - Idle Motion Tuning Bench: sims/idle-motion-bench/index.md
+      - Inside the Box: sims/clip-player-anatomy/index.md
       - Is It Still Slate?: sims/is-it-still-slate/index.md
       - Keyframe Blocking Table: sims/keyframe-blocking-table/index.md
       - Layer Referee: sims/layer-priority-mixer/index.md
       - Layer Stack Puzzle: sims/svg-layer-stack/index.md
       - Learning Graph Viewer: sims/graph-viewer/index.md
       - Letters Versus Sounds: sims/grapheme-phoneme-splitter/index.md
+      - Local or Hosted?: sims/local-or-hosted-chooser/index.md
       - Mascot Prompt Builder: sims/mascot-prompt-builder/index.md
       - Mask and Fill: sims/mask-and-inpaint/index.md
+      - May I Speak?: sims/opt-in-decision-tester/index.md
+      - May I Use It?: sims/mascot-license-checker/index.md
       - Morph or Muddle: sims/path-point-matcher/index.md
       - Mouth Curve Workshop: sims/mouth-curve-workshop/index.md
       - Name That Principle Poster: sims/animation-principles-poster/index.md
+      - One Arm, Many Ideas: sims/gesture-collision-lab/index.md
+      - Pack Light: sims/clip-budget-balancer/index.md
+      - Peak or Loudness?: sims/headroom-and-loudness-bench/index.md
+      - Period One, Period Two: sims/preferences-panel-stress-test/index.md
       - Pick the Animation Level: sims/animation-level-picker/index.md
+      - Pick Your Stopwatch: sims/timing-method-chooser/index.md
       - Pivot and Hierarchy Workbench: sims/rig-hierarchy-workbench/index.md
       - Pixels or Shapes Zoom Lens: sims/raster-vector-zoom/index.md
       - Points Versus Potato: sims/path-simplification-lab/index.md
       - Pose Swap Storyboard: sims/pose-swap-storyboard/index.md
       - Progress Bender: sims/lerp-easing-calculator/index.md
+      - Read the Skyline: sims/waveform-reader/index.md
+      - Ready for Opening Night?: sims/capstone-readiness-review/index.md
       - Reference Clip Frame Picker: sims/reference-frame-picker/index.md
       - Registration Table: sims/pose-registration-table/index.md
       - Rehearsal or Performance?: sims/build-or-run-sorter/index.md
       - Rig File Inspector: sims/rig-file-inspector/index.md
+      - Say It in Shapes: sims/word-to-mouth-stepper/index.md
       - Seven Mistakes on One Page Poster: sims/multimedia-principles-poster/index.md
       - Slate Taken Apart: sims/slate-rig-parts-poster/index.md
       - Slate's Seven Poses Poster: sims/seven-poses-poster/index.md
       - Slate's Tracing Pipeline Poster: sims/tracing-pipeline-poster/index.md
       - Sort the Sounds: sims/phoneme-visibility-sorter/index.md
+      - Spot the Broken Clip: sims/clip-file-inspector/index.md
       - Spot the Drawing Errors: sims/ai-drawing-error-hunt/index.md
+      - Spot the Unfair Test: sims/experiment-design-critique/index.md
+      - The Accessibility Inspector: sims/mascot-accessibility-check/index.md
+      - The Camera That Waits: sims/render-clock-stepper/index.md
       - The Director's Decision Desk: sims/animate-or-not-desk/index.md
       - The Great Beaver Race: sims/frame-independence-race/index.md
+      - The Lip-Sync Detective: sims/lip-sync-fault-finder/index.md
+      - The Mouth Mechanic: sims/mouth-timeline-repair/index.md
+      - The Nine Faces of Slate: sims/nine-shape-mouth-chart/index.md
+      - The Permission Desk: sims/consent-checkpoint/index.md
+      - The Script Doctor: sims/mascot-script-doctor/index.md
+      - The Staircase Lab: sims/sampling-and-bit-depth-lab/index.md
+      - The Suitcase of Sound: sims/speech-file-size-budget/index.md
+      - The Whole Show, in Order: sims/mascot-workflow-order/index.md
+      - Thirty Seconds, No Refunds: sims/thirty-second-storyboard/index.md
+      - Three Clocks, One Beaver: sims/audio-clock-drift-lab/index.md
       - Wave Frame Sorter: sims/wave-frame-sorter/index.md
+      - What Can This Evidence Tell You?: sims/evidence-matcher/index.md
+      - What Has to Be Made Again?: sims/what-rebuilds-explorer/index.md
       - What Keeps Slate Alive: sims/life-signs-poster/index.md
+      - What the App Will Cover: sims/promo-safe-area-poster/index.md
       - What the Meta-Analyses Found: sims/mascot-evidence-chart/index.md
+      - Where Did the Voice Go Wrong?: sims/tts-pipeline-inspector/index.md
       - Which Tracing Method: sims/tracing-method-picker/index.md
       - Which Word Will Trip the Voice: sims/pronunciation-trouble-spotter/index.md
+      - Whose Cookie Is This?: sims/cookie-scope-mapper/index.md
+      - Will It Fit?: sims/clip-length-planner/index.md
+      - Would You Clone This?: sims/reference-sample-inspector/index.md
+      - You Are the Aligner: sims/word-alignment-bench/index.md
 
   - Glossary: glossary.md
   - FAQ: faq.md

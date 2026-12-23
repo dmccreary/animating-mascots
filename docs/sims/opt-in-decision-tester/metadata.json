@@ -1,0 +1,60 @@
+{
+  "title": "May I Speak?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Apply the opt-in playback rule to eight situations, and decide whether motion and sound may start.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 624,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "May I Speak",
+    "learningObjectives": [
+      "The learner will apply the opt-in playback rule to eight situations, stating whether motion and sound may start."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "apply",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "opt-in playback rule, preferences, reduced motion (explained later in the chapter)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 624
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A reader sets motion to automatic and sound to always mute. The page opens, and the device does not ask for reduced motion. What may start?"
+    ],
+    "commonMisconceptions": [
+      "Hovering is a request.",
+      "Turning on motion also turns on sound.",
+      "Muted autoplay needs no permission."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8. Motion and sound must both be right."
+    ]
+  },
+  "chapter": "17-reader-choice-accessibility"
+}

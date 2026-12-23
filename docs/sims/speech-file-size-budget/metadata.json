@@ -1,0 +1,60 @@
+{
+  "title": "The Suitcase of Sound",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Calculate the size of four speech clips from their settings, and then pack clips into a page allowance.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 567,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Suitcase of Sound",
+    "learningObjectives": [
+      "The learner will calculate the size in kilobytes of a speech clip from its format settings, to within 5 percent."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "sample rate, bit depth, channels, bit rate, Opus, MP3"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 567
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A 20-second Opus clip uses 32 kbps. How many kilobytes is it, and what changes if it was recorded at 48 kHz instead of 24 kHz?"
+    ],
+    "commonMisconceptions": [
+      "Kilobits and kilobytes are the same.",
+      "Sample rate changes the size of a compressed file at a fixed bit rate.",
+      "Stereo improves one voice."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 sizes, each within 5 percent."
+    ]
+  },
+  "chapter": "11-digital-audio-basics"
+}
