@@ -31,6 +31,7 @@ nav:
   - Home: index.md
   - About: about.md
   - Course Description: course-description.md
+  - Mascot Gallery: img/mascot/index.md
 
   - Chapters:
       - List of Chapters: chapters/index.md
@@ -62,6 +63,7 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Mascot Test: learning-graph/mascot-test.md
 
   - MicroSims:
       - List of MicroSims: sims/index.md
