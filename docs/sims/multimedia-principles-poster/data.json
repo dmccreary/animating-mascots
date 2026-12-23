@@ -1,0 +1,22 @@
+{
+  "title": "Seven Mistakes on One Page",
+  "question": "What is wrong with this page? Seven things, at least.",
+  "lesson": "How an Arm Waves",
+  "principles": ["Modality", "Redundancy", "Personalization", "Coherence", "Signaling", "Segmenting", "Embodiment"],
+  "flaws": [
+    { "n": 1, "area": "voice", "flaw": "A voice reads the on-screen paragraph word for word.", "answer": "Redundancy", "why": "Two copies of the same words compete.", "repair": "Speak a short new summary instead.",
+      "before": "🔊 <em>\"When a character waves, the upper limb rotates while the wrist follows after a slight...\"</em>", "after": "🔊 <em>\"Watch the shoulder. It stays put.\"</em>" },
+    { "n": 2, "area": "text", "flaw": "A long paragraph must be read while the arm is moving.", "answer": "Modality", "why": "The eyes cannot read and watch at once.", "repair": "Say the words while the arm moves, and keep a transcript.",
+      "before": "<b>Read this as the arm moves:</b> When a character waves, the upper limb rotates while the wrist follows after a slight delay, and the hand reaches its highest point before it returns.", "after": "The words are spoken while the arm moves. <u>Show transcript</u>" },
+    { "n": 3, "area": "banner", "flaw": "A bouncing confetti banner sits above the diagram.", "answer": "Coherence", "why": "It is fun and serves no goal.", "repair": "Remove the banner.",
+      "before": "🎉 🎈 ARMS ARE AWESOME!!! 🎈 🎉 <small>(bouncing)</small>", "after": "<small>(banner removed)</small>" },
+    { "n": 4, "area": "diagram", "flaw": "The voice says \"this joint\" and nothing on the diagram is marked.", "answer": "Signaling", "why": "The reader cannot tell where to look.", "repair": "Highlight the shoulder as it is named.",
+      "before": "🔊 \"...at this joint...\"", "after": "🔊 \"...at the shoulder...\"" },
+    { "n": 5, "area": "clip", "flaw": "One clip runs for two minutes with no pause control.", "answer": "Segmenting", "why": "The reader cannot set the pace.", "repair": "Split it into short clips with a Next button.",
+      "before": "🎬 Clip 1 of 1, 2:00 long<br><small>It cannot be paused.</small>", "after": "🎬 Clip 1 of 5, 0:24 long<br><b>⏸ Pause &nbsp; Next ▶</b>" },
+    { "n": 6, "area": "formal", "flaw": "\"Rotation is effected about the proximal articulation.\"", "answer": "Personalization", "why": "Formal wording keeps the reader at a distance.", "repair": "\"Your arm turns at the shoulder.\"",
+      "before": "Rotation is effected about the proximal articulation.", "after": "Your arm turns at the shoulder." },
+    { "n": 7, "area": "mascot", "flaw": "The mascot speaks with a frozen mouth and never looks at the diagram.", "answer": "Embodiment", "why": "A character helps more when it behaves like one.", "repair": "Move the mouth and point at the arm.",
+      "before": "", "after": "" }
+  ]
+}

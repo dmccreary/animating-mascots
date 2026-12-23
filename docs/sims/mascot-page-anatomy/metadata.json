@@ -1,0 +1,58 @@
+{
+  "title": "Anatomy of a Mascot Page Poster",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster that shows which file controls each part of a small mascot page: HTML, CSS, JavaScript, or JSON.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 666,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Anatomy of a Mascot Page Poster",
+    "learningObjectives": [
+      "The learner will classify eight change requests by the file that should be edited: HTML, CSS, JavaScript, or JSON."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "HTML page structure, CSS styling, JavaScript programming, Document Object Model and JSON data format"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 666
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A caption is spelled wrong, and a button does nothing. Which file would you open for each problem?"
+    ],
+    "commonMisconceptions": [
+      "Any visible change belongs in the HTML.",
+      "JavaScript should contain the size and angle of everything.",
+      "The words and times for a clip belong in the code."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8 correct on the first attempt."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}

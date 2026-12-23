@@ -1,0 +1,60 @@
+{
+  "title": "Is It Still Slate?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge ten proposed changes to Slate and decide which ones break the character's identity.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 692,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Is It Still Slate?",
+    "learningObjectives": [
+      "The learner will distinguish changes that break Slate's identity from changes that Slate needs in order to act, for ten proposed changes."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "distinguish",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "character identity, fixed features, flexible features, character sheet"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 692
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A designer wants to give Slate a scarf for a winter lesson. What would you ask before you say yes?"
+    ],
+    "commonMisconceptions": [
+      "Any visible change breaks a character's identity.",
+      "Small changes never matter.",
+      "Mirroring a drawing leaves the character the same."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 8 of 10 correct on the first attempt."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}

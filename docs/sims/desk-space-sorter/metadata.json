@@ -1,0 +1,60 @@
+{
+  "title": "Desk Space Sorter",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Sort nine moments from a lesson into intrinsic, extraneous, or germane load.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 548,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Desk Space Sorter",
+    "learningObjectives": [
+      "The learner will differentiate intrinsic, extraneous, and germane load in nine moments from a lesson."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "differentiate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "working memory, cognitive load, intrinsic, extraneous, and germane load"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 548
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Can you remove intrinsic load from a lesson? What can you do about it instead?"
+    ],
+    "commonMisconceptions": [
+      "All mental effort is bad.",
+      "Better design can make a hard idea easy.",
+      "Friendly decoration costs nothing."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 8 of 9 correct on the first attempt."
+    ]
+  },
+  "chapter": "02-learning-research"
+}

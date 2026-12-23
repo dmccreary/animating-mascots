@@ -1,0 +1,21 @@
+{
+  "title": "Anatomy of a Mascot Page",
+  "question": "Something needs fixing. Whose door do you knock on?",
+  "note": "The page is the working example from this chapter. The sound file is named in the cue sheet, but this poster stays silent.",
+  "parts": [
+    { "name": "HTML", "file": "index.html", "role": "The stage", "controls": "The figure, picture, caption, and button", "text": "Says what is on the page and what is inside what." },
+    { "name": "CSS", "file": "slate.css", "role": "The costume department", "controls": "The size, the lean, and the point Slate leans from", "text": "Says how things look, and how they look when they are waving." },
+    { "name": "JavaScript", "file": "slate.js", "role": "The director", "controls": "Which pose is shown, and what happens on a click", "text": "Says what happens, and when." },
+    { "name": "JSON", "file": "hello.json", "role": "The cue sheet", "controls": "The caption, the sound file, and the time of each word", "text": "Holds the facts about one clip, with no instructions." }
+  ],
+  "requests": [
+    { "text": "\"Make Slate a little bigger.\"", "answer": "CSS", "spot": "size", "why": "Size is appearance." },
+    { "text": "\"Add a second button beside the first.\"", "answer": "HTML", "spot": "button", "why": "A new thing on the page belongs in the structure." },
+    { "text": "\"The word 'Slate' starts at 0.80 seconds, not 0.74.\"", "answer": "JSON", "spot": "times", "why": "The time of a word is a fact about one clip." },
+    { "text": "\"Show the thinking pose on every third click.\"", "answer": "JavaScript", "spot": "click", "why": "It is a decision about what happens, and when." },
+    { "text": "\"Lean by 8 degrees instead of 5.\"", "answer": "CSS", "spot": "lean", "why": "The angle is part of how waving looks." },
+    { "text": "\"The picture has no description when the page first loads.\"", "answer": "HTML", "spot": "picture", "why": "The starting description is an attribute of the picture element." },
+    { "text": "\"Use a new recording for this clip.\"", "answer": "JSON", "spot": "audio", "why": "The name of the sound file is stored with the clip's other facts." },
+    { "text": "\"Clicking the button twice should bring back the neutral pose.\"", "answer": "JavaScript", "spot": "click", "why": "Responding to clicks is the director's job." }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Idle Motion Tuning Bench",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge whether six idle motion settings make Slate look lifelike, lifeless, or distracting.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 656,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Idle Motion Tuning Bench",
+    "learningObjectives": [
+      "The learner will assess whether each of six idle motion settings is lifelike, lifeless, or distracting."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "idle motion, held pose, limited animation"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 656
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why should a waiting mascot move less than a speaking one?"
+    ],
+    "commonMisconceptions": [
+      "More movement makes a character more alive.",
+      "Regular timing looks natural."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 correct on the first attempt."
+    ]
+  },
+  "chapter": "03-principles-of-animation"
+}

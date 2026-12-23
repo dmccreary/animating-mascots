@@ -1,0 +1,58 @@
+{
+  "title": "Slate's Seven Poses Poster",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of Slate's seven standard poses. Explore the job of each pose, and then cast the right one for eight teaching moments.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 464,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Slate's Seven Poses Poster",
+    "learningObjectives": [
+      "The learner will classify eight teaching moments by the mascot pose that fits the purpose of each one."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "the seven standard poses and their jobs"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 464
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A lesson page shows the warning pose beside a fun fact. What is wrong with that choice, and which pose would you use?"
+    ],
+    "commonMisconceptions": [
+      "A pose is chosen by which picture looks best.",
+      "Every cheerful message is a celebration.",
+      "Tips and warnings are the same thing."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8 correct on the first attempt."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}

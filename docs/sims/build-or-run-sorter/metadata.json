@@ -1,0 +1,60 @@
+{
+  "title": "Rehearsal or Performance?",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Sort ten jobs in a talking-mascot project into rehearsal (build time) or performance (run time).",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 563,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Rehearsal or Performance?",
+    "learningObjectives": [
+      "The learner will classify ten jobs in a talking-mascot project as build time or run time."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "static website hosting, build time, run time"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 563
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why should a secret key for a speech service be used only at build time?"
+    ],
+    "commonMisconceptions": [
+      "The voice is generated when the reader presses Play.",
+      "Everything written in JavaScript happens at build time.",
+      "An API key hidden in the page's code is safe."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 9 of 10 correct on the first attempt."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}

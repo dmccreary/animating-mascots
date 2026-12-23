@@ -67,9 +67,39 @@ nav:
 
   - MicroSims:
       - List of MicroSims: sims/index.md
-      - Five Levels of Intelligent Textbooks: sims/book-levels/index.md
+      - Anatomy of a Mascot Page Poster: sims/mascot-page-anatomy/index.md
+      - Classroom Bandwidth Race: sims/classroom-bandwidth-race/index.md
+      - Click to Wave Tracer: sims/click-to-wave-tracer/index.md
+      - Coordinate and ViewBox Explorer: sims/svg-viewbox-explorer/index.md
+      - Desk Space Sorter: sims/desk-space-sorter/index.md
+      - Easing Curve Race: sims/easing-curve-race/index.md
       - Effect Size Visualizer: sims/effect-size-visualizer/index.md
+      - Find the Pivot: sims/svg-pivot-finder/index.md
+      - Five Levels of Intelligent Textbooks: sims/book-levels/index.md
+      - Frame Rate and Jump Size Lab: sims/frame-rate-jump-lab/index.md
+      - Goal Repair Shop: sims/goal-repair-shop/index.md
+      - Halo Hunter: sims/edge-halo-hunter/index.md
+      - Idle Motion Tuning Bench: sims/idle-motion-bench/index.md
+      - Is It Still Slate?: sims/is-it-still-slate/index.md
+      - Keyframe Blocking Table: sims/keyframe-blocking-table/index.md
+      - Layer Stack Puzzle: sims/svg-layer-stack/index.md
       - Learning Graph Viewer: sims/graph-viewer/index.md
+      - Mascot Prompt Builder: sims/mascot-prompt-builder/index.md
+      - Mask and Fill: sims/mask-and-inpaint/index.md
+      - Mouth Curve Workshop: sims/mouth-curve-workshop/index.md
+      - Name That Principle Poster: sims/animation-principles-poster/index.md
+      - Pick the Animation Level: sims/animation-level-picker/index.md
+      - Pixels or Shapes Zoom Lens: sims/raster-vector-zoom/index.md
+      - Pose Swap Storyboard: sims/pose-swap-storyboard/index.md
+      - Reference Clip Frame Picker: sims/reference-frame-picker/index.md
+      - Registration Table: sims/pose-registration-table/index.md
+      - Rehearsal or Performance?: sims/build-or-run-sorter/index.md
+      - Seven Mistakes on One Page Poster: sims/multimedia-principles-poster/index.md
+      - Slate's Seven Poses Poster: sims/seven-poses-poster/index.md
+      - Spot the Drawing Errors: sims/ai-drawing-error-hunt/index.md
+      - The Director's Decision Desk: sims/animate-or-not-desk/index.md
+      - Wave Frame Sorter: sims/wave-frame-sorter/index.md
+      - What the Meta-Analyses Found: sims/mascot-evidence-chart/index.md
 
   - References: references.md
   - License: license.md

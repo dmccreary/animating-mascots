@@ -1,4 +1,5 @@
 // Effect Size Visualization MicroSim
+// CANVAS_HEIGHT: 594
 // Shows two overlapping normal distributions and how Cohen's d relates to their separation
 // MicroSim template version 2026.02
 

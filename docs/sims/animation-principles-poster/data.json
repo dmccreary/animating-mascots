@@ -1,0 +1,16 @@
+{
+  "title": "Name That Principle",
+  "question": "What is the animator doing here?",
+  "note": "Choosing a card plays it once. If your device asks for reduced motion, each card shows its start and its key moment side by side.",
+  "principles": ["Squash and stretch", "Anticipation", "Follow-through", "Overlapping action", "Motion arcs", "Secondary action", "Staging", "Exaggeration"],
+  "cards": [
+    { "n": 1, "name": "Landing", "move": "Bounce flattens and widens on landing.", "answer": "Squash and stretch", "why": "The shape changes while its amount stays the same." },
+    { "n": 2, "name": "Jump", "move": "Slate dips slightly before jumping.", "answer": "Anticipation", "why": "A small opposite move comes first." },
+    { "n": 3, "name": "Stop", "move": "Slate's hand carries past the arm's stop and returns.", "answer": "Follow-through", "why": "A trailing part keeps going, then settles." },
+    { "n": 4, "name": "Turn", "move": "Eyes, body, arm, and hand start one after another.", "answer": "Overlapping action", "why": "Parts move on different schedules." },
+    { "n": 5, "name": "Swing", "move": "Slate's hand travels a curve around the shoulder.", "answer": "Motion arcs", "why": "Turning at a joint makes a curved path." },
+    { "n": 6, "name": "Brows", "move": "The eyebrows lift while Slate points.", "answer": "Secondary action", "why": "A smaller movement supports the main one." },
+    { "n": 7, "name": "Point", "move": "Everything else holds still while Slate points clear of the body.", "answer": "Staging", "why": "The one idea is unmistakable." },
+    { "n": 8, "name": "Action!", "move": "Slate's mouth opens far wider than life on \"Action!\"", "answer": "Exaggeration", "why": "The movement is pushed so it reads." }
+  ]
+}

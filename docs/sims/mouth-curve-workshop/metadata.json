@@ -1,0 +1,59 @@
+{
+  "title": "Mouth Curve Workshop",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Drag the control points of two curves to build three mouth shapes for Slate.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 686,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Mouth Curve Workshop",
+    "learningObjectives": [
+      "The learner will construct three mouth shapes by placing the control points of two cubic curves to match a target outline."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "construct",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "SVG path, path commands M, C, and Z, Bezier curve, control point, handle"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 686
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "The curve never touches its control points. What do the points do, then?"
+    ],
+    "commonMisconceptions": [
+      "A curve passes through its control points.",
+      "Moving an end point and moving a control point do the same thing."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is all three targets passed."
+    ]
+  },
+  "chapter": "04-svg-graphics-for-characters"
+}

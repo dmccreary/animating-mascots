@@ -1,0 +1,60 @@
+{
+  "title": "Classroom Bandwidth Race",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Calculate how long a class sharing one connection waits for a file, and then race the downloads to check.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 633,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Classroom Bandwidth Race",
+    "learningObjectives": [
+      "The learner will calculate how long a class sharing one connection waits for a file, to within 5 percent of the model value."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "network bandwidth, Mbps, the difference between bits and bytes, shared connection"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 633
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why does a file that loads quickly at your desk load slowly for a whole class?"
+    ],
+    "commonMisconceptions": [
+      "10 Mbps means 10 megabytes per second.",
+      "Each student gets the full bandwidth.",
+      "A talking character must be heavier than still pictures."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 correct within two attempts each."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}

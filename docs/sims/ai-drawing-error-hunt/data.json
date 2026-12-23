@@ -1,0 +1,22 @@
+{
+  "title": "Spot the Drawing Errors",
+  "question": "Would you hire this Slate?",
+  "note": "These are staged examples. Each one is the simplified drawing with a deliberate change or with no change, and none came from an image generator.",
+  "rulesTitle": "The review list",
+  "rules": [
+    { "name": "Hinge side", "text": "The hinge is on the viewer's left." },
+    { "name": "Stick count", "text": "There is one clapper stick." },
+    { "name": "Writing on the board", "text": "The board carries no text." },
+    { "name": "Flat color", "text": "There are no shadows, shading, or gradients." },
+    { "name": "Background", "text": "The background is truly transparent." }
+  ],
+  "choices": ["Accept", "Hinge side", "Stick count", "Writing on the board", "Flat color", "Background"],
+  "candidates": [
+    { "draw": { "hingeRight": true }, "answer": "Hinge side", "why": "The hinge belongs on the viewer's left.", "fault": [154, 58, 18, 18] },
+    { "draw": { "sticks": 2 }, "answer": "Stick count", "why": "There is only one stick.", "fault": [100, 30, 76, 32] },
+    { "draw": { "words": "ACTION" }, "answer": "Writing on the board", "why": "The board carries no text.", "fault": [100, 81, 42, 13] },
+    { "draw": { "shadow": true }, "answer": "Flat color", "why": "No shading or shadows.", "fault": [100, 208, 92, 18] },
+    { "draw": {}, "answer": "Accept", "why": "Every rule is met." },
+    { "draw": {}, "checker": true, "answer": "Background", "why": "Real transparency would show the dark page.", "fault": [22, 28, 24, 24] }
+  ]
+}

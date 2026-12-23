@@ -1,0 +1,57 @@
+{
+  "title": "Spot the Drawing Errors",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster that shows six staged drawings of Slate. Accept each one, or name the rule on the review list that it breaks.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 711,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Spot the Drawing Errors",
+    "learningObjectives": [
+      "The learner will critique six candidate drawings of Slate against the written review list and reject or accept each with the broken rule."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "critique",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "reviewing AI output, the five-line review list, AI drawing errors"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 711
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A drawing looks charming but has two clapper sticks. Do you accept it? Why?"
+    ],
+    "commonMisconceptions": [
+      "A pleasing picture is a correct one.",
+      "A white-and-gray checkerboard means the background is transparent."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 correct on the first attempt."
+    ]
+  },
+  "chapter": "05-character-art-with-ai"
+}

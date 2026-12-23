@@ -1,0 +1,58 @@
+{
+  "title": "Name That Principle Poster",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of eight short movements. Play each one, and name the animation principle that it shows.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 763,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Name That Principle Poster",
+    "learningObjectives": [
+      "The learner will classify eight short mascot movements by the animation principle each one shows."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "squash and stretch, anticipation, follow-through, overlapping action, motion arcs, secondary action, staging, exaggeration"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 763
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "What is the difference between follow-through and overlapping action?"
+    ],
+    "commonMisconceptions": [
+      "Follow-through and overlapping action are unrelated.",
+      "Secondary action is any second thing that moves.",
+      "Anticipation means waiting."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8 correct on the first attempt."
+    ]
+  },
+  "chapter": "03-principles-of-animation"
+}

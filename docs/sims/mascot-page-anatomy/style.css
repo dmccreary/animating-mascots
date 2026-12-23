@@ -1,0 +1,20 @@
+.art { display: grid; grid-template-columns: minmax(250px, 5fr) 6fr; gap: 12px; }
+.page { position: relative; background: white; border: 2px solid #1A237E; border-radius: 8px; padding: 6px 12px 10px; text-align: center; }
+.page h2 { margin: 0 0 4px; font-size: 17px; }
+.page img { height: 158px; transform-origin: 50% 100%; }
+.page.waving img { transform: rotate(5deg); }
+.page figure { margin: 0; display: inline-block; padding: 4px 26px; position: relative; }
+.page figcaption { font-size: 15px; min-height: 20px; }
+.cues { margin-top: 8px; display: flex; gap: 6px; justify-content: center; font-size: 13px; flex-wrap: wrap; }
+.cues span { border: 1.5px dashed #9FA8DA; border-radius: 6px; padding: 2px 6px; }
+.pivot { position: absolute; left: 50%; bottom: 22px; width: 12px; height: 12px; margin-left: -8px; border-radius: 50%; border: 2px solid #1A237E; background: #FF9800; display: none; }
+.lean { position: absolute; right: -4px; top: 34px; font-size: 13px; font-weight: bold; color: #1A237E; display: none; }
+.hot { outline: 4px solid #FF9800; outline-offset: 2px; border-radius: 6px; background: #FFF6E6; }
+.pivot.hot { outline: none; background: #FF9800; border-radius: 50%; }
+.hot .pivot, .hot .lean, .pivot.hot, .lean.hot { display: block; }
+.doors { display: grid; gap: 8px; align-content: stretch; }
+.door { text-align: left; display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 6px 12px; }
+.door b { font-size: 17px; }
+.door code { font-size: 14px; }
+.door small { grid-column: 1 / -1; font-size: 14px; }
+@media (max-width: 600px) { .art { grid-template-columns: 1fr; } }

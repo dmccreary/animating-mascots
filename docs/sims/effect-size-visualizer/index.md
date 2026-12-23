@@ -6,7 +6,7 @@ status: built
 
 # Effect Size Visualizer
 
-<iframe src="main.html" width="100%" height="522px" scrolling="no" title="Interactive chart of two score distributions separated by an adjustable effect size"></iframe>
+<iframe src="main.html" width="100%" height="598px" scrolling="no" title="Interactive chart of two score distributions separated by an adjustable effect size"></iframe>
 
 [Run the Effect Size Visualizer Fullscreen](main.html){ .md-button .md-button--primary }
 

@@ -1,0 +1,59 @@
+{
+  "title": "Mask and Fill",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Predict what happens to a flat picture when you keep, delete, or fill the pixels under a mask.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 792,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Mask and Fill",
+    "learningObjectives": [
+      "The learner will explain what a segmentation mask selects and why removing a part leaves a hole, by predicting the result of three mask operations."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "segmentation mask, positive and negative points, inpainting"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 792
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You cut an arm out of a flat picture so that you can move it. What else must you do before you can animate it?"
+    ],
+    "commonMisconceptions": [
+      "A cut-out part reveals what was behind it.",
+      "A mask changes the original picture's colors."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 3 on the first attempt for both."
+    ]
+  },
+  "chapter": "05-character-art-with-ai"
+}

@@ -83,12 +83,16 @@ Notice that the third version almost designs the lesson for you. Once you know t
 
 #### Diagram: Goal Repair Shop
 
+<iframe src="../../sims/goal-repair-shop/main.html" width="100%" height="591px" scrolling="no" title="Interactive MicroSim: Goal Repair Shop"></iframe>
+
+[Run Goal Repair Shop Fullscreen](../../sims/goal-repair-shop/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Goal Repair Shop</summary>
 Type: microsim
 **sim-id:** goal-repair-shop<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 
@@ -162,12 +166,16 @@ The idea is exactly as hard in both versions. Only the extraneous load changed.
 
 #### Diagram: Desk Space Sorter
 
+<iframe src="../../sims/desk-space-sorter/main.html" width="100%" height="552px" scrolling="no" title="Interactive MicroSim: Desk Space Sorter"></iframe>
+
+[Run Desk Space Sorter Fullscreen](../../sims/desk-space-sorter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Desk Space Sorter</summary>
 Type: microsim
 **sim-id:** desk-space-sorter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/intelligent-textbooks/tree/main/docs/sims/cognitive-load<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
@@ -274,12 +282,16 @@ The second draft is two clips of about four seconds each. It is smaller to downl
 
 #### Diagram: Seven Mistakes on One Page Poster
 
+<iframe src="../../sims/multimedia-principles-poster/main.html" width="100%" height="761px" scrolling="no" title="Interactive poster: Seven Mistakes on One Page Poster"></iframe>
+
+[View Poster Fullscreen](../../sims/multimedia-principles-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Seven Mistakes on One Page Poster</summary>
 Type: infographic
 **sim-id:** multimedia-principles-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/infographics/tree/main/docs/sims/mayers-principles-comparison<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** attribute<br/>
@@ -379,7 +391,7 @@ By a common rule of thumb, about 0.2 is called small, 0.5 medium, and 0.8 large.
 
 #### Diagram: Effect Size Visualizer
 
-<iframe src="../../sims/effect-size-visualizer/main.html" width="100%" height="522px" scrolling="no" title="Interactive chart of two score distributions separated by an adjustable effect size"></iframe>
+<iframe src="../../sims/effect-size-visualizer/main.html" width="100%" height="598px" scrolling="no" title="Interactive chart of two score distributions separated by an adjustable effect size"></iframe>
 
 [Run the Effect Size Visualizer Fullscreen](../../sims/effect-size-visualizer/main.html){ .md-button }
 
@@ -414,12 +426,16 @@ Here are the findings this book relies on. Negative numbers mean the addition lo
 
 #### Diagram: What the Meta-Analyses Found
 
+<iframe src="../../sims/mascot-evidence-chart/main.html" width="100%" height="710px" scrolling="no" title="Interactive chart: What the Meta-Analyses Found"></iframe>
+
+[View the What the Meta-Analyses Found Chart Fullscreen](../../sims/mascot-evidence-chart/main.html){ .md-button }
+
 <details markdown="1">
 <summary>What the Meta-Analyses Found</summary>
 Type: chart
 **sim-id:** mascot-evidence-chart<br/>
 **Library:** Chart.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
 
@@ -551,12 +567,16 @@ After any "yes" to a clip, check four things: it fits the audience, the text is 
 
 #### Diagram: The Director's Decision Desk
 
+<iframe src="../../sims/animate-or-not-desk/main.html" width="100%" height="696px" scrolling="no" title="Interactive MicroSim: The Director's Decision Desk"></iframe>
+
+[Run The Director's Decision Desk Fullscreen](../../sims/animate-or-not-desk/main.html){ .md-button }
+
 <details markdown="1">
 <summary>The Director's Decision Desk</summary>
 Type: microsim
 **sim-id:** animate-or-not-desk<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** justify<br/>
 

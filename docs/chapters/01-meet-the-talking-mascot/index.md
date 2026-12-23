@@ -240,12 +240,16 @@ This interactive poster lets you study the poses and then tests whether you can 
 
 #### Diagram: Slate's Seven Poses Poster
 
+<iframe src="../../sims/seven-poses-poster/main.html" width="100%" height="468px" scrolling="no" title="Interactive poster: Slate's Seven Poses Poster"></iframe>
+
+[View Poster Fullscreen](../../sims/seven-poses-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Slate's Seven Poses Poster</summary>
 Type: infographic
 **sim-id:** seven-poses-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
 **Learning Objective:** The learner will classify eight teaching moments by the mascot pose that fits the purpose of each one.
@@ -351,12 +355,16 @@ The next MicroSim lets you mistreat Slate in ten different ways, and asks you to
 
 #### Diagram: Is It Still Slate?
 
+<iframe src="../../sims/is-it-still-slate/main.html" width="100%" height="696px" scrolling="no" title="Interactive MicroSim: Is It Still Slate?"></iframe>
+
+[Run Is It Still Slate Fullscreen](../../sims/is-it-still-slate/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Is It Still Slate?</summary>
 Type: microsim
 **sim-id:** is-it-still-slate<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** distinguish<br/>
 **Learning Objective:** The learner will distinguish changes that break Slate's identity from changes that Slate needs in order to act, for ten proposed changes.
@@ -468,12 +476,16 @@ Try putting Slate's frames in order yourself, and then see what the timing does 
 
 #### Diagram: Wave Frame Sorter
 
+<iframe src="../../sims/wave-frame-sorter/main.html" width="100%" height="744px" scrolling="no" title="Interactive MicroSim: Wave Frame Sorter"></iframe>
+
+[Run Wave Frame Sorter Fullscreen](../../sims/wave-frame-sorter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Wave Frame Sorter</summary>
 Type: microsim
 **sim-id:** wave-frame-sorter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/search-microsims/tree/main/docs/sims/animation-control-panel<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** organize<br/>
@@ -604,12 +616,16 @@ Use this MicroSim to run the race yourself. Predict each result before you press
 
 #### Diagram: Classroom Bandwidth Race
 
+<iframe src="../../sims/classroom-bandwidth-race/main.html" width="100%" height="637px" scrolling="no" title="Interactive MicroSim: Classroom Bandwidth Race"></iframe>
+
+[Run Classroom Bandwidth Race Fullscreen](../../sims/classroom-bandwidth-race/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Classroom Bandwidth Race</summary>
 Type: microsim
 **sim-id:** classroom-bandwidth-race<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/information-systems/tree/main/docs/sims/bandwidth-latency-throughput<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -914,12 +930,16 @@ before you take the quiz.
 
 #### Diagram: Anatomy of a Mascot Page Poster
 
+<iframe src="../../sims/mascot-page-anatomy/main.html" width="100%" height="670px" scrolling="no" title="Interactive poster: Anatomy of a Mascot Page Poster"></iframe>
+
+[View Poster Fullscreen](../../sims/mascot-page-anatomy/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Anatomy of a Mascot Page Poster</summary>
 Type: infographic
 **sim-id:** mascot-page-anatomy<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/search-microsims/tree/main/docs/sims/html-architecture<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
@@ -1015,12 +1035,16 @@ page. Work out the order of a single click in this MicroSim.
 
 #### Diagram: Click to Wave Tracer
 
+<iframe src="../../sims/click-to-wave-tracer/main.html" width="100%" height="938px" scrolling="no" title="Interactive MicroSim: Click to Wave Tracer"></iframe>
+
+[Run Click to Wave Tracer Fullscreen](../../sims/click-to-wave-tracer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Click to Wave Tracer</summary>
 Type: microsim
 **sim-id:** click-to-wave-tracer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
 **Learning Objective:** The learner will infer the order of the seven things that happen between the reader's first click and Slate's wave, given the code in this chapter.
@@ -1240,12 +1264,16 @@ Try sorting these jobs yourself.
 
 #### Diagram: Rehearsal or Performance?
 
+<iframe src="../../sims/build-or-run-sorter/main.html" width="100%" height="567px" scrolling="no" title="Interactive MicroSim: Rehearsal or Performance?"></iframe>
+
+[Run Rehearsal or Performance Fullscreen](../../sims/build-or-run-sorter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Rehearsal or Performance?</summary>
 Type: microsim
 **sim-id:** build-or-run-sorter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
 **Learning Objective:** The learner will classify ten jobs in a talking-mascot project as build time or run time.

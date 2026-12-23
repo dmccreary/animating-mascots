@@ -1,0 +1,19 @@
+{
+  "title": "What the Meta-Analyses Found",
+  "question": "Which of these do you think is biggest?",
+  "note": "g and d are both standardized effect sizes. Values and study descriptions come from this book's course description.",
+  "findings": [
+    { "label": ["On-screen", "agents"], "name": "On-screen agents", "source": "Castro-Alonso and others, 2021", "stat": "g", "value": 0.20, "text": "A small average benefit. Little sign that voice or motion changed the result." },
+    { "label": ["Animation", "vs. stills"], "name": "Animation vs. still pictures", "source": "Berney and Bétrancourt, 2016", "stat": "g", "value": 0.23, "text": "These studies tested animated explanations, not talking characters." },
+    { "label": ["Gesturing", "agents"], "name": "Gesturing agents", "source": "Davis, 2018, near transfer", "stat": "g", "value": 0.39, "text": "Gestures helped readers solve problems much like the taught ones." },
+    { "label": ["Irrelevant", "details"], "name": "Irrelevant details", "source": "Sundararajan and Adesope, 2020", "stat": "g", "value": -0.33, "text": "Extras that serve no goal lowered learning." },
+    { "label": ["Read-aloud", "tools"], "name": "Read-aloud tools", "source": "Wood and others, 2018, students with reading difficulties", "stat": "d", "value": 0.35, "text": "Applies to students who struggle to read." }
+  ],
+  "claims": [
+    { "text": "\"Adding a talking mascot will greatly improve learning.\"", "answer": "Contradicted", "bar": 0, "why": "The average agent benefit is small." },
+    { "text": "\"Research shows that animated characters beat still ones because animation scored 0.23.\"", "answer": "Goes too far", "bar": 1, "why": "That result is about animated explanations, not characters." },
+    { "text": "\"A mascot that points at the part being discussed is worth trying.\"", "answer": "Supported", "bar": 2, "why": "Gesturing agents improved near transfer." },
+    { "text": "\"Idle bouncing beside a diagram is harmless.\"", "answer": "Contradicted", "bar": 3, "why": "Irrelevant interesting details lowered learning on average." },
+    { "text": "\"Read-aloud should play for every reader.\"", "answer": "Goes too far", "bar": 4, "why": "The finding is about students with reading difficulties." }
+  ]
+}

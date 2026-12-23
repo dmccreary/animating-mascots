@@ -1,0 +1,60 @@
+{
+  "title": "The Director's Decision Desk",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Choose a still mascot, a voice, or a talking clip for six page situations, and give the deciding reason.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 692,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The Director's Decision Desk",
+    "learningObjectives": [
+      "The learner will justify a choice of still mascot, voice only, or talking clip for six page situations by selecting the deciding reason."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "justify",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "learning goal, cognitive load, redundancy, novelty effect, classroom noise, voice-only narration, audience fit, the when to animate decision"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 692
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Describe a page where a still picture is a better choice than a talking clip, and say why."
+    ],
+    "commonMisconceptions": [
+      "Animation is the default and a still is a fallback.",
+      "A clip that reads the text is helpful.",
+      "One strong reason for a clip outweighs a busy reader."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of 6 correct on the first attempt."
+    ]
+  },
+  "chapter": "02-learning-research"
+}

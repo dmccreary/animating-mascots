@@ -92,12 +92,16 @@ Before reading on, try enlarging the same picture stored both ways.
 
 #### Diagram: Pixels or Shapes Zoom Lens
 
+<iframe src="../../sims/raster-vector-zoom/main.html" width="100%" height="657px" scrolling="no" title="Interactive MicroSim: Pixels or Shapes Zoom Lens"></iframe>
+
+[Run Pixels or Shapes Zoom Lens Fullscreen](../../sims/raster-vector-zoom/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Pixels or Shapes Zoom Lens</summary>
 Type: microsim
 **sim-id:** raster-vector-zoom<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/infographics/tree/main/docs/sims/canvas-vs-svg<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** predict<br/>
@@ -186,12 +190,16 @@ Display it 400 pixels wide and 440 tall and every unit becomes 2 pixels, so the 
 
 #### Diagram: Coordinate and ViewBox Explorer
 
+<iframe src="../../sims/svg-viewbox-explorer/main.html" width="100%" height="718px" scrolling="no" title="Interactive MicroSim: Coordinate and ViewBox Explorer"></iframe>
+
+[Run Coordinate and ViewBox Explorer Fullscreen](../../sims/svg-viewbox-explorer/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Coordinate and ViewBox Explorer</summary>
 Type: microsim
 **sim-id:** svg-viewbox-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/infographics/tree/main/docs/sims/coordinate-explorer<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -331,12 +339,16 @@ The pulling points are called **control points**, and the line from an end of th
 
 #### Diagram: Mouth Curve Workshop
 
+<iframe src="../../sims/mouth-curve-workshop/main.html" width="100%" height="690px" scrolling="no" title="Interactive MicroSim: Mouth Curve Workshop"></iframe>
+
+[Run Mouth Curve Workshop Fullscreen](../../sims/mouth-curve-workshop/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Mouth Curve Workshop</summary>
 Type: microsim
 **sim-id:** mouth-curve-workshop<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** construct<br/>
 
@@ -475,12 +487,16 @@ Optimizers are a common cause of a failed check, because some remove or shorten 
 
 #### Diagram: Layer Stack Puzzle
 
+<iframe src="../../sims/svg-layer-stack/main.html" width="100%" height="742px" scrolling="no" title="Interactive MicroSim: Layer Stack Puzzle"></iframe>
+
+[Run Layer Stack Puzzle Fullscreen](../../sims/svg-layer-stack/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Layer Stack Puzzle</summary>
 Type: microsim
 **sim-id:** svg-layer-stack<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** organize<br/>
 
@@ -575,12 +591,16 @@ The first two lines give pivots in the drawing's units, at the shoulder and the 
 
 #### Diagram: Find the Pivot
 
+<iframe src="../../sims/svg-pivot-finder/main.html" width="100%" height="687px" scrolling="no" title="Interactive MicroSim: Find the Pivot"></iframe>
+
+[Run Find the Pivot Fullscreen](../../sims/svg-pivot-finder/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Find the Pivot</summary>
 Type: microsim
 **sim-id:** svg-pivot-finder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/geometry-course/tree/main/docs/sims/rotation-explorer<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** diagnose<br/>
@@ -753,12 +773,16 @@ One warning about the path to level 3: tracing seven poses one at a time does no
 
 #### Diagram: Pick the Animation Level
 
+<iframe src="../../sims/animation-level-picker/main.html" width="100%" height="679px" scrolling="no" title="Interactive MicroSim: Pick the Animation Level"></iframe>
+
+[Run Pick the Animation Level Fullscreen](../../sims/animation-level-picker/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Pick the Animation Level</summary>
 Type: microsim
 **sim-id:** animation-level-picker<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** select<br/>
 **Learning Objective:** The learner will select pose swap, hybrid, or full vector animation for six characters and give the deciding reason.

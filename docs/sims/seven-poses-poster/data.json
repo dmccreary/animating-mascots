@@ -1,0 +1,23 @@
+{
+  "title": "Slate's Seven Poses",
+  "question": "Which Slate would you call for?",
+  "poses": [
+    { "name": "Neutral", "image": "neutral.png", "alt": "Slate standing with a small smile", "job": "General notes; the master drawing for animation", "line": "I was in the neighborhood." },
+    { "name": "Welcome", "image": "welcome.png", "alt": "Slate waving with an open smile", "job": "Opens a chapter and says why it matters", "line": "Today, we make a drawing talk." },
+    { "name": "Thinking", "image": "thinking.png", "alt": "Slate looking up with one hand under their chin", "job": "Marks an idea worth a pause", "line": "Why does late sound feel so wrong?" },
+    { "name": "Tip", "image": "tip.png", "alt": "Slate pointing up at a star", "job": "Gives a practical shortcut", "line": "Check the mouth with a mirror." },
+    { "name": "Warning", "image": "warning.png", "alt": "Slate holding up both hands", "job": "Names a common mistake and its fix", "line": "Lips closed on M. Yes, every time." },
+    { "name": "Encouraging", "image": "encouraging.png", "alt": "Slate giving a thumbs up", "job": "Supports the reader through a hard part", "line": "Take two! That's how it gets good." },
+    { "name": "Celebration", "image": "celebration.png", "alt": "Slate cheering with both arms up", "job": "Marks a real achievement", "line": "You did it. I'll get the broom." }
+  ],
+  "moments": [
+    { "text": "The first page of a chapter says what the reader will be able to build.", "answer": "Welcome", "why": "It opens the chapter and gives a reason to care." },
+    { "text": "\"Rename the layers before you animate. It will save you an hour.\"", "answer": "Tip", "why": "It is a shortcut the reader can use right away." },
+    { "text": "\"If you flip the character, the hinge ends up on the wrong side. Rotate it instead.\"", "answer": "Warning", "why": "It names a mistake and gives the fix." },
+    { "text": "\"What do your eyes do just before you turn your head?\"", "answer": "Thinking", "why": "It asks the reader to pause and notice an idea." },
+    { "text": "\"Curves confuse almost everybody the first time. Try one curve before you try ten.\"", "answer": "Encouraging", "why": "It admits the work is hard and offers a next step." },
+    { "text": "\"You synced a whole sentence, from the first sound to the last.\"", "answer": "Celebration", "why": "It names a specific thing the reader achieved." },
+    { "text": "\"The clapperboard is also called a slate, which is how our mascot got a name.\"", "answer": "Neutral", "why": "It is a side note with no warning, tip, or achievement." },
+    { "text": "\"Great to see you! In this chapter, your mascot gets a voice.\"", "answer": "Welcome", "why": "It is cheerful, but it opens a chapter. Nothing has been achieved yet." }
+  ]
+}

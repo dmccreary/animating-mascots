@@ -1,0 +1,60 @@
+{
+  "title": "Easing Curve Race",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Watch four arms move with four easing curves, and match each movement to its graph.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 655,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Easing Curve Race",
+    "learningObjectives": [
+      "The learner will compare four easing curves by matching each curve's graph to the movement it produces."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "compare",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "easing, ease-in, ease-out, ease-in-out, easing curve, slope"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 655
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "How can you tell from its graph alone that a movement starts slowly?"
+    ],
+    "commonMisconceptions": [
+      "An eased movement takes longer than a linear one.",
+      "A steep part of the curve means the arm is high.",
+      "Ease-in and ease-out look the same."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is all four matches and at least 2 of 3 questions correct on the first attempt."
+    ]
+  },
+  "chapter": "03-principles-of-animation"
+}

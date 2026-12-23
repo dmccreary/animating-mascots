@@ -1,0 +1,60 @@
+{
+  "title": "Goal Repair Shop",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Judge eight learning goals: is each one ready to use, or is it missing an action, content, or a standard?",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 587,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Goal Repair Shop",
+    "learningObjectives": [
+      "The learner will judge whether each of eight learning goals is ready to use or is missing an action, content, or a standard."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "learning goal and its three parts"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 587
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Rewrite this goal so that it is ready to use: \"Understand easing.\""
+    ],
+    "commonMisconceptions": [
+      "\"Understand\" and \"appreciate\" are observable actions.",
+      "A longer goal is a better goal.",
+      "A goal that names a topic has named its content well enough."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 7 of 8 correct on the first attempt."
+    ]
+  },
+  "chapter": "02-learning-research"
+}

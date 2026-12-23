@@ -1,0 +1,8 @@
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.card { min-width: 0; padding: 4px; display: flex; flex-direction: column; align-items: center; background: white; font-size: 14px; font-weight: bold; }
+.card .stage { display: flex; width: 100%; justify-content: center; }
+.card svg { height: 124px; flex: 1 1 0; min-width: 0; overflow: hidden; }
+.card[aria-pressed=true] { background: #FFF6E6; border: 3px solid #FF9800; padding: 3px; }
+.card.got { background: #E9F6EB; border-color: #1B7A33; }
+.card.lost { background: #FDEEEC; border-color: #B3261E; }
+@media (max-width: 600px) { .cards { gap: 4px; } .card { font-size: 12px; padding: 2px; overflow-wrap: anywhere; } .card svg { height: 84px; } }

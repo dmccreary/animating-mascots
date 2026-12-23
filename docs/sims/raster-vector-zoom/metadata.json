@@ -1,0 +1,59 @@
+{
+  "title": "Pixels or Shapes Zoom Lens",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Zoom in on a pixel copy and a shape copy of the same eye, and predict which one stays sharp.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 653,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Pixels or Shapes Zoom Lens",
+    "learningObjectives": [
+      "The learner will predict how a raster and a vector picture of the same eye look when enlarged."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "predict",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "raster image, pixel, vector image"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 653
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A logo must appear on a phone and on a poster. Which kind of picture would you use, and why?"
+    ],
+    "commonMisconceptions": [
+      "Enlarging any picture adds detail.",
+      "Vector pictures are stored as very large grids of pixels."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 correct on the first attempt."
+    ]
+  },
+  "chapter": "04-svg-graphics-for-characters"
+}

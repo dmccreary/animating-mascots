@@ -180,12 +180,16 @@ Worked example: you have an approved neutral Slate and want the warning pose. At
 
 #### Diagram: Mascot Prompt Builder
 
+<iframe src="../../sims/mascot-prompt-builder/main.html" width="100%" height="803px" scrolling="no" title="Interactive MicroSim: Mascot Prompt Builder"></iframe>
+
+[Run Mascot Prompt Builder Fullscreen](../../sims/mascot-prompt-builder/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Mascot Prompt Builder</summary>
 Type: microsim
 **sim-id:** mascot-prompt-builder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/infographics/tree/main/docs/sims/ai-image-prompt-builder<br/>
 **Bloom Level:** Create<br/>
 **Bloom Verb:** construct<br/>
@@ -349,12 +353,16 @@ Some errors are worth fixing by regenerating and others by hand. Regenerate when
 
 #### Diagram: Spot the Drawing Errors
 
+<iframe src="../../sims/ai-drawing-error-hunt/main.html" width="100%" height="715px" scrolling="no" title="Interactive poster: Spot the Drawing Errors"></iframe>
+
+[View Poster Fullscreen](../../sims/ai-drawing-error-hunt/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Spot the Drawing Errors</summary>
 Type: infographic
 **sim-id:** ai-drawing-error-hunt<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** critique<br/>
 
@@ -448,12 +456,16 @@ With \( a = 0.5 \) and a background of 255, red is \( (141 - 127.5) / 0.5 = 27 \
 
 #### Diagram: Halo Hunter
 
+<iframe src="../../sims/edge-halo-hunter/main.html" width="100%" height="653px" scrolling="no" title="Interactive MicroSim: Halo Hunter"></iframe>
+
+[Run Halo Hunter Fullscreen](../../sims/edge-halo-hunter/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Halo Hunter</summary>
 Type: microsim
 **sim-id:** edge-halo-hunter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 
@@ -539,12 +551,16 @@ The number 8 is the cut-off for faint pixels, 1300 is the canvas size, and 1260 
 
 #### Diagram: Registration Table
 
+<iframe src="../../sims/pose-registration-table/main.html" width="100%" height="678px" scrolling="no" title="Interactive MicroSim: Registration Table"></iframe>
+
+[Run Registration Table Fullscreen](../../sims/pose-registration-table/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Registration Table</summary>
 Type: microsim
 **sim-id:** pose-registration-table<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** execute<br/>
 
@@ -627,12 +643,16 @@ Worked example: mask the hole with a margin of a few pixels, prompt "continue th
 
 #### Diagram: Mask and Fill
 
+<iframe src="../../sims/mask-and-inpaint/main.html" width="100%" height="796px" scrolling="no" title="Interactive MicroSim: Mask and Fill"></iframe>
+
+[Run Mask and Fill Fullscreen](../../sims/mask-and-inpaint/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Mask and Fill</summary>
 Type: microsim
 **sim-id:** mask-and-inpaint<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 
@@ -790,12 +810,16 @@ Worked example: the word *clap* is heard at about 2.5 seconds (an illustrative t
 
 #### Diagram: Reference Clip Frame Picker
 
+<iframe src="../../sims/reference-frame-picker/main.html" width="100%" height="557px" scrolling="no" title="Interactive MicroSim: Reference Clip Frame Picker"></iframe>
+
+[Run Reference Clip Frame Picker Fullscreen](../../sims/reference-frame-picker/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Reference Clip Frame Picker</summary>
 Type: microsim
 **sim-id:** reference-frame-picker<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** select<br/>
 

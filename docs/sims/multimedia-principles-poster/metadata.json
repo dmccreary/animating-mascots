@@ -1,0 +1,58 @@
+{
+  "title": "Seven Mistakes on One Page Poster",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "An interactive poster of a lesson page with seven design mistakes. Name the multimedia principle that each one breaks, and watch the page get repaired.",
+  "date": "2026-12-23",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 757,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Seven Mistakes on One Page Poster",
+    "learningObjectives": [
+      "The learner will attribute each of seven design flaws on a sample lesson page to the multimedia principle it breaks."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "attribute",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "modality, redundancy, personalization, coherence, signaling, segmenting, and embodiment principles"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML, CSS, and SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 757
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why can on-screen text that repeats the narration word for word make learning harder?"
+    ],
+    "commonMisconceptions": [
+      "Adding more media always helps.",
+      "Redundancy and coherence are the same principle.",
+      "Any on-screen character satisfies the embodiment principle."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 6 of 7 correct on the first attempt."
+    ]
+  },
+  "chapter": "02-learning-research"
+}

@@ -1,0 +1,30 @@
+/* Shared look for the interactive posters. Matches the p5.js sims, which carry their own copy. */
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1c1c28; font-size: 16px; line-height: 1.35; }
+main { box-sizing: border-box; border: 1px solid silver; background: aliceblue; }
+.head { padding: 8px 14px 6px; }
+.head h1 { margin: 0; font-size: 22px; color: #1A237E; }
+.head p { margin: 2px 0 0; font-size: 17px; }
+.art { padding: 4px 14px 12px; }
+.panel { background: white; border-top: 1px solid silver; padding: 10px 14px 12px; }
+.eyebrow { color: #4a4f6a; font-size: 14px; font-weight: bold; }
+.prompt { margin: 0 0 8px; font-size: 17px; outline: none; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choices:not(:empty) { margin-bottom: 8px; }
+button { font: inherit; min-height: 38px; padding: 5px 14px; border-radius: 8px; border: 2px solid #3F51B5;
+  background: white; color: #1A237E; cursor: pointer; }
+button:hover:not(:disabled) { background: #E8EAF6; }
+button.primary { background: #3F51B5; color: white; font-weight: bold; }
+button.primary:hover:not(:disabled) { background: #1A237E; }
+button:disabled { cursor: default; color: #555b73; border-color: #b8bdd3; }
+button.right, button.right:disabled { background: #E3F4E5; border-color: #1B7A33; color: #0f4d1f; font-weight: bold; }
+button.wrong, button.wrong:disabled { background: #FDE7E4; border-color: #B3261E; color: #7a1712; font-weight: bold; }
+button[aria-pressed=true] { background: #FFE0B2; border-color: #1A237E; color: #1A237E; font-weight: bold; }
+:focus-visible { outline: 3px solid #FF9800; outline-offset: 2px; }
+.say:not(:empty) { margin-bottom: 8px; padding: 7px 12px; border-left: 6px solid #3F51B5; background: #EEF0FA; }
+.say.good:not(:empty) { border-color: #1B7A33; background: #E9F6EB; }
+.say.bad:not(:empty) { border-color: #B3261E; background: #FDEEEC; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.score { margin-right: auto; font-weight: bold; color: #1A237E; }
+.note { margin-top: 6px; font-size: 14px; color: #4a4f6a; }
+.note:empty { display: none; }
+code { background: #EEF0FA; padding: 0 3px; border-radius: 3px; }

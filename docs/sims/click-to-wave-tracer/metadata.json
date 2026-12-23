@@ -1,0 +1,60 @@
+{
+  "title": "Click to Wave Tracer",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Trace the seven things that happen between a reader's click and Slate's wave, with the code in view.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 934,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Click to Wave Tracer",
+    "learningObjectives": [
+      "The learner will infer the order of the seven things that happen between the reader's first click and Slate's wave, given the code in this chapter."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "infer",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "DOM, DOM event, listener, class, the function showPose"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 934
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why does the page look unchanged while the values in memory are changing?"
+    ],
+    "commonMisconceptions": [
+      "The page is redrawn after every line of code.",
+      "The listener runs once when the page loads.",
+      "The class changes because the picture changed."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 5 of the first 6 choices correct on the first attempt."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}

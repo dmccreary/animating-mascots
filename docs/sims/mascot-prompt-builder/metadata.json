@@ -1,0 +1,60 @@
+{
+  "title": "Mascot Prompt Builder",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Build an image prompt for Slate from seven choices, and then check it for parts that can be misread.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 799,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Mascot Prompt Builder",
+    "learningObjectives": [
+      "The learner will construct a pose prompt that contains all six parts and avoids four known ambiguities."
+    ],
+    "bloomsTaxonomy": "Create",
+    "bloomVerb": "construct",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "prompt, the six parts of an image prompt, text-to-image and image-to-image generation, reference image"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 799
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why is \"waving with its left hand\" a risky phrase for a character who faces you?"
+    ],
+    "commonMisconceptions": [
+      "Shorter prompts give the model helpful freedom.",
+      "\"Left\" is clear for a facing character.",
+      "Attaching the previous result keeps a character consistent."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a passing prompt."
+    ]
+  },
+  "chapter": "05-character-art-with-ai"
+}

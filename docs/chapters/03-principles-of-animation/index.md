@@ -119,12 +119,16 @@ Screens do not all refresh at the same rate, and a busy computer may skip frames
 
 #### Diagram: Frame Rate and Jump Size Lab
 
+<iframe src="../../sims/frame-rate-jump-lab/main.html" width="100%" height="631px" scrolling="no" title="Interactive MicroSim: Frame Rate and Jump Size Lab"></iframe>
+
+[Run Frame Rate and Jump Size Lab Fullscreen](../../sims/frame-rate-jump-lab/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Frame Rate and Jump Size Lab</summary>
 Type: microsim
 **sim-id:** frame-rate-jump-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 
@@ -232,12 +236,16 @@ Computing in-betweens has one limit that shapes the whole book. It needs two val
 
 #### Diagram: Keyframe Blocking Table
 
+<iframe src="../../sims/keyframe-blocking-table/main.html" width="100%" height="567px" scrolling="no" title="Interactive MicroSim: Keyframe Blocking Table"></iframe>
+
+[Run Keyframe Blocking Table Fullscreen](../../sims/keyframe-blocking-table/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Keyframe Blocking Table</summary>
 Type: microsim
 **sim-id:** keyframe-blocking-table<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 
@@ -394,12 +402,16 @@ The line above moves the arm over 0.4 seconds. The second number, 1.56, is great
 
 #### Diagram: Easing Curve Race
 
+<iframe src="../../sims/easing-curve-race/main.html" width="100%" height="659px" scrolling="no" title="Interactive MicroSim: Easing Curve Race"></iframe>
+
+[Run Easing Curve Race Fullscreen](../../sims/easing-curve-race/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Easing Curve Race</summary>
 Type: microsim
 **sim-id:** easing-curve-race<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/calculus/tree/main/docs/sims/speed-change-analyzer<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
@@ -510,12 +522,16 @@ Worked example: compare two versions of "look at the hinge." In the first, Slate
 
 #### Diagram: Name That Principle Poster
 
+<iframe src="../../sims/animation-principles-poster/main.html" width="100%" height="767px" scrolling="no" title="Interactive poster: Name That Principle Poster"></iframe>
+
+[View Poster Fullscreen](../../sims/animation-principles-poster/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Name That Principle Poster</summary>
 Type: infographic
 **sim-id:** animation-principles-poster<br/>
 **Library:** html<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
 
@@ -610,12 +626,16 @@ Worked example: a 1 percent breath on a character drawn 200 pixels tall is a cha
 
 #### Diagram: Idle Motion Tuning Bench
 
+<iframe src="../../sims/idle-motion-bench/main.html" width="100%" height="660px" scrolling="no" title="Interactive MicroSim: Idle Motion Tuning Bench"></iframe>
+
+[Run Idle Motion Tuning Bench Fullscreen](../../sims/idle-motion-bench/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Idle Motion Tuning Bench</summary>
 Type: microsim
 **sim-id:** idle-motion-bench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
 
@@ -710,12 +730,16 @@ The list above says when each pose begins, in seconds. The function `poseAt` kee
 
 #### Diagram: Pose Swap Storyboard
 
+<iframe src="../../sims/pose-swap-storyboard/main.html" width="100%" height="770px" scrolling="no" title="Interactive MicroSim: Pose Swap Storyboard"></iframe>
+
+[Run Pose Swap Storyboard Fullscreen](../../sims/pose-swap-storyboard/main.html){ .md-button }
+
 <details markdown="1">
 <summary>Pose Swap Storyboard</summary>
 Type: microsim
 **sim-id:** pose-swap-storyboard<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Create<br/>
 **Bloom Verb:** design<br/>
 
@@ -737,7 +761,7 @@ Checks:
 
 | # | Check | Message when failed |
 |---|---|---|
-| 1 | Every pose is held at least 1.0 s | "That pose flashed past. Hold it longer." |
+| 1 | Every pose the learner adds is held at least 1.0 s | "That pose flashed past. Hold it longer." |
 | 2 | A welcome pose starts within 0.2 s of 0.5 s | "Say hello when you say hello." |
 | 3 | A tip pose starts within 0.2 s of 2.0 s | "The shortcut needs its gesture." |
 | 4 | A celebration pose starts within 0.2 s of 4.2 s | "The reader did it. Celebrate on the word." |
@@ -746,7 +770,7 @@ Cue times: min 0.0, max 5.0, step 0.1 seconds. The sequence starts with neutral 
 
 **Provenance:** The line was written for this sim. Pose jobs come from Chapter 1.
 
-**Rules:** A pose lasts from its cue to the next cue or to 6.0 s. Tolerances are inclusive. The preview runs once on request and shows the words as captions. No sound is used.
+**Rules:** A pose lasts from its cue to the next cue or to 6.0 s. The opening neutral is not checked for length, because the first line starts at 0.5 s. Tolerances are inclusive. The preview runs once on request and shows the words as captions. No sound is used.
 
 **Learner Activity:**
 

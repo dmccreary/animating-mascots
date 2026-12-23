@@ -1,0 +1,59 @@
+{
+  "title": "What the Meta-Analyses Found",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Read a chart of effect sizes from published research, and judge five claims about talking mascots against it.",
+  "date": "2026-12-23",
+  "type": "Interactive Chart",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 706,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "What the Meta-Analyses Found",
+    "learningObjectives": [
+      "The learner will assess how strongly each of five research findings supports a proposed claim about talking mascots."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "effect size, meta-analysis, retention, transfer, near transfer, seductive details"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Chart.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 706
+    },
+    "responsive": true,
+    "dependencies": [
+      "chart.js@4.4.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "A vendor says that a mascot \"doubles learning.\" Which finding on the chart would you show them, and what would you say?"
+    ],
+    "commonMisconceptions": [
+      "A positive effect for animated explanations is evidence for talking cartoon characters.",
+      "A small average effect means every reader gains a little."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 5 correct on the first attempt."
+    ]
+  },
+  "chapter": "02-learning-research"
+}

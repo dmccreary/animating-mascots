@@ -1,0 +1,59 @@
+{
+  "title": "Pose Swap Storyboard",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Plan a pose swap sequence for a six-second spoken line, preview it, and meet four checks.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 766,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Pose Swap Storyboard",
+    "learningObjectives": [
+      "The learner will design a pose swap sequence for a six-second spoken line that meets four stated checks."
+    ],
+    "bloomsTaxonomy": "Create",
+    "bloomVerb": "design",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "pose swap animation, held pose, timing, the seven standard poses"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 766
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why does a pose that lasts only 0.3 seconds fail to help the reader?"
+    ],
+    "commonMisconceptions": [
+      "Changing pose more often is more lively.",
+      "The pose may be chosen without regard to the words."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a passing sequence; the number of submissions is recorded."
+    ]
+  },
+  "chapter": "03-principles-of-animation"
+}

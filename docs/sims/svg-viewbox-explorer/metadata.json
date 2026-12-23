@@ -1,0 +1,60 @@
+{
+  "title": "Coordinate and ViewBox Explorer",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Calculate where a point in an SVG drawing lands on the screen for four viewBox settings.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 714,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Coordinate and ViewBox Explorer",
+    "learningObjectives": [
+      "The learner will calculate where a point in SVG user units appears on screen for a given viewBox and display size, to within 1 pixel."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "calculate",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "SVG coordinate system, user units, viewBox"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 714
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "You double the display size and leave the viewBox alone. What happens to every point on the screen?"
+    ],
+    "commonMisconceptions": [
+      "y grows upward.",
+      "User units are always pixels.",
+      "Changing the viewBox moves the shapes in the file."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 3 of 4 correct within two attempts."
+    ]
+  },
+  "chapter": "04-svg-graphics-for-characters"
+}

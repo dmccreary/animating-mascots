@@ -1,0 +1,59 @@
+{
+  "title": "Reference Clip Frame Picker",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Compare twelve frames of Slate and choose the best one to trace for each of four needs.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 553,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Reference Clip Frame Picker",
+    "learningObjectives": [
+      "The learner will select, from a strip of frames, the frame that best serves each of four tracing needs."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "select",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "reference clip, video frame extraction, closed-lip and teeth-on-lip mouth shapes, gesture frame"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 553
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Why is the frame in the middle of a sound not always the best one to trace?"
+    ],
+    "commonMisconceptions": [
+      "The middle frame of a sound is always best.",
+      "Any frame taken during a word shows its mouth shape."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is 4 of 4 within two attempts each."
+    ]
+  },
+  "chapter": "05-character-art-with-ai"
+}

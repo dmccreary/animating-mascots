@@ -1,0 +1,59 @@
+{
+  "title": "Layer Stack Puzzle",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Put seven layers in painting order so that every part of Slate can be seen.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 738,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Layer Stack Puzzle",
+    "learningObjectives": [
+      "The learner will organize seven named layers of Slate into a painting order that shows every part correctly."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "organize",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "SVG group, layer order, named layer"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 738
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "An SVG file draws the eyes first and the board second. What will the reader see?"
+    ],
+    "commonMisconceptions": [
+      "Elements written first appear on top.",
+      "Position on screen decides what covers what."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a correct order within two submissions."
+    ]
+  },
+  "chapter": "04-svg-graphics-for-characters"
+}

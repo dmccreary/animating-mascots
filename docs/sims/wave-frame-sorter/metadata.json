@@ -1,0 +1,60 @@
+{
+  "title": "Wave Frame Sorter",
+  "creator": "Dan McCreary",
+  "subject": "Animating Mascots",
+  "description": "Put six shuffled frames of Slate in order so that the arm rises smoothly, and then see what the frame rate changes.",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "canvasHeight": 740,
+  "educational": {
+    "gradeLevel": [
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Wave Frame Sorter",
+    "learningObjectives": [
+      "The learner will organize six shuffled still frames into the order that makes Slate's arm rise smoothly."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "organize",
+    "duration": "15-25 minutes",
+    "prerequisites": [
+      "animation, frame, frame rate, fps"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 740
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5@2.3.4"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Prediction or decision with immediate explanatory feedback",
+    "keyQuestions": [
+      "Six frames play at 12 fps. How long is the movement, and what happens to that time at 24 fps?"
+    ],
+    "commonMisconceptions": [
+      "Animation requires something on the screen to move.",
+      "More frames are needed to make a motion faster.",
+      "Changing the frame rate changes the drawings."
+    ],
+    "assessmentOpportunities": [
+      "Mastery is a correct order within two attempts."
+    ]
+  },
+  "chapter": "01-meet-the-talking-mascot"
+}
