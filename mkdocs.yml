@@ -353,7 +353,6 @@ extra:
   textbook_name: 'Animating Mascots'
   textbook_version: '0.1'
 
-  # Google Analytics — uncomment once a property ID exists:
-  # analytics:
-  #   provider: google
-  #   property: G-XXXXXXXXXX
+  analytics:
+    provider: google
+    property: G-25B1ET2S9G
