@@ -117,9 +117,13 @@ nav:
 
   - Learning Graph:
       - Introduction: learning-graph/index.md
+      - Feature Checklist: learning-graph/feature-checklist.md
+      - "Instructor's Guide": learning-graph/instructors-guide.md
       - Course Description Assessment: learning-graph/course-description-assessment.md
       - Concept List: learning-graph/concept-list.md
       - Graph Quality Analysis: learning-graph/quality-metrics.md
+      - Book Metrics: learning-graph/book-metrics.md
+      - Chapter Metrics: learning-graph/chapter-metrics.md
       - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - FAQ Quality Report: learning-graph/faq-quality-report.md
       - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
@@ -229,7 +233,9 @@ nav:
   - Glossary: glossary.md
   - FAQ: faq.md
   - References: references.md
-  - Chapter Bibliography: bibliography.md
+  - Bibliography: bibliography.md
+  - Appendices:
+      - How We Built This Site: appendices/how-we-built-this-site.md
   - License: license.md
   - Contact: contact.md
 
@@ -282,6 +288,9 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid

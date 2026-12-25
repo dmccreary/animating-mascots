@@ -1,0 +1,65 @@
+{
+  "slug": "animating-mascots",
+  "output": "slate-promo",
+  "book": {
+    "title": "Animating Mascots",
+    "kicker": "Animating Mascots · a free interactive textbook",
+    "url": "https://dmccreary.github.io/animating-mascots/",
+    "cover": "ws:animating-mascots/docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Slate",
+    "rig": "slate",
+    "script": "ws:animating-mascots/media/mascots/slate/rig/rig.js",
+    "seed": 7
+  },
+  "theme": {
+    "accent": "#3f51b5",
+    "accent2": "#e07800",
+    "word": "#3f51b5",
+    "bg1": "#e3e7fb",
+    "bg2": "#f5f6fd",
+    "bg3": "#fff3e0",
+    "glow": "#ffe9c7"
+  },
+  "voice": "af_river",
+  "speed": 1.1,
+  "beats": [
+    {"text": "Hi!"},
+    {"text": "I'm Slate!", "pause": 0.45},
+    {"text": "Sound and picture, together!", "pause": 0.45},
+    {"text": "Build tiny talking characters that bring your textbook to life."},
+    {"text": "Look at mouth shapes, try out blinking eyes, and race some easing curves, in over ninety simulations."},
+    {"text": "Twenty chapters, three hundred ninety-six concepts, and a quiz for every chapter."},
+    {"text": "Ready? And action!"},
+    {"text": "Animating Mascots. Free to read online. Come and play!"}
+  ],
+  "scenes": [
+    {"beat": 0, "kind": "shot", "head": "Textbooks that <em>talk</em>",
+     "img": "ws:animating-mascots/docs/sims/seven-poses-poster/seven-poses-poster.png",
+     "size": [800, 464], "crop": [0, 0, 800, 285], "chip": {"tag": "Meet", "text": "Slate"}},
+    {"beat": 3, "kind": "shot", "head": "Make a mascot <em>move</em>",
+     "img": "ws:animating-mascots/docs/sims/slate-rig-parts-poster/slate-rig-parts-poster.png",
+     "size": [800, 643], "crop": [0, 0, 800, 460], "chip": {"tag": "Poster", "text": "Slate Taken Apart"}},
+    {"beat": 4, "word": "mouth", "kind": "shot", "head": "<em>Hands-on</em> simulations",
+     "img": "ws:animating-mascots/docs/sims/nine-shape-mouth-chart/nine-shape-mouth-chart.png",
+     "size": [800, 570], "crop": [0, 0, 800, 395], "chip": {"tag": "Poster", "text": "Nine Mouth Shapes"}},
+    {"beat": 4, "word": "blinking", "kind": "shot",
+     "img": "ws:animating-mascots/docs/sims/blink-timing-lab/blink-timing-lab.png",
+     "size": [800, 809], "crop": [0, 0, 800, 370], "chip": {"tag": "MicroSim", "text": "Blink Timing Lab"}},
+    {"beat": 4, "word": "easing", "kind": "shot",
+     "img": "ws:animating-mascots/docs/sims/easing-curve-race/easing-curve-race.png",
+     "size": [800, 655], "crop": [0, 0, 800, 430], "chip": {"tag": "MicroSim", "text": "Easing Curve Race"}},
+    {"beat": 5, "kind": "stats", "head": "A complete <em>course</em>",
+     "items": [
+       {"n": 20, "label": "chapters", "word": "Twenty"},
+       {"n": 396, "label": "concepts", "word": "three"},
+       {"n": 200, "label": "quiz questions", "word": "quiz"}
+     ]},
+    {"beat": 6, "kind": "title", "head": null, "big": "Ready? And <em>action!</em>",
+     "small": "Draw it, rig it, give it a voice", "pills": ["Draw", "Rig", "Speak", "Sync"]},
+    {"beat": 7, "kind": "cover", "head": "Free to <em>read online</em>", "pos": "50% 45%",
+     "free": "Free to read online", "freeWord": "Free"}
+  ],
+  "music": {"seed": 23, "bpm": 120, "transpose": 3, "progression": ["C", "F", "Am", "G"]}
+}

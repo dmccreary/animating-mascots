@@ -1,0 +1,173 @@
+{
+  "slug": "animating-mascots",
+  "title": "Animating Mascots: 30-second promo, narrated by Slate",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "slate-promo"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 5.46,
+      "scene": "shot",
+      "caption": "Textbooks that talk"
+    },
+    {
+      "from": 5.46,
+      "to": 10.035,
+      "scene": "shot",
+      "caption": "Make a mascot move"
+    },
+    {
+      "from": 10.035,
+      "to": 11.16,
+      "scene": "shot",
+      "caption": "Hands-on simulations"
+    },
+    {
+      "from": 11.16,
+      "to": 12.41,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 12.41,
+      "to": 15.81,
+      "scene": "shot",
+      "caption": ""
+    },
+    {
+      "from": 15.81,
+      "to": 21.06,
+      "scene": "stats",
+      "caption": "A complete course"
+    },
+    {
+      "from": 21.06,
+      "to": 23.585,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 23.585,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Free to read online"
+    }
+  ],
+  "music": {
+    "seed": 23,
+    "bpm": 120,
+    "transpose": 3,
+    "progression": [
+      "C",
+      "F",
+      "Am",
+      "G"
+    ],
+    "final_chord": "C",
+    "final_at": 29.0,
+    "fade_in": 0.8,
+    "fade_out": 1.0,
+    "limiter_drive": 1.5,
+    "peak": 0.74,
+    "layers": {
+      "arp": {
+        "from": 0.0,
+        "gain": 0.09,
+        "gain_full": 0.11,
+        "full_from": 10.035
+      },
+      "bass": {
+        "from": 5.46,
+        "gain": 0.24
+      },
+      "hats": {
+        "from": 5.46,
+        "soft_gain": 0.06,
+        "full_from": 11.16
+      },
+      "kick": {
+        "from": 10.035,
+        "gain": 0.6
+      },
+      "snare": {
+        "from": 11.16,
+        "gain": 0.3
+      }
+    },
+    "accents": [
+      {
+        "type": "click",
+        "t": 5.71
+      },
+      {
+        "type": "click",
+        "t": 10.29
+      },
+      {
+        "type": "click",
+        "t": 11.41
+      },
+      {
+        "type": "click",
+        "t": 12.66
+      },
+      {
+        "type": "scale",
+        "t": 16.16,
+        "step": 0.075,
+        "preset": "pentatonic12",
+        "dur": 0.14,
+        "gain": 0.13
+      },
+      {
+        "type": "click",
+        "t": 21.31
+      },
+      {
+        "type": "bell",
+        "t": 23.84,
+        "midi": 79,
+        "dur": 0.25,
+        "gain": 0.16
+      },
+      {
+        "type": "bell",
+        "t": 23.96,
+        "midi": 84,
+        "dur": 0.45,
+        "gain": 0.16
+      },
+      {
+        "type": "stab",
+        "t": 29.0,
+        "notes": [
+          60,
+          64,
+          67,
+          72,
+          76
+        ],
+        "bass": 36
+      }
+    ]
+  }
+}

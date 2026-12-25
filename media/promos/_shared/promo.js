@@ -146,6 +146,14 @@
   });
 
   /* ---------- the mascot ---------- */
+  /* entrance pop, then a celebration hop when the finale starts */
+  function entrance(hop){
+    var h0=last.startMs+200;
+    track(hop,[[0,{opacity:0,transform:'translateY(60px) scale(.85)'}],[350,{opacity:0,transform:'translateY(60px) scale(.85)'}],
+      [700,{opacity:1,transform:'translateY(-14px) scale(1.02)'}],[900,{opacity:1,transform:'none'}],
+      [h0,{opacity:1,transform:'none'}],[h0+180,{opacity:1,transform:'translateY(-46px) scale(.98,1.03)'}],
+      [h0+380,{opacity:1,transform:'translateY(0) scale(1.04,.95)'}],[h0+480,{opacity:1,transform:'translateY(-12px)'}],[h0+620,{opacity:1,transform:'none'}]]);
+  }
   var ALL=words(), last=P.scenes[P.scenes.length-1];
   if(rig==='bounce'){
     var fr2=el('iframe','bounce',stage); fr2.title=P.mascot.name; fr2.scrolling='no';
@@ -156,6 +164,26 @@
     };
     fr2.addEventListener('load',send);
     window.addEventListener('message',function(e){if(e.source===fr2.contentWindow&&e.data&&e.data.b3plugin==='hello')send()});
+  } else if(rig==='slate'){
+    /* Slate, drawn live in this page by media/mascots/slate/rig/rig.js (promo.json mascot.script).
+       The rig does its own mouth, blinks, breathing and gestures; the page adds the pop-in and hop. */
+    var sm=el('div','mascot',stage); el('div','m-shadow',sm);
+    var sh2=el('div','m-hop',sm), box=el('div','m-idle',sh2);
+    entrance(sh2);
+    window.__mountSlate=function(){
+      var s=window.SlateRig.create(box,N,{seed:P.mascot.seed||7}), svg=s.svg, rendering=false;
+      svg.setAttribute('viewBox','-30 0 1195 1200'); svg.style.overflow='visible'; svg.style.display='block';
+      window.__seek=function(ms){
+        rendering=true; s.draw(ms);
+        svg.style.display='none'; svg.getBoundingClientRect(); svg.style.display='block'; /* repaint from scratch */
+      };
+      (function live(){
+        if(rendering)return;
+        var a=document.getAnimations()[0]; if(a)s.draw((+a.currentTime||0)%LOOP);
+        requestAnimationFrame(live);
+      })();
+    };
+    document.write('<script src="'+P.mascot.script+'"><\/script><script>window.__mountSlate()<\/script>');
   } else {
     /* a drawn mascot: pose pictures swapped per scene, a bob on every spoken word,
        a breath when idle, a pop-in at the start and a hop at the finale */
@@ -190,12 +218,7 @@
     /* idle: a slow breath all through */
     var ik=[]; for(var t=0;t<=LOOP;t+=1250)ik.push([t,{transform:(t/1250)%2?'scale(1.012,.988)':'none'}]);
     track(idle,ik,'ease-in-out');
-    /* entrance pop, then a celebration hop when the finale starts */
-    var h0=last.startMs+200;
-    track(hop,[[0,{opacity:0,transform:'translateY(60px) scale(.85)'}],[350,{opacity:0,transform:'translateY(60px) scale(.85)'}],
-      [700,{opacity:1,transform:'translateY(-14px) scale(1.02)'}],[900,{opacity:1,transform:'none'}],
-      [h0,{opacity:1,transform:'none'}],[h0+180,{opacity:1,transform:'translateY(-46px) scale(.98,1.03)'}],
-      [h0+380,{opacity:1,transform:'translateY(0) scale(1.04,.95)'}],[h0+480,{opacity:1,transform:'translateY(-12px)'}],[h0+620,{opacity:1,transform:'none'}]]);
+    entrance(hop);
   }
 
   /* ---------- the speech bubble (from the Bounce template) ---------- */

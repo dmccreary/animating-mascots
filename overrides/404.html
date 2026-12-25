@@ -1,0 +1,54 @@
+{% extends "main.html" %}
+
+{#
+  Custom "page not found" screen starring Slate. The web server can show this
+  at any depth, so every address goes through the `url` filter, which builds it
+  from `site_url`. Never hardcode a host or repository name here.
+#}
+{% block content %}
+<style>
+  .slate-404 { text-align: center; padding: 1rem 0 2rem; }
+  .md-typeset .slate-404 h1 { margin: 0.5rem 0 1rem; }
+  .md-typeset .slate-404 img {
+    width: 11rem;
+    max-width: 60%;
+    height: auto;
+    transform-origin: 50% 100%;
+    animation: slate-404-startle 1.2s ease-out 0.3s both;
+  }
+  .slate-404__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+  .slate-404__take {
+    font-family: var(--md-code-font-family, monospace);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+  /* Anticipation, stretch, squash, settle: a double take, played once. */
+  @keyframes slate-404-startle {
+    0%   { transform: translateY(0) scale(1, 1); }
+    15%  { transform: translateY(0) scale(1.1, 0.88); }
+    35%  { transform: translateY(-1.5rem) scale(0.94, 1.08); }
+    55%  { transform: translateY(0) scale(1.08, 0.92); }
+    70%  { transform: translateY(0) rotate(-5deg); }
+    85%  { transform: translateY(0) rotate(4deg); }
+    100% { transform: translateY(0) rotate(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .md-typeset .slate-404 img { animation: none; }
+  }
+</style>
+
+<div class="slate-404">
+  <img src="{{ 'img/mascot/warning.png' | url }}" width="1198" height="1222"
+       alt="Slate, the clapperboard mascot, looking alarmed with both hands up">
+  <p class="slate-404__take">SCENE 404 &middot; TAKE 1</p>
+  <h1>Cut! This page missed its cue.</h1>
+  <p>We could not find a page at this address. It may have moved, or the link may have a typo.</p>
+  <p><em>&ldquo;I checked behind the scenery. I checked under my own clapper.
+  All I found was one very confused beaver.&rdquo;</em> &mdash; Slate</p>
+  <p class="slate-404__links">
+    <a class="md-button md-button--primary" href="{{ '.' | url }}">Take two: go home</a>
+    <a class="md-button" href="{{ 'chapters/' | url }}">List of chapters</a>
+    <a class="md-button" href="{{ 'sims/' | url }}">List of MicroSims</a>
+  </p>
+</div>
+{% endblock %}

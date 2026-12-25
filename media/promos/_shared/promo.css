@@ -28,6 +28,8 @@
   --tail-l:-22px; --tail-t:60px; --tail-rot:90deg;
   --prog-l:40px; --prog-t:1012px; --prog-w:600px;
 }
+:root[data-rig=slate]{--m-l:60px; --m-t:336px; --m-w:340px; --m-h:340px}
+:root[data-rig=slate][data-format=portrait]{--m-l:22px; --m-t:770px; --m-w:260px; --m-h:248px}
 :root[data-rig=bounce]{--bub-t:150px}
 :root[data-rig=bounce][data-format=portrait]{--bub-l:318px; --bub-w:322px; --bub-t:798px}
 
